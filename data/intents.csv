@@ -1,0 +1,2001 @@
+text,intent
+"disculpa, las luces del decodificador estan en rojo",soporte_equipo
+"disculpa, como doy de baja mi servicio de internet",baja_servicio
+"oye, quiero reclamar un cobro indebido porfa",reclamo_cobro
+"oye, gracias",saludo_ayuda
+"viajo a argentina la proxima semana, que debo haer con mi chip urgente",roaming_viaje
+consulta: la fibra estacaida?,falla_internet
+"disculpa, quiero portarme con mi linea actual por favor",portabilidad
+"buenas, tienen paquetes para viajar a Mexico",roaming_viaje
+"ayuda, quiero portarme con mi linea actual?",portabilidad
+ya no quiero el servicio porfa,baja_servicio
+"buenas, que planes tienen disponibles urgente",cambio_plan
+"oye, se cae el internet cada rato por favor",falla_internet
+"oye, quiero usar mi celular en peru?",roaming_viaje
+"hola necesito ayuda, viajo a espana l aproxima semana, que debo hacer con mi chip lo antes posible",roaming_viaje
+requisitos para la portabilidad,portabilidad
+consulta: me comunican con un operador?,hablar_agente
+"ayuda, donde veo el detalle de mi boleta",consulta_factura
+"hola necesito ayuda, las luces del modem estan en rojo lo antes posible",soporte_equipo
+"hola, tengo una consulta gracias",saludo_ayuda
+"consulta: voy a viajar a argentina, funciona mi linea gracias",roaming_viaje
+"buenas, ayuda gracias",saludo_ayuda
+"ayuda, quiero mas velocidad en mi plan por favor",cambio_plan
+"buenas tardes, no quiero hablar con un robot lo antes posible",hablar_agente
+"disculpa, hay planes mas bartaos por favor",cambio_plan
+necesito que me atienda una persona lo antes posible,hablar_agente
+"hola necesito ayuda, me siguen cobrando algo que cancele",reclamo_cobro
+"ayuda, internet intermitente dsde ayer urgente",falla_internet
+"ayuda, viajo a peru la proxima semana, que debo hacer con mi chip",roaming_viaje
+"hola necesito ayuda, tienen paquetes para viajar a brasil?",roaming_viaje
+no carga ninguna pagina gracias,falla_internet
+"hola, hay un cobro duplicado en mi factura lo antes posible",reclamo_cobro
+como restauro el deocdificador de fabrica,soporte_equipo
+consulta: hola porfa,saludo_ayuda
+necesito un plan de fibra mejor porfa,cambio_plan
+"oye, hola necesito ayuda urgente",saludo_ayuda
+"buenas tardes, necesito que me atienda una persona porfa",hablar_agente
+"ayuda, internet intermitente hace una semana",falla_internet
+"buenas tardes, me interesa subir de plan gracias",cambio_plan
+"oye, voy a viajar a Argentina, funcinoa mi linea?",roaming_viaje
+"ayuda, quiero desactivar mi plan por favor",baja_servicio
+"buneas, se cae el internet cada rato",falla_internet
+"ayuda, necesito instlaar el decodificador nuevo gracias",soporte_equipo
+consulta: tienen paquetes para viajar a Peru por favor,roaming_viaje
+"ayuda, me comunican con un operador gracias",hablar_agente
+quiero cambiar mi plan de internet lo antes posible,cambio_plan
+"buenas, fecha de pago de mi cuenta por favor",consulta_factura
+"hola necesito ayuda, como porto mi numero?",portabilidad
+"oye, mi estado de cuenta viene con un valor que no corresponde gracias",reclamo_cobro
+quiero mas velocidad en mi plan,cambio_plan
+"hola necesito ayuda, cuanto demora la portabilidad porfa",portabilidad
+"buenas tardes, necesito que me atienda una persona lo nates posible",hablar_agente
+"oye, necesito que revisen un cargo extra en mi cuenta por favor",reclamo_cobro
+"hola, cuanto debo este mes lo antes posible",consulta_factura
+"buenas, internet intermitente hace dos dias",falla_internet
+"buenas, quiero hablar con alguien de atencion gracias",hablar_agente
+como me cambio de compañia sin perder mi numero,portabilidad
+"ayuda, quiero un plan con mas gigas urgente",cambio_plan
+"ayuda, ya no quiero el servicio?",baja_servicio
+necesito mi factura de este mes,consulta_factura
+"buenas tardes, voy a viajar a Mexico, funciona mi linea por favor",roaming_viaje
+"ayda, cuanto cuesta usar datos en Mexico urgente",roaming_viaje
+"hola, quiero ver mi factura gracias",consulta_factura
+"oye, como restauro el equipo de fabrica lo antes posible",soporte_equipo
+"buenas, me interesa subir de plan",cambio_plan
+no me funciona el wifi,falla_internet
+"hola, hola gracias",saludo_ayuda
+"disculpa, fecha de pago de mi cuenta lo antes posible",consulta_factura
+no reconozco un cargo en mi factura urgente,reclamo_cobro
+"ayuda, buen dia gracias",saludo_ayuda
+"buenas tardes, me cobraron un servicio que no contrate lo antes posible",reclamo_cobro
+"oye, como reinicio el decodificador porfa",soporte_equipo
+"ayuda, que puedes hacer por mi por favor",saludo_ayuda
+consulta: que planes tienen disponibles?,cambio_plan
+"buenas, em interesa subir de plan porfa",cambio_plan
+consulta: necesito un agente humano gracias,hablar_agente
+cuanto cuesta usar datos en España?,roaming_viaje
+"buenas tardes, no se como conectar el decodificador porfa",soporte_equipo
+"disculpa, como restauro el repetidor wifi de fabrica",soporte_equipo
+"buenas, quiero ampliar los datos de mi plan?",cambio_plan
+"oye, la fibra esta caida",falla_internet
+quiero traer mi numero a claro urgente,portabilidad
+"ayuda, fecha de pago de mi cuenta porfa",consulta_factura
+como restauro el decodificador de fabrica,soporte_equipo
+consulta: exijo la devolucion de un cobro por favor,reclamo_cobro
+"oye, quiero hablar con alguien de atencion",hablar_agente
+me voy de viaje y necesito internet en el celular,roaming_viaje
+"hola, sin conexion a internet desde esta manana",falla_internet
+"hola, cuanto debo este mes?",consulta_factura
+"viajo a argentina la proxima semana, que debo hacer con mi chip porfa",roaming_viaje
+"buenas tardes, internet intermitente hace dos dias",falla_internet
+"buenas, mi internet esta muy lento porfa",falla_internet
+hola necesito ayuda se cae el internet cada rato,falla_internet
+"ayuda, cuanto cuesta usar datos en estados unios gracias",roaming_viaje
+"hola, planes de roaming para Peru",roaming_viaje
+"oye, me siguen cobrando algo que cancele",reclamo_cobro
+consulta: prefiero hablar con una persona por favor por favor,hablar_agente
+"buenas, cuanto demora la portabilidad",portabilidad
+"buenas tardes, internet intermitente hace una semana?",falla_internet
+"buenas, quiero mas velocidad en mi plan porfa",cambio_plan
+"oye, gracias uregnte",saludo_ayuda
+"disculpa, quiero saber cuanto tengo que pagar",consulta_factura
+"hola, donde veo el detalle de mi cobro mensual",consulta_factura
+"disculpa, como puedo revisar mi estado de cuenta en la app",consulta_factura
+"hola necesito ayuda, ya no quiero el servicio?",baja_servicio
+gracias lo antes posible,saludo_ayuda
+el equipo hace ruido y se calienta urgente,soporte_equipo
+"buenas, que puedes hacer por mi",saludo_ayuda
+me interesa subir de plan por favor,cambio_plan
+consulta: me quiero cambiar a claro con mi mismo numero,portabilidad
+"hola necesito ayuda, necesito un agente humano lo antes posible",hablar_agente
+"hola, buenas noches por favor",saludo_ayuda
+"buenas, quiero reclamar un cobro indebido?",reclamo_cobro
+"buenas, tienen paquetes para viajar a peru lo antes posible",roaming_viaje
+"hola, tengo que dar de baja la linea de un familiar",baja_servicio
+"ayuda, hay planes mas baratos urgente",cambio_plan
+"ayuda, como porto mi numero lo antes posible",portabilidad
+"buenas tardes, no tengo internet",falla_internet
+"buenas, quiero desactvar mi linea gracias",baja_servicio
+"hola, no carga ninguna pagina por favor",falla_internet
+tengo que dar de baja la linea de un familiar?,baja_servicio
+"oye, las luces del equipo estan en rojo urgente",soporte_equipo
+quiero desactivar mi servicio de television urgente,baja_servicio
+"buenas tardes, cuanto cuesta usar datos en argentina gracias",roaming_viaje
+"hola, buneas noches gracias",saludo_ayuda
+"hola necesito ayuda, no hay senal de internet en mi casa",falla_internet
+consulta: me cobraron de mas en mi factura gracias,reclamo_cobro
+consulta: quiero traer mi numero a claro?,portabilidad
+"buenas, quiero un plan con mas gigas",cambio_plan
+necestio cancelar mi contrato?,baja_servicio
+"hola necesito ayuda, necesito hacer una portabilidad de internet",portabilidad
+"buenas tardes, quiero cambiar mi plan de internet",cambio_plan
+"oye, cuanto cuesta usar datos en españa?",roaming_viaje
+"consulta: muchas gracias, eso era todo porfa",saludo_ayuda
+"buenas tardes, quiero hablar con un ejecutivo gracias",hablar_agente
+"buenas, como uso mi plan en el extranjero",roaming_viaje
+"buenas, necesito que me atienda una persona?",hablar_agente
+"buenas, quiero usar mi celular en Peru urgente",roaming_viaje
+consulta: buen dia lo antes posible,saludo_ayuda
+cancelen mi plan por favor?,baja_servicio
+"ayuda, como activo los datos en el extranjero gracias",roaming_viaje
+"ayuda, comunicame con un supervisor por favor",hablar_agente
+no reconozco un cargo en mi bolea?,reclamo_cobro
+"hola, como me cambio de compañia sin perder mi numero porfa",portabilidad
+"disculpa, necesito que me atienda una persona urgente",hablar_agente
+"disculpa, me llego una boleta mas cara que mi plan por favor",reclamo_cobro
+"buenas tardes, me cobraron un servicio que no contrate",reclamo_cobro
+"disculpa, me interesa subir de plan porfa",cambio_plan
+"hola, quiero cambiar la clave del wifi",soporte_equipo
+"buenas tardes, cuanto cuesta usar datos en mexico",roaming_viaje
+"buenas tardes, derivame con un asesor porfa",hablar_agente
+consulta: no se como conectar el repetidor wifi lo antes posible,soporte_equipo
+necesito que revisen un cargo extra en mi cuenta gracias,reclamo_cobro
+"hola necesito ayuda, las luces el repetidor wifi estan en rojo porfa",soporte_equipo
+"oye, quiero ver mi estado de cuenta urgente",consulta_factura
+"voy a viajar a Brasil, funciona mi linea?",roaming_viaje
+consulta: quiero anular mi plan de internet ugrente,baja_servicio
+consulta: quiero hablar con un ejecutivo porfa,hablar_agente
+"voy a viajar a españa, funciona mi linea gracias",roaming_viaje
+"buenas tardes, me interesa subir de plan",cambio_plan
+se corta la conexion desde ayer,falla_internet
+planesde roaming para Espana,roaming_viaje
+"hola, me cobraron de mas en mi factura por favor",reclamo_cobro
+"hola, como puedo revisar mi factura en la app porfa",consulta_factura
+"hola, quiero anular mi plan movil gracias",baja_servicio
+mi router no enciende lo antes posible,soporte_equipo
+"oye, cancelen mi plan por favor urgente",baja_servicio
+"buenas, hola necesito ayuda gracias",saludo_ayuda
+"hola, me comunican con un operador",hablar_agente
+conuslta: cancelen mi linea por favor,baja_servicio
+"hola, no se como conectar el repetidor wifi",soporte_equipo
+"buenas, necesito que me atienda una persona",hablar_agente
+consulta: quiero anular mi plan de internet urgente,baja_servicio
+"oye, no encuentro mi boleta porfa",consulta_factura
+"hol,a quiero cambiarme de compañia y mantener mi numero porfa",portabilidad
+"buenas, necesito que me atienda una persona gracias",hablar_agente
+"oye, donde veo el detalle de mi factura",consulta_factura
+"buenas, necesito un plan movil mejor",cambio_plan
+"hola, necesito mi cuenta de este mes",consulta_factura
+"ayuda, quiero un plan con mas gigas?",cambio_plan
+que planes tienen disponibles lo antes posible,cambio_plan
+consulta: como pago mi cuenta por favor,consulta_factura
+"hola necesito ayuda, no tengo internet",falla_internet
+"hola, como reinicio el decodificador",soporte_equipo
+"disculpa, pasame con una persona real por favor",hablar_agente
+consulta: tienen paquetes para viajar a mexico,roaming_viaje
+"buenas tardes, quiero hablar con alguien de atencion por favor",hablar_agente
+"buenas, como pago mi cuenta lo antes posible",consulta_factura
+"disculpa, prefiero hablar con una persona por favor urgente",hablar_agente
+"buenas tardes, quiero usar mi celular en brasil",roaming_viaje
+"me voy a cambiar de compañia, quiero cancelar la linea gracias",baja_servicio
+"oye, buenas noches porfa",saludo_ayuda
+"ayuda, me siguen cobrando algo que cancele lo antes posible",reclamo_cobro
+consulta: me siguen cobrando algo que cancele urgente,reclamo_cobro
+"hola, quiero ver mi cuenta urgente",consulta_factura
+"buenas, como pgao mi cuenta porfa",consulta_factura
+hola,saludo_ayuda
+"ayuda, como porto mi numero?",portabilidad
+no quiero hablar con un robot por favor,hablar_agente
+"ayuda, quiero cambiar mi plan de internet por favor",cambio_plan
+"disculpa, me siguen cobrando algo que cancele porfa",reclamo_cobro
+"hola, quiero hacer la portabilidad de mi numero por favor",portabilidad
+"ayuda, me comunican con un operador",hablar_agente
+"ayuda, fecha de pago de mi cuenta urgente",consulta_factura
+me pueden ofrecer una mejor promocion de plan,cambio_plan
+"hola, quien eres gracias",saludo_ayuda
+cuanto cuesta usar datos en mexico por favor,roaming_viaje
+"hola, cuanto cuesta usar datos en España",roaming_viaje
+"ayuda, me cobraron un servicio que no contrate gracias",reclamo_cobro
+"buenas, me ocmunican con un operador lo antes posible",hablar_agente
+"holanecesito ayuda, como configuro mi decodificador",soporte_equipo
+quiero cambiarme de compañia y mantener mi numero urgente,portabilidad
+"disculpa, quiero terminar mi servicio de television con ustedes urgente",baja_servicio
+"hola, cual es el monto de mi cobro mensual porfa",consulta_factura
+"hola, quiero ampliar los datos de mi plan?",cambio_plan
+"hola, como configuro mi modem lo antes posible",soporte_equipo
+"ayuda, la fibra esta caida urgente",falla_internet
+"hola, no me funciona el wifi lo antes posible",falla_internet
+"buenas tardes, quiero usar mi celular en argentina",roaming_viaje
+"disculpa, me voy a cambiar de compania, quiero cancelar la linea",baja_servicio
+"hola necesito ayuda, quiero actiavr roaming",roaming_viaje
+"hola, necesito un plan de fibra mejor porfa",cambio_plan
+"hola, pasame con una persona real",hablar_agente
+"buenas tardes, el router hace ruido y se calienta?",soporte_equipo
+"buenas, la fibra esta caida porfa",falla_internet
+consulta: necesito mi cuenta de este mes urgente,consulta_factura
+"oye, quiero reclamar por el monto de mi cobro mensual porfa",reclamo_cobro
+"hola, necesito instalar el repetidor wifi nuevo?",soporte_equipo
+"hola, quiero desactivar mi servicio de internet porfa",baja_servicio
+"hola necesito ayuda, mi equipo no enciende por favor",soporte_equipo
+"buenas tardes, quiero reclamar un cobro indebido por favor",reclamo_cobro
+"buenas tardes, la fibra esta caida",falla_internet
+"buenas tardes, como me cambio de compañia sin perder mi numero porfa",portabilidad
+quiero terminar mi plan con ustedes gracias,baja_servicio
+"buenas, pasame con na persona real por favor",hablar_agente
+"disculpa, quiero hablar con alguien de atencion por favor",hablar_agente
+consulta: tengo lentitud en la red,falla_internet
+mi cuenta viene con un valor que no corresponde,reclamo_cobro
+quiero anular mi plan de internet?,baja_servicio
+necesito un plan de celular mejor por favor,cambio_plan
+como porto mi numero gracias,portabilidad
+"ayuda, el cobro de este mes esta mal gracias",reclamo_cobro
+consulta: quiero cambiarme de compañia y mantener mi numero por favor,portabilidad
+"buenas tardes, como restauro el router de fabrica porfa",soporte_equipo
+"buenas, me interesa subir de plan porfa",cambio_plan
+"hola, como me cambio de compañia sin perder mi numero lo antes posible",portabilidad
+como puedo revisar mi cuenta en la app gracias,consulta_factura
+quiero mas velocidad en mi plan gracias,cambio_plan
+necesitom i boleta de este mes,consulta_factura
+"ayuda, mi internet esta muy lento urgente",falla_internet
+tienen paquetes para viajar a Peru,roaming_viaje
+consulta :como activo los datos en el extranjero por favor,roaming_viaje
+"ayuda, mi internet esta muy lento gracias",falla_internet
+consulta: quiero hacer la portabilidad de mi numero,portabilidad
+"ayuda, buen ia gracias",saludo_ayuda
+consulta: cuanto demora la portabilidad,portabilidad
+"buenas, voy a viajar a Estados Unidos, funciona mi linea",roaming_viaje
+consulta: el modem hace ruido y se calienta,soporte_equipo
+"disculpa, quiero saber cuanto tengo que pagar?",consulta_factura
+"buenas, se me traob el decodificador?",soporte_equipo
+"hola, quiero traer mi numero a claro por favor",portabilidad
+"oye, como configuro mi equipo",soporte_equipo
+"hola necesito ayuda, como me cambio de copania sin perder mi numero",portabilidad
+"buenas, hola necesito ayuda por favor",saludo_ayuda
+"hola necesito ayuda, tienen paquetes para viajar a estados unidos",roaming_viaje
+"buenas, internet intermitente desde yaer",falla_internet
+"disculpa, voy a viajar a estados unidos, funciona mi linea porfa",roaming_viaje
+"me voy a cambiar de compañia, quiero cancelar la linea",baja_servicio
+"hola necesito ayuda, el decodificador se queda pegaod porfa",soporte_equipo
+"oye, buenas tardes gracias",saludo_ayuda
+"buenas, quiero hablar con un ejecutivo gracias",hablar_agente
+"disculpa, hay planes mas baratos?",cambio_plan
+"oye, las luces del equipo estan en rojo?",soporte_equipo
+me quiero cambiar a claro con mi mismo numero,portabilidad
+"ayuda, requisitos para la portabilidad",portabilidad
+no me funciona el wifi gracias,falla_internet
+"ayuda, quiero terminar mi linea con ustedes porfa",baja_servicio
+"oye, quiero dar de baja mi cnotrato porfa",baja_servicio
+"disculpa, necesito que evisen un cargo extra en mi cuenta",reclamo_cobro
+"hola necesito ayuda, quiero hablar con un ejecutivo gracias",hablar_agente
+"oye, quiero desactivar mi plan porfa",baja_servicio
+consulta: como doy de baja mi servicio de internet lo antes posible,baja_servicio
+"buenas, me cobraron un servicio que no contrate gracias",reclamo_cobro
+"buenas tardes, necesito un agente humano urgente",hablar_agente
+cual es mi saldo pendeinte gracias,consulta_factura
+"voy a viajar a Brasli, funciona mi linea",roaming_viaje
+"hola, quiero cambiar mi plan de hogar urgente",cambio_plan
+"ayuda, como configuro mi equipo gracias",soporte_equipo
+"ayuda, el router se queda pegado porfa",soporte_equipo
+consulta: mi decodificador no enciende,soporte_equipo
+"disculpa, quiero un plan con mas gigas",cambio_plan
+consulta: tienen paquetes para viajar a argentina,roaming_viaje
+"buenas, quiero cambiarme de compania y mantener mi numero porfa",portabilidad
+"hola, cuando vence mi boleta lo antes posible",consulta_factura
+quiero hablar con alguien de atencion lo antes posible,hablar_agente
+necesito instalar el modem nuevo urgente,soporte_equipo
+mi cuenta viene con un valor que no corresponde?,reclamo_cobro
+consulta: chao lo antes posible,saludo_ayuda
+"hola, quiero hablar con un ejecutivo?",hablar_agente
+"hola, necesito un plan de hogar mejor",cambio_plan
+"hola, quiero cambiarme de compañia y mantener mi numero",portabilidad
+"hola, donde veo el detalle de mi factura porfa",consulta_factura
+"buenas, prefiero hablar con una persoa por favor",hablar_agente
+"buenas, quiero cambiarme de compania y mantener mi numero",portabilidad
+cancelen mi servicio de television por favor gracias,baja_servicio
+quiero reclamar un cobro indebido,reclamo_cobro
+"hola necesito ayuda, me interesa subir de plan lo antes posible",cambio_plan
+"oye, quiero ver mi cobro mensual lo antes posible",consulta_factura
+"oye, necesito hacer una portabilidad de hogar gracias",portabilidad
+"disculpa, quiero anular mi plan de internet?",baja_servicio
+"buenas, necesito mi boleta de este mes urgente",consulta_factura
+me cobraron de mas en mi cobro mensual,reclamo_cobro
+"hola, quiero cambiar la clave del wifi por favor",soporte_equipo
+"ayuda, me voy de viaje y necesito internet en el cleular",roaming_viaje
+"disculpa, necesito que revisen un cargo extra en mi cuenta",reclamo_cobro
+quiero un plan con mas gigas,cambio_plan
+"ayuda, tengo lentitud en la red",falla_internet
+gracias porfa,saludo_ayuda
+"buenas, exijo la devolucion de un cobro lo antes posible",reclamo_cobro
+"disculpa, no reconozco un cargo en mi cobro mensual urgente",reclamo_cobro
+me cobraron de mas en mi estado de cuenta,reclamo_cobro
+consulta: se me trabo el equipo gracias,soporte_equipo
+"buenas, quiero terminar mi plan con ustedse?",baja_servicio
+"oye, la velocidad es pesima desde aye lo antes posible",falla_internet
+"hola necesito ayuda, quiero usar mi celular en España por favor",roaming_viaje
+"ayuda, me pueden enviar lafactura al correo porfa",consulta_factura
+"disculpa, se cae el internet cada rato gracias",falla_internet
+"hola necesito ayuda, la velocidad es pesima hace dos dias",falla_internet
+quiero terminar mi servicio de internet con ustedes,baja_servicio
+"ayuda, la fibra esta caida porfa",falla_internet
+"buenas, cancelen mi plan por favor urgente",baja_servicio
+"hola, se cae el internet cada rato",falla_internet
+"buenas, la velocidad es pesima desde esta manana gracias",falla_internet
+donde veo el detalle de mi estado d cuenta por favor,consulta_factura
+me llego una cuenta mas cara que mi plan,reclamo_cobro
+internet intermitente hace dos dias lo antes posible,falla_internet
+"disculpa, quiero terminar mi contrato con ustedes?",baja_servicio
+se corta la conexion desde ayer por favor,falla_internet
+"hola necesito ayuda, como reinicio el modm urgente",soporte_equipo
+me cobraron un servicio que no contrate porfa,reclamo_cobro
+no me funciona el wifi urgente,falla_internet
+"oye, quiero hablar con un ejecutivo gracias",hablar_agente
+"buenas, quiero cambiar la clave del wifi por favor",soporte_equipo
+"buenas tardes, se cae el internet cada rato lo antes posible",falla_internet
+consulta: necesito hacer una portabilidad de internet urgente,portabilidad
+"buenas, quiero desactivar mi contrato gracias",baja_servicio
+"oye, no carga ninguna pagina por favor",falla_internet
+consulta: el cobro de este mes esta mal,reclamo_cobro
+quiero terminar im linea con ustedes,baja_servicio
+consulta: quiero portarme con mi linea actual porfa,portabilidad
+"buenas tardes, la velocidad es pesima hace una semana?",falla_internet
+necesito que revisen un cargo extra en mi cuenta,reclamo_cobro
+"hola necesito ayuda, quiero anular mi plan de celular porfa",baja_servicio
+"hola necesito ayuda, me voy de viaje y necesito internet en el celular?",roaming_viaje
+"buenas, exijo la devolucion de un cobro porfa",reclamo_cobro
+"buenas, ya no quiero el servicio",baja_servicio
+"hola necesito ayuda, quiero cambiar la clave del wifi?",soporte_equipo
+consulta: como reinicio el repetidor wifi por favor,soporte_equipo
+"buenas tardes, necesito hacer una portabilidad de hogar por favor",portabilidad
+"hola necesito ayuda, hola, tengo una consulta",saludo_ayuda
+"buenas tardes, cuanto cuesta usar datos en Mexico urgente",roaming_viaje
+"hola necesito ayuda, tengo lentitud en la red",falla_internet
+"hola, el modem hace ruido y se calienta urgente",soporte_equipo
+"hola necesito ayuda, no quier hablar con un robot",hablar_agente
+"ayuda, el equipo se queda pegado porfa",soporte_equipo
+"me voy a cambiar de compañia, quiero cancelar la linea?",baja_servicio
+"oye,cuando vence mi boleta porfa",consulta_factura
+"oye, ya no quiero el servicio porfa",baja_servicio
+"oye, necesito un plan de celular mejor urgente",cambio_plan
+consulta: necesito que revisen un cargo extra en mi cuenta lo antes posible,reclamo_cobro
+"hola necesito ayuda, hola?",saludo_ayuda
+"disculpa, planes de roaming para mexico gracias",roaming_viaje
+"hola,quien eres gracias",saludo_ayuda
+"buenas, necesito un agente humano porfa",hablar_agente
+"buenas, necesito hacer una portabilidad de hogar urgente",portabilidad
+"ayuda, como pago mi cuenta lo antes posible",consulta_factura
+"hola necesito ayuda, ya no qiero el servicio porfa",baja_servicio
+"buenas tardes, gracias por favor",saludo_ayuda
+"hola, como configuro mi equipo porfa",soporte_equipo
+"hola, ayuda por afvor",saludo_ayuda
+"buenas, cuando vence mi cobro mensual",consulta_factura
+consulta: quiero reclamar un cobro indebido por favor,reclamo_cobro
+me cobraron de mas en mi cobro mensual por favor,reclamo_cobro
+"disculpa, el cobro de este mes esta mal",reclamo_cobro
+"hola, necesito un agente humano urgente",hablar_agente
+"oye, quiero dar de baja mi plan?",baja_servicio
+"voy a viajar a Argentina, funciona mi linea por favor",roaming_viaje
+"hola necesito ayuda, la fibra esta caida por favor",falla_internet
+no carga ninguna pagina lo antes posible,falla_internet
+necesito hacer una portabilidad de internet lo antes posible,portabilidad
+me llego una estado de cuenta mas cara que mi plan por favor,reclamo_cobro
+"buenas tardes, comunicame con un supervisor",hablar_agente
+"buenas tardes, quiero ampliar los datos de mi plan",cambio_plan
+consulta: comunicame con un supervisor,hablar_agente
+"buenas, se cae el internet cada rato",falla_internet
+"disculpa, quiero hacer la portabilidad de mi numero por favor",portabilidad
+"buenas tardes, quiero reclamar por el monto de mi factura urgente",reclamo_cobro
+"buenas, me pueden enviar la cuenta al correo",consulta_factura
+"hola, hay planes mas baratos",cambio_plan
+"buenas tardes, quiero terminar mi contrato con ustedes",baja_servicio
+"hola, me llego una cobro mensual mas cara que mi plan",reclamo_cobro
+consulta: quiero cambiarme de compañia y mantener mi numero gracias,portabilidad
+"buenas, cmo pago mi cuenta",consulta_factura
+consulta: quiero hablar con alguien de atencion urgente,hablar_agente
+consulta: me siguen cobrando algo que cancele gracias,reclamo_cobro
+"hola, necesito que me atienda una persona lo antes posible",hablar_agente
+"hola necesito ayuda, hola necesito ayuda",saludo_ayuda
+"hola necesito ayuda, prefiero hablar con una persona por favor",hablar_agente
+necesito hacer una portabilidad de fibra por favor,portabilidad
+"buenas, quiero bajar mi plan movil",cambio_plan
+"buenas tardes, quiero dar de baja mi contrato",baja_servicio
+"disculpa, las luces del equipo estan en rojo?",soporte_equipo
+"oye, que planes tienen disponibles?",cambio_plan
+quiero desactivar mi contrato?,baja_servicio
+"hola, no hay senal de internet en mi casa",falla_internet
+me cobraron un servicio que no contrate lo antes posible,reclamo_cobro
+"hola, como pago mi cuenta?",consulta_factura
+"disculpa, sin conexion a internet desde esta manana?",falla_internet
+"ayuda, tengo que dar de baja la linea de un familiar porfa",baja_servicio
+"ayuda, como configuro mi decodificador lo antes posible",soporte_equipo
+"hola necesito ayuda, quiero dar de baja mi servicio de internet",baja_servicio
+"buenas, como reinicio el decodificador porfa",soporte_equipo
+"buenas, viajo a estados unidos la proxima semana, que debo hacer con mi chip",roaming_viaje
+"buenas, como configuro mi repetidor wifi gracias",soporte_equipo
+consulta: las luces del router estan en ojo urgente,soporte_equipo
+"hola, necesito un agente humano lo antes posible",hablar_agente
+"buens, requisitos para la portabilidad urgente",portabilidad
+"disculpa, como puedo revisar mi cuenta en la app",consulta_factura
+consulta: fecha de pago de mi cuenta porfa,consulta_factura
+"hola, fecha de pago de mi cuenta?",consulta_factura
+tienen paquetes para viajar a españa?,roaming_viaje
+"hola necesito ayuda, en que me puedes ayudar porfa",saludo_ayuda
+"ayuda, cuando vence mi boleta gracias",consulta_factura
+consult: se cae el internet cada rato,falla_internet
+"disculpa, como uso mi plan en el extranjero?",roaming_viaje
+consulta: como uso mi plan en el extranjero gracias,roaming_viaje
+consulta: se corta la conexion desde esta manana lo antes posible,falla_internet
+"hola necesito ayuda, quiero dar de baja mi contrato por favor",baja_servicio
+"hola necesito ayuda, quiero cambiarme de compania y mantener mi numero?",portabilidad
+comunicame con un supervisor,hablar_agente
+"buenas tardes, quiero traer mi numero a claro gracias",portabilidad
+"buenas, viajo a peru la proxima semana, que debo hacer con mi chip",roaming_viaje
+"buenas tardes, quiero ver mi cuenta porfa",consulta_factura
+"buenas, hola, tengo una consulta",saludo_ayuda
+"hola necesito ayuda, quiero mas velocidade n mi plan",cambio_plan
+quiero traer mi numero a claro lo antes posible,portabilidad
+"hola necesito ayuda, quiero ampliar los datos de mi plan",cambio_plan
+"buenas, como activo los datos en el extranjero",roaming_viaje
+cuanto cuesta usar datos en Peruporfa,roaming_viaje
+"oye, quiero activar roaming?",roaming_viaje
+consulta: me interesa subir de plan lo antes posible,cambio_plan
+"buenas tardes, exijo la devolucion de un cobro porfa",reclamo_cobro
+"hola necesito ayuda, quiero mas velocidad en mi plan",cambio_plan
+consulta: tienen paquetes para viajar a estados unidos lo antes posible,roaming_viaje
+consulta :como doy de baja mi contrato gracias,baja_servicio
+"ayuda, exijo la devolucion de un cobro porfa",reclamo_cobro
+"oye, requisitos para la portabilidad gracias",portabilidad
+mi boleta viene con un valor que no corresponde porfa,reclamo_cobro
+cuando vence mi boleta,consulta_factura
+"disculpa, no se como conectar el decodificador porfa",soporte_equipo
+"hola, el cobro de este mes esta mal",reclamo_cobro
+"buenas tardes, cual es el monto de mi cuenta porfa",consulta_factura
+"buenas, quiero traer mi numero a claro gracias",portabilidad
+"oye, buen dia gracias",saludo_ayuda
+"buenas, me comunican con un oprador",hablar_agente
+no encuentro mi estado de cuenta por favor,consulta_factura
+"voy a viajar a Mexico, funciona mi linea lo antes posible",roaming_viaje
+"hola, como me cambio de comañia sin perder mi numero",portabilidad
+consulta: cuando vence mi cuenta,consulta_factura
+consulta: el router hace ruido y se calienta lo antes posible,soporte_equipo
+la fibra esta caida por favor,falla_internet
+"hola necesito ayuda, no quiero hablar con un robot urgente",hablar_agente
+consulta: que puedes hacer por mi?,saludo_ayuda
+"hola, cuando vence mi factura",consulta_factura
+"buenas tardes, mi equipo no enciende",soporte_equipo
+como pago mi cuenta,consulta_factura
+"buenas tardes, buenas tardes por favor",saludo_ayuda
+"hola, cambiar mi plan actual por otro",cambio_plan
+"hola necesito ayuda, chao lo antes posible",saludo_ayuda
+"hola necesito ayuda, me comunican con un operador porfa",hablar_agente
+consulta: requisitos para la portabilidad gracias,portabilidad
+mi cuenta viene con un valor que no corresponde urgente,reclamo_cobro
+"hola, tienen paquetes para viajar a España por favor",roaming_viaje
+"oye, quiero portarme con mi linea actual por favor",portabilidad
+"hola necesito ayuda, el router se queda pegado?",soporte_equipo
+consulta: ayuda por favor,saludo_ayuda
+consulta: prefiero hablar con una persona por favorporfa,hablar_agente
+cancelen mi contrato por favor urgente,baja_servicio
+"buenas, ayuda urgente",saludo_ayuda
+buenas noches porfa,saludo_ayuda
+"hola, como pago mi cuenta porfa",consulta_factura
+"ayuda, la velocidad es pesima desde anoche por favor",falla_internet
+consulta: chao por favor,saludo_ayuda
+"consulta: viajo a Estados Unidos la proxima semana, que debo hacer con mi chip urgente",roaming_viaje
+"buenas, se cae el internet cada rato urgente",falla_internet
+necesito cancelar mi contrato,baja_servicio
+"disculpa, hola, quien eres lo antes posible",saludo_ayuda
+"hola necesito ayuda, mi cobro mensual viene con un valor que no corresponde",reclamo_cobro
+como doy de baja mi contrato,baja_servicio
+"hola, mi boleta viene con un valor que no corresponde por favor",reclamo_cobro
+como reinicioel router,soporte_equipo
+"buenas tardes, buenas noches por favor",saludo_ayuda
+"oye, no me funciona elw ifi gracias",falla_internet
+"disculpa, me interesa subi rde plan porfa",cambio_plan
+"buenas, necesito mi boleta de este mes por favor",consulta_factura
+"ayuda, como activo los datos en el extranjero por favor",roaming_viaje
+"ayuda, mi decodificador no enciende?",soporte_equipo
+"ayuda, quiero hablar con alguien de atencion porfa",hablar_agente
+"buenas, como me cambio de compañia sin perder mi numero urgente",portabilidad
+"ayuda, hola, tengo una consulta",saludo_ayuda
+"buenas tardes, no encuentro mi estado de cuenta gracias",consulta_factura
+"buenas tardes, me pueden ofrecer una mejor promocion de plan porfa",cambio_plan
+"ayuda, prefiero hablar con una persona por favor lo antes posible",hablar_agente
+"buenas tardes, quiero hablar cno alguien de atencion",hablar_agente
+"hola, tengo lentitud en la red gracias",falla_internet
+consulta: quiero reclamar un cobro indebido lo antes posible,reclamo_cobro
+"hola, quiero dar de baja mi plan porfa",baja_servicio
+"oye, quiero hablar con alguien de atencion porfa",hablar_agente
+"buenas, quiero dar de baja mi linea por favor",baja_servicio
+"disculpa, no hay senal de internet en mi casa",falla_internet
+"hola,quiero cambiar mi plan movil gracias",cambio_plan
+consulta: tengo que dar de baja la linea de un familiar gracias,baja_servicio
+"buenas tardes, la velocidad es pesima hace dos dias",falla_internet
+"oye, comunicame con un supervisor",hablar_agente
+consulta: quiero reclamar por el monto de mi cuenta gracias,reclamo_cobro
+"buenas tardes, necesito un agente humano",hablar_agente
+"hola necesito ayuda, quiero traer mi numero a claro?",portabilidad
+"buenas, mi repetidor wifi no enciende urgente",soporte_equipo
+"hloa necesito ayuda, quiero bajar mi plan de fibra porfa",cambio_plan
+"buenas tardes, hola ugente",saludo_ayuda
+necesito que me atienda una persona porfa,hablar_agente
+"disculpa, como me cambio de compañia sin perder mi numero gracias",portabilidad
+"ayuda, quiero reclamar por el monto de mi boleta urgente",reclamo_cobro
+el cobro de este mes esta mal urgente,reclamo_cobro
+"oye, quiero terminar mi servicio de internet con ustedes?",baja_servicio
+"ayuda, cancelen mi servicio de television por favor por favor",baja_servicio
+"buenas tardes, tengo que dar de baja la linea de un familiar gracias",baja_servicio
+"hola necesito ayuda, fecha de pago de mi cuenta por favor",consulta_factura
+"buenas tardes, no reconozco un cargo en mi factura",reclamo_cobro
+cambiar mi plan actual por otro?,cambio_plan
+"buenas tardes, cual es mi saldo pendiente porfa",consulta_factura
+"buenas, quiero traer mi numero a claro",portabilidad
+consulta: ayuda gracias,saludo_ayuda
+como porto mi numero urgente,portabilidad
+consulta: cambiar mi plan actual por otro porfa,cambio_plan
+consulta: fecha de pago de mi cuenta lo antes posible,consulta_factura
+quiero activar roaming lo antes posible,roaming_viaje
+"hola necesito ayuda, se me trabo el decodifciador",soporte_equipo
+"consulta: voy a viajar a argentina, funciona mi linea porfa",roaming_viaje
+"buenas, comunicame con n supervisor",hablar_agente
+"hola, tengo una consulta por favor",saludo_ayuda
+"ayuda, derivame con un asesor porfa",hablar_agente
+quiero traer mi numero a claro,portabilidad
+"oye, pasame con una persona real gracias",hablar_agente
+"ayuda, donde puedo descargar mi cobro mensual?",consulta_factura
+"disculpa, me cobarron un servicio que no contrate",reclamo_cobro
+"oy, derivame con un asesor urgente",hablar_agente
+"ayuda, necesito que me atienda una persona?",hablar_agente
+"oye, no encuentro mi cobro mensual urgente",consulta_factura
+"buenas tardes, quiero terminar mi servicio de internet con ustedes?",baja_servicio
+"hola, quiero traer mi numero a clro porfa",portabilidad
+"disculpa, necesito que revisen un cargo extra en mi cuenta por favor",reclamo_cobro
+"buenas tardes, como me cambio de cmopania sin perder mi numero por favor",portabilidad
+"ayuda, cuando vence mi cuenta?",consulta_factura
+"buenas tardes, como uso mi plan en el extranjero porfa",roaming_viaje
+"hol necesito ayuda, el equipo hace ruido y se calienta",soporte_equipo
+"oye, tienne paquetes para viajar a España porfa",roaming_viaje
+"hola necesito ayuda, necesito hacer una portabilidad de hogar por favor",portabilidad
+"buenas, chao porfa",saludo_ayuda
+"ayuda, las luces del decodificador estan en rojo gracias",soporte_equipo
+"hola necesito ayuda, necesito que revisen un cargo xetra en mi cuenta por favor",reclamo_cobro
+"disculpa, quiero cambiar mi plan de fibra?",cambio_plan
+"buenas, necesito un agente humano por fvaor",hablar_agente
+quiero ver mi cuenta urgente,consulta_factura
+en que me puedes ayudar?,saludo_ayuda
+buenas tardes por favor,saludo_ayuda
+como activo los datos en el extranjero urgente,roaming_viaje
+cuando vence mi factura?,consulta_factura
+quiero reclamar un cobro indebido gracias,reclamo_cobro
+consulta: quiero cambiar mi plan de fibra urgente,cambio_plan
+"disculpa, voy a viajar a argentina, funciona mi linea lo antes posible",roaming_viaje
+"buenas tardes, como reinicio el router gracias",soporte_equipo
+"buenas, exijo la devolucion de un cobro?",reclamo_cobro
+notengo internet?,falla_internet
+"disculpa, necesito mi factura de este mes gracias",consulta_factura
+tienen paquetes para viajar a Brasil porfa,roaming_viaje
+"oye, quiero un plan ocn mas gigas urgente",cambio_plan
+consulta: quiero hablar con un ejecutivo,hablar_agente
+consulta: hay planes mas baratos,cambio_plan
+como puedo revisar mi cuenta en la app?,consulta_factura
+"ayuda, me cobraron de msa en mi cobro mensual por favor",reclamo_cobro
+"oye, quiero cambiarme de compañia y mantener mi numero porfa",portabilidad
+como restauro el router de fabrica?,soporte_equipo
+"disculpa, pasame con una persona real?",hablar_agente
+"buenas, quiero hacer la portabilidad de mi numero porfa",portabilidad
+"buenas tardes, quiero dar de baja mi linea urgente",baja_servicio
+"disculpa, necesito mi cuenta de este mes?",consulta_factura
+necesito un plan de internet mejor urgente,cambio_plan
+cuanto debo este mes urgente,consulta_factura
+"hola necesito ayuda, necesito que revisen un cargo extra en mi cuenta",reclamo_cobro
+"hola necesito ayuda, quiero cambiar la clave del wifi",soporte_equipo
+comunicame con un supervisor?,hablar_agente
+"oye, quiero cambiar la clave del wifi",soporte_equipo
+"hola necesito ayuda, mi repetidor wifi no enciende",soporte_equipo
+"hola, quiero usar mi celular en Mexico",roaming_viaje
+"disculpa, la velocidad es pesima hace dos dias gracias",falla_internet
+necesito cancelar mi contrato por fvor,baja_servicio
+"buenas tardes, se corta la conexion hace una semana",falla_internet
+consulta: hola necesito ayuda urgente,saludo_ayuda
+mi internet esta muy lento por favor,falla_internet
+quiero cambiar mi plan de fibra,cambio_plan
+"hola, hay planes mas baratos gracias",cambio_plan
+"oye, quiero desactivar mi linea",baja_servicio
+"oye, cual es el monto de mi cuenta gracias",consulta_factura
+"buenas, chao?",saludo_ayuda
+como configuro mi repetidor wifi,soporte_equipo
+"disculpa, como puedo revisar mi cobro mensual en la app",consulta_factura
+"hola necesito ayuda, me cobraron de mas en mi estado de cuenta urgente",reclamo_cobro
+"buenas tardes, no quiero hablar con un robot",hablar_agente
+quiero cambiar la clave del wifi graias,soporte_equipo
+se cae el internt cada rato por favor,falla_internet
+consulta: las luces del router estan en rojo lo antes psoible,soporte_equipo
+quiero portarme con mi linea actual,portabilidad
+"bueans, mi internet esta muy lento lo antes posible",falla_internet
+como configuro mi modem gracias,soporte_equipo
+consulta: quiero un plan con mas gigas,cambio_plan
+"buenas, necesito hacer una portabilidad de celular lo antes posible",portabilidad
+"disculpa, gracias?",saludo_ayuda
+"hola, voy a viajar a España, funciona mi linea",roaming_viaje
+consulta: derivame con un asesor por favor,hablar_agente
+consulta: internet intermitente desde anoche lo antes posible,falla_internet
+"hola necesito ayuda, quiero cambiar mi plan de celular",cambio_plan
+"hola necesito ayuda, quiero hablar con un ejecutivo",hablar_agente
+"disculpa, tengo lentitud en la red",falla_internet
+"hola, quiero hacer la portabilidad de mi numero gracias",portabilidad
+"disculpa, quiero portarme con mi linea actual",portabilidad
+consulta: como me cambio de compañia sin perder mi numero,portabilidad
+"disculpa, buen dia urgente",saludo_ayuda
+"hola necesito ayuda, quiero hacer la portabilidad de mi numero porfa",portabilidad
+"buenas tardes, quiero hacer la portabilidad de mi numero lo antes posible",portabilidad
+"hola necesito yauda, como restauro el repetidor wifi de fabrica lo antes posible",soporte_equipo
+"buenas tardes, planes de roaming para españa gracias",roaming_viaje
+como pago mi cuenta gracias,consulta_factura
+como puedo revisar mi estado de cuenta en la app,consulta_factura
+consulta: me voy de viaje y necesito internet en el celular porfa,roaming_viaje
+hola gracias,saludo_ayuda
+quiero anular mi plan de fibra gracias,baja_servicio
+donde veo el detalle de mi cobro mensual por favor,consulta_factura
+"buenas tardes, como reinicio el decodificador",soporte_equipo
+"hola, no reconozco un cargo en mi cuenta",reclamo_cobro
+"buenas tardes, quiero usar mi celular en mexico por favor",roaming_viaje
+tengo que dar de baja la linea de un familiar,baja_servicio
+"hola necesito ayuda, no se como conectar el repetidor wifi urgente",soporte_equipo
+"hola, tengo una consulta urgente",saludo_ayuda
+"ayuda, quiero un plan con mas gigas porfa",cambio_plan
+"ayuda, quiero usar mi celular en Preu?",roaming_viaje
+"hola, me voy a cambiar de compañia, quiero cancelar la linea",baja_servicio
+"buenas tardes, me llego una factura mas cara que mi plan lo antes posible",reclamo_cobro
+"hola necesito ayuda, como uso mi plan en el extranjero urgente",roaming_viaje
+cual es el monto de mi cuenta,consulta_factura
+"ayuda, necesito mi boleta de este mes",consulta_factura
+me voy de viaje y necesito internet en el celular urgente,roaming_viaje
+"disculpa, como configuro mi modem",soporte_equipo
+requisitos para la portabilidad urgente,portabilidad
+"hola, internet intermitente desde ayer",falla_internet
+"disculpa, hola, quien eres por favor",saludo_ayuda
+"ayuda, hay un cobro duplicado en mi boleta porfa",reclamo_cobro
+"oye, prefiero hablar con una persona por favor gracias",hablar_agente
+"hola necesito ayuda, quiero desactivar mi linea lo antes posible",baja_servicio
+"hola,que puedes hacer por mi",saludo_ayuda
+"oye, no se como conectar el router urgente",soporte_equipo
+"hola, no reconozco un cargo en mi factura lo antes posible",reclamo_cobro
+"ayuda, donde puedo descargar mi estado de cuenta",consulta_factura
+consulta: necesito que revisen un cargo etra en mi cuenta gracias,reclamo_cobro
+cambiar mi plan actual por otro gracias,cambio_plan
+"buenas, quiero saber cuanto tengo que pagar porfa",consulta_factura
+"buenas, quiero terminar mi servicio de internet con ustedes por favor",baja_servicio
+ayuda gracias,saludo_ayuda
+"disculpa, cual es mi saldo pendiente urgente",consulta_factura
+"hola necesito ayuda, buenas noches gracias",saludo_ayuda
+"buenas tardes, exijo la devolucion de un cobro",reclamo_cobro
+no tengo internet por favor,falla_internet
+me comunican con un operador urgente,hablar_agente
+consulta: me cmunican con un operador,hablar_agente
+"hola necesito ayuda, hay planes mas baratos por favor",cambio_plan
+"hola necesito ayuda, exijo la devolucion de un cobro por favor",reclamo_cobro
+necesito instalar elr outer nuevo?,soporte_equipo
+"hola, ya no quiero el servicio",baja_servicio
+"buenas tardes, se me trabo el equipo gracias",soporte_equipo
+"ayuda, necesito un agente humano",hablar_agente
+"hola necesito ayuda, quiero traer mi numero a claro porfa",portabilidad
+"buenas tardes, buenas noches?",saludo_ayuda
+"hola necesito ayuda, se cae el internet cada rato por favor",falla_internet
+"buenas tardes, necesito hacer una portabilidad de internet",portabilidad
+"buenas tardes, viajo a estados unidos la proxima semana, que debo hacer con mi chip",roaming_viaje
+que puedes hacer por mi por favor,saludo_ayuda
+como restauro el equipo de fabrica,soporte_equipo
+"hola, quiero ver mi estado de cuenta lo antes posible",consulta_factura
+hay planes mas baratos gracias,cambio_plan
+"disculpa, la fibra esta caida por favor",falla_internet
+"buenas tardes, como configuro mi repetidor wifi lo antes posible",soporte_equipo
+"ayuda, planes de roaming para estados unidos lo antes posible",roaming_viaje
+quiero desactivar mi plan,baja_servicio
+hola urgente,saludo_ayuda
+quiero dar de baja mi plan porfa,baja_servicio
+"ayuda, buenas noches",saludo_ayuda
+"buensa, necesito un plan movil mejor?",cambio_plan
+"buenas tardes, como uso mi plan en el extranjero",roaming_viaje
+"disculpa, hay un cobro duplicado en mi cuenta gracias",reclamo_cobro
+"buenas tardes, como restauro el decodificador de fabrica lo antes posible",soporte_equipo
+"buenas tardes, como porto mi numero lo antes posible",portabilidad
+"oye, necesito instalar el decodificador nuevo porfa",soporte_equipo
+"disculpa, muchas gracias, eso era todo",saludo_ayuda
+"buenas, cuanto emora la portabilidad gracias",portabilidad
+consulta: sin conexion a internet hace una semana porfa,falla_internet
+"hola necesito ayuda, cambiar mi plan actual por otro por favor",cambio_plan
+"oye, fecha de pago de mi cuenta gracias",consulta_factura
+requisitos para la portabilidad gracias,portabilidad
+"ayuda, cual es mi saldo pendiente",consulta_factura
+"hola necesito ayuda, necesito cancelar mi contrato?",baja_servicio
+me cobraron un servicio que no contrate gracias,reclamo_cobro
+"oye, me llego una cobro mensual mas cara que mi plan",reclamo_cobro
+"oye, quiero hablar con un ejecutivo por favor",hablar_agente
+consulta: me siguen cobrando algo que cancele porfa,reclamo_cobro
+consulta: cancelen mi plan por favor?,baja_servicio
+"oye, viajo a peru la proxima semana, que debo hacer con mi chip",roaming_viaje
+disculpa ayuda lo antes posible,saludo_ayuda
+"hola, no me funcionae l wifi",falla_internet
+"disculpa, necesito cancelar mi contrato gracias",baja_servicio
+"oye, el cobro de este mes esta mal",reclamo_cobro
+"disculpa, chao por favor",saludo_ayuda
+"hola, las luces del router estan en rojo",soporte_equipo
+"oye, planes de roaming para Brasil urgente",roaming_viaje
+consulta: quiero terminar mi servicio de television con ustedes,baja_servicio
+"buenas, como configuro mi modem?",soporte_equipo
+consulta: cuanto demora la portabilidad porfa,portabilidad
+"hola necesito ayuda, cual es mi saldo pendiente porfa",consulta_factura
+"hola, donde puedo descargar mi cobro mensual",consulta_factura
+"oye, buen dia por favor",saludo_ayuda
+consulta: no tengo nternet,falla_internet
+"oye, se corta la conexion desde esta manana porfa",falla_internet
+tienen paquetes parav iajar a mexico,roaming_viaje
+"ayuda, se cae el internet cada rato gracias",falla_internet
+consutla: necesito cancelar mi contrato,baja_servicio
+"oye, hola",saludo_ayuda
+consulta: me pueden enviar la factura al correo,consulta_factura
+"ayuda, el cobro de este mes esta mal lo antes posible",reclamo_cobro
+"buenas tardes, quiero ampliar los datos de mi plan?",cambio_plan
+"hola necesito ayuda, necesito un agente humano",hablar_agente
+"hola necesito ayuda, cual es mi saldo pendiente lo antes posible",consulta_factura
+"ayuda, como activo los datos en el extranjero",roaming_viaje
+"disculpa, planes de roaming para estados unidos",roaming_viaje
+consulta: mi internet esta muy lento porfa,falla_internet
+cual es mi saldo pendiente lo ates posible,consulta_factura
+"buenas, me llego una cobro mensual mas cara que mi plan lo antes posible",reclamo_cobro
+"ayuda, fecha de pago de mi cuenta gracias",consulta_factura
+"buenas tardes, ya no quiero el servicio",baja_servicio
+"oye, cambiar mi plan actual por otro",cambio_plan
+"hola, fecha de pago de mi cuenta urgente",consulta_factura
+"ayuda, cancelen mi plan por favor urgente",baja_servicio
+"oye, me pueden ofrecer una mejor promocion de plan porfa",cambio_plan
+"hola, necesito instalar el equipo nuevo?",soporte_equipo
+"disculpa, buenas noches urgente",saludo_ayuda
+"hola necesito ayuda, quiero dar de baja mi servicio de internet lo antes posible",baja_servicio
+cual es el monto de mi boleta urgente,consulta_factura
+"hola necesito ayuda, necesito que revisen un cargo extra en mi cuenta urgente",reclamo_cobro
+"oye, no encuentro mi cobro mensual",consulta_factura
+"hola necesito ayuda, hay un cobro duplicado en mi factura?",reclamo_cobro
+"ayuda, cual es mi saldo pendiente porfa",consulta_factura
+no reconozco un cargo en mi boleta gracias,reclamo_cobro
+consulta: necesito que me atienda una persona por favor,hablar_agente
+cuanto edmora la portabilidad por favor,portabilidad
+quiero hablar con un ejecutivo urgente,hablar_agente
+"ayuda, hay planes mas baratos",cambio_plan
+"hola, tengo que dar de baja la linea de un familiar gracias",baja_servicio
+"hola, no encuentro mi cuenta lo antes posible",consulta_factura
+la fira esta caida,falla_internet
+"disculpa, mi internet esta muy lento lo antes posible",falla_internet
+"hola, quiero portarme con mi linea actual urgente",portabilidad
+"hola necesito ayuda, planes de roaming para españa",roaming_viaje
+"hola necesito ayuda, quiero ampliar los datos de mi plan por favor",cambio_plan
+"ayuda, me interesa subir de plan por favor",cambio_plan
+"disculpa, n otengo internet",falla_internet
+consulta: como me cambio de compania sin perder mi numero lo antes posible,portabilidad
+"ayuda, cuanto cuesta usar datos en mexico porfa",roaming_viaje
+quiero desactivar mi plan por favor,baja_servicio
+"hola necesito ayuda, quiero cambiar la clave del wifi por favor",soporte_equipo
+"disculpa, necesito hacer una portabilidad de celular gracias",portabilidad
+consulta: quiero traer mi numero a claro,portabilidad
+consulta: cual es el monto de mi cobro mensual urgente,consulta_factura
+consulta: cuando vence mi estado de cuenta,consulta_factura
+"disculpa, cancelen mi plan por favor urgente",baja_servicio
+"disculpa, cual es el monto de mi estado de cuenta",consulta_factura
+"disculp, no encuentro mi estado de cuenta?",consulta_factura
+"hola necesito ayuda, hola, tengo una consulta?",saludo_ayuda
+planes de roaming para argentina gracias,roaming_viaje
+quiero cambiar la clave del wifi?,soporte_equipo
+pasame con una persona real gracias,hablar_agente
+"hola necesito ayuda, exijo la devolucion de un cobro gracias",reclamo_cobro
+"ayuda, me voy de viaje y necesito internet en el celular lo antes posible",roaming_viaje
+"ayuda, hola necesito ayuda",saludo_ayuda
+quiero desactivar mi contrato lo antes posible,baja_servicio
+"hola, derivame on un asesor",hablar_agente
+"hola necesito ayuda, quiero usar mi celular en Peru porfa",roaming_viaje
+"disculpa, me voy de viaje y necesito internet en el celular?",roaming_viaje
+"buenas, quiero reclamar por el mont de mi boleta",reclamo_cobro
+sin conexion a internet desde ayer porfa,falla_internet
+me pueden enviar la estado de cuenta al correo porfa,consulta_factura
+buenas noches,saludo_ayuda
+"buenas tardes, quiero reclamar un cobro indebido porfa",reclamo_cobro
+consulta: no se como conectar el repetidor wifi urgente,soporte_equipo
+quiero hablar con alguien de atencion,hablar_agente
+como reinicio el repetidor wifi lo antes posible,soporte_equipo
+"ayuda, hola",saludo_ayuda
+"buenas, quiero reclamar por el monto de mi cobro mensual gracias",reclamo_cobro
+quiero anular mi plan movil urgente,baja_servicio
+"disculpa, no quiero hablar con un robot?",hablar_agente
+"disculpa, planes de roaming para argentina porfa",roaming_viaje
+consulta: donde puedo descargar mi cuenta urgente,consulta_factura
+donde veo el detalle de mi cobro mensual gracias,consulta_factura
+no tengo internet porfa,falla_internet
+"buenas, quiero desactivar mi servicio de internet por favor",baja_servicio
+"oye, necesito instalar el modem nuevo?",soporte_equipo
+"disculpa, como porto mi numero por favor",portabilidad
+comunicame con un supervisor gracias,hablar_agente
+"buenas tardes, no em funciona el wifi porfa",falla_internet
+"disculpa, quiero traer mi numero a claro?",portabilidad
+"disculpa, cual es mi saldo pendiente gracias",consulta_factura
+"ayuda, cuanto cuesta usar datos en Peru?",roaming_viaje
+"disculpa, se me trabo el equipo por favor",soporte_equipo
+"buenas, la velocidad es pesima desde esta manana porfa",falla_internet
+quiero ver mi cuenta porfa,consulta_factura
+"buenas, que puedes hacer por mi lo antes posible",saludo_ayuda
+"hola, quiero hacer la portabilidad de mi numero porfa",portabilidad
+"buenas tards, mi internet esta muy lento porfa",falla_internet
+"hola necesito ayuda, quiero hablar con alguien de atencion porfa",hablar_agente
+"disculpa, necesito un agente humano lo antes posible",hablar_agente
+"hola necesito ayuda, como puedo revisar mi cobro mensual en la app",consulta_factura
+"disculpa, el modem hace ruido y se calienta",soporte_equipo
+"buenas, quiero anular mi plan de celular gracias",baja_servicio
+tengo lentitud en la red,falla_internet
+"ayuda, quiero hablar con alguien de atencion",hablar_agente
+"muchas gracias, eso era todo",saludo_ayuda
+"hola necesito ayuda, quiero hacer la portabilidad de mi numero",portabilidad
+"ayuda, no me funciona el wifi?",falla_internet
+"oye, necesito cancelar mi contrato porfa",baja_servicio
+fecha de pago de mi cuent gracias,consulta_factura
+"buenas, el router hace ruido y se calienta?",soporte_equipo
+el modem se quedap egado porfa,soporte_equipo
+"oye, que puedes hacer por mi",saludo_ayuda
+"oye, derivame con un asesor urgente",hablar_agente
+"disculpa, omo doy de baja mi servicio de internet",baja_servicio
+"oye, quiero portarme con mi linea actual porfa",portabilidad
+"buenas, las luces del repetidor wifi estan en rojo?",soporte_equipo
+"hola, me interesa subir de plan",cambio_plan
+"consulta: viajo a rgentina la proxima semana, que debo hacer con mi chip lo antes posible",roaming_viaje
+"buenas tardes, me voy a cambiar de compañia, quier ocancelar la linea gracias",baja_servicio
+"disculpa, necesito mi estado de cuenta de este mes porfa",consulta_factura
+"oye, interneti ntermitente hace una semana gracias",falla_internet
+"ayuda, se corta la conexion desde ayer?",falla_internet
+"disculpa, necesito un plan de celular mejor lo antes posible",cambio_plan
+"ayuda, la velocidad es pesima desde esta manana lo antes posible",falla_internet
+"hola necesito ayuda, me pueden ofrecer una mejor promocion de plan urgente",cambio_plan
+"bunas tardes, cuanto demora la portabilidad",portabilidad
+"oye, me quiero cambiar a claro con mi mismo numero lo antes posible",portabilidad
+"buenas, no encuentro mi factura?",consulta_factura
+quiero dar de baja mi servicio de television gracias,baja_servicio
+"buenas, la fibra esta caida lo antes posible",falla_internet
+"disculpa, buen dia",saludo_ayuda
+quiero desactivar mi servicio de television,baja_servicio
+"hola, pasame con una persona real gracias",hablar_agente
+"oye, quiero ampliar los datos de mi plan gracias",cambio_plan
+"ayuda, hay planes mas baratos porfa",cambio_plan
+"oye, necesito que revisen un cargo extra en mi cuenta",reclamo_cobro
+"buenas tardes, tienen paquetes para viajar a Brasil porfa",roaming_viaje
+consulta: quireo un plan con mas gigas gracias,cambio_plan
+"hola, tengo una consulta",saludo_ayuda
+cuanto demora la portabilidad gracias,portabilidad
+"oye, quiero mas velocidad en mi plan porfa",cambio_plan
+"discula, la velocidad es pesima desde ayer lo antes posible",falla_internet
+"disculpa, me comunican con uno perador gracias",hablar_agente
+"disculpa, se cort ala conexion hace una semana gracias",falla_internet
+"buenas tardes, viajo a Brasil la proxima semana, que debo hacer con mi chip?",roaming_viaje
+"buenas tardes, me llego una cuenta mas cara que mi plan",reclamo_cobro
+"disculpa, quiero usar mi celular en españa",roaming_viaje
+"disculpa, necesito cancelar mi contrato",baja_servicio
+"oye, necesito un plan de hogar mejor",cambio_plan
+como rienicio el decodificador urgente,soporte_equipo
+"buenas, como porto mi numero",portabilidad
+"hola, quiero reclamar un cobro indebido lo antes posible",reclamo_cobro
+"hola necesito ayuda, requisitos para la portabilidad",portabilidad
+"hola necesito ayuda, derivame con un asesor urgente",hablar_agente
+"ayuda, me pueden ofrecer una mejor promocion de plan gracias",cambio_plan
+"oye, que puedes hacer por mi gracias",saludo_ayuda
+"hola, quiero un plan con mas gigas lo antes posible",cambio_plan
+"buenas tardes, me voy a cambiar de compañia, quiero cancelar la linea",baja_servicio
+"hola necesito ayuda, se corta la conexion desde ayer urgente",falla_internet
+"oye, las luces del decodificador estan en rojo por favor",soporte_equipo
+"buenas tardes, necesito hacer una portabilidad d fibra urgente",portabilidad
+"buenas tardes, hola, quen eres urgente",saludo_ayuda
+"disculpa, ya no quiero el servicio porfa",baja_servicio
+"hola necesito ayuda, quiero ampliar los datos de mi plan urgente",cambio_plan
+consulta: la velocidad es pesima desde anoche gracias,falla_internet
+"ayuda, cuando vence mi boleta por favor",consulta_factura
+"buenas tardes, quiero bajar mi plan de internet urgente",cambio_plan
+requisitos para la portabilidad porfa,portabilidad
+"disculpa, necesito instalar el modem nuevo",soporte_equipo
+"disculpa, no tengo internet",falla_internet
+ayuda,saludo_ayuda
+"disculpa, quiero bajar mi plan movil",cambio_plan
+"ayuda,q uiero desactivar mi contrato por favor",baja_servicio
+consulta: necesito hacer una portabilidad de celular lo antes posible,portabilidad
+consulta: mi internet esta muy lento,falla_internet
+pasame con una persona real?,hablar_agente
+"buenas tardes, tienen paquetes para viajar a brasil?",roaming_viaje
+"buenas, que puedes hacer por mi urgente",saludo_ayuda
+"hola necesito ayuda, se corta la conexion desde esta manana",falla_internet
+"buenas tardes, necesito cancelar mi contrato por favor",baja_servicio
+consulta: quiero usar mi celular en España urgente,roaming_viaje
+"hola necesito ayuda, quiero dar de baja mi linea por favor",baja_servicio
+"hola necesito ayuda, cual es mi saldo pendiente",consulta_factura
+"disculpa, me voy a cambiar de compañia, quiero cancelar la linea lo antes posible",baja_servicio
+se me trabo el repetidor wifi urgente,soporte_equipo
+"disculpa, quiero cambiar la clave del wifi",soporte_equipo
+la velocidad es pesima hace dos dias?,falla_internet
+como doy de baja mi servicio de television?,baja_servicio
+"hola necesito ayuda, no se como conectar el equipo por favor",soporte_equipo
+"voy a viajar a espana, funciona mi linea",roaming_viaje
+"buenas tardes, quiero hablar con laguien de atencion porfa",hablar_agente
+"disculpa, se corta la conexion desde ayer urgente",falla_internet
+"disculpa, muchas graias, eso era todo gracias",saludo_ayuda
+"buenas, tienen paquetes para viajar a argentina lo antes posible",roaming_viaje
+"hola, quiero anular mi plan de celular",baja_servicio
+"disculpa, buend ia lo antes posible",saludo_ayuda
+"hola, quiero dar de baja mi servicio ed television urgente",baja_servicio
+"consulta: hola, tengo una consulta",saludo_ayuda
+"hola necesito ayuda, gracias",saludo_ayuda
+"buenas tardes, necesito un plan de celular mejor",cambio_plan
+"hola necesito ayuda, hay planes mas baratos",cambio_plan
+"oye, quiero cambiar la clave del wifi porfa",soporte_equipo
+"hola necesito ayuda, exijo la devolucion de un cobro porfa",reclamo_cobro
+"buenas tardes, quiero cambiar mi plan de celular porfa",cambio_plan
+el cobro de este mes esta mal por favor,reclamo_cobro
+"oye, me quiero cambiar a claro con mi mismo numero por favor",portabilidad
+"ayuda, se cae el internet cada rato",falla_internet
+"oye, como doy de baja mi linea gracias",baja_servicio
+consulta: comunicame con un suprevisor,hablar_agente
+ayuda por favor,saludo_ayuda
+necesito m estado de cuenta de este mes porfa,consulta_factura
+cual es mi saldo pendiente lo antes posible,consulta_factura
+"hola necesito ayuda, cuanto cuesta usar datos en Estados Unidos gracias",roaming_viaje
+"buenas tardes, exijo la devolucion de un cobro urgente",reclamo_cobro
+"disculpa, como configuro mi decodificador",soporte_equipo
+"buenas tardes, quiero bajar mi plan de celular urgente",cambio_plan
+consulta: quiero terminar mi plan con ustedes,baja_servicio
+"hola, como configuro mi decodificador",soporte_equipo
+el cobro de eset mes esta mal por favor,reclamo_cobro
+"buenas, como restauro el repetidor wifi de fabrica lo antes posible",soporte_equipo
+"oye, cuanto debo este mes gracias",consulta_factura
+"oye, no se como conectar el equipo",soporte_equipo
+cual es mi saldo pendiente por favor,consulta_factura
+se cae el internet cada rato,falla_internet
+"disculpa, cuanto cuesta usar datos en peru",roaming_viaje
+"buenas, mi repetidor wifi no enciende lo antes posible",soporte_equipo
+quiero anular mi plan de celular,baja_servicio
+"buenas, necesito un plan de celular mejor pofra",cambio_plan
+consulta: me cobraron un servicio que no contrate urgente,reclamo_cobro
+"disculp, la fibra esta caida?",falla_internet
+"oye, me voy a cambiar de compañia, quiero cancelar la linea",baja_servicio
+"oye, sin conexion a internet hace dos dias",falla_internet
+"hola, quiero reclamar por el monto de mi boleta porfa",reclamo_cobro
+"hola, necesito un agete humano",hablar_agente
+"buenas tardes, planes de roaming para brsail?",roaming_viaje
+cual es mi saldo pendiente,consulta_factura
+"disculpa, no encuentro mi cobro mensual gracias",consulta_factura
+"buenas tardes, quiero dar de baja mi contrato por favor",baja_servicio
+"buenas, cambiar mi plan actual por otro urgente",cambio_plan
+"buenas tardes, quiero hablar con un ejecutivo urgente",hablar_agente
+"buenas, donde puedo descargar mi factura urgente",consulta_factura
+la fibra esta caida,falla_internet
+"buenas tardes, me llego una cuenta mas cara que mi plan porfa",reclamo_cobro
+"buenas, muchas gracias, eso era todo?",saludo_ayuda
+consulta: quiero portarme con mi linea actual?,portabilidad
+"viajo a argentina la proxima semana, que debo hacer con mi chip urgente",roaming_viaje
+"buenas tardes, cambiar mi plan actual por otro",cambio_plan
+"hola necesito ayuda, como puedo revisar mi cuenta en la app por favor",consulta_factura
+"ayuda, como activo los datos en el extranjero lo antes posible",roaming_viaje
+"oye, mi modem no enciende lo antes posible",soporte_equipo
+"hola necesito ayuda, requisitos para la portabilidad gracias",portabilidad
+tengo lentitud en la red urgente,falla_internet
+"hola, quiero desactivar mi plan urgente",baja_servicio
+"ayuda, quiero bajar mi plan e fibra lo antes posible",cambio_plan
+"buenas, tengo que dar de baja la linea de un familiar",baja_servicio
+"buenas tardes, quiero activar roaming gracias",roaming_viaje
+"disculpa, quiero usar mi celular en Estados Unidos urgente",roaming_viaje
+"disclpa, no tengo internet porfa",falla_internet
+"buenas, en que me puedes ayudar",saludo_ayuda
+consulta: como me cambio de compañia sin perder mi numero porfa,portabilidad
+consulta: como activo los datos en el extranjero urgente,roaming_viaje
+"buenas tardes, quiero desactivar mi plan lo antes posible",baja_servicio
+necesito un plan de celular meor gracias,cambio_plan
+"buenas tardes, quiero usar mi celular en espana porfa",roaming_viaje
+"oye, ayuda lo antes posible",saludo_ayuda
+"oye, pasame con una persona real por favor",hablar_agente
+"ayuda, hay planes mas baratos gracias",cambio_plan
+"buenas tardes, en que me puedes ayudar",saludo_ayuda
+"hola necesito ayuda, comunicame con un upervisor porfa",hablar_agente
+"hola, comunicame con un supervisor",hablar_agente
+quiero traer mi numero a claro?,portabilidad
+las luces del modem estan ne rojo,soporte_equipo
+"consulta: viajo a Mexico la proxima semana, que debo hacer con mi chip",roaming_viaje
+"buenas tardes, me comunican con un operador",hablar_agente
+consulta: planes de roaming para Mexico lo antes posible,roaming_viaje
+"oye, cual es el monto de mi boleta",consulta_factura
+"disculpa, prefiero hablar con una persona por favor",hablar_agente
+"disculpa, cuanto demora la portabilidad porfa",portabilidad
+consulta: quiero ampliar los datos de mi plan gracias,cambio_plan
+"ayuda, me pueden ofrecer una mejor promocion de plan por favor",cambio_plan
+"disculpa, derivame con un asesor porfa",hablar_agente
+"buenas, ayuda por favor",saludo_ayuda
+"buenas, como doy de baja mi plan lo antes posible",baja_servicio
+"hola, como pago mi cuenta",consulta_factura
+en que me puedes ayudar,saludo_ayuda
+"buenas, requisitos para la portabilidad por favor",portabilidad
+"disculpa, requisitos para la portabilidad gracias",portabilidad
+"buenas, el cobro de este mes esta mal urgente",reclamo_cobro
+"hola necesito ayuda, necesito instalar el modem nuevo?",soporte_equipo
+fecha de pago de mi cuenta porfa,consulta_factura
+"buenas, requisitos para la portabilidad",portabilidad
+internet intermitente desde ayer,falla_internet
+"buenas, quiero cambiar la clave del wifi",soporte_equipo
+"hola, pasame con una persona real porfa",hablar_agente
+necesito un plan de hogar mejor urgente,cambio_plan
+"oye, como activo los datos en el extranjero?",roaming_viaje
+"oye, necesito un plan de internet mejor lo antes posible",cambio_plan
+"oye, viajo a Estados Unidos la proxima semana, que debo hacer con mi chip",roaming_viaje
+"ayuda, como reinicio el modem",soporte_equipo
+"hola, necesito instalar el router nuevo lo antes posible",soporte_equipo
+"buenas, sin conexion a internet hace una semana lo antes posible",falla_internet
+"hola, me voy a cambiar de compañia, quiero cancelar la linea por favor",baja_servicio
+"buenas, viajo a españa la proxima semana, que debo hacer con mi chip por favor",roaming_viaje
+"ayuda, me voy a cambiar de compañia, quiero cnacelar la linea porfa",baja_servicio
+"ayuda, quiero amplia los datos de mi plan",cambio_plan
+"oye, buenas tardes porfa",saludo_ayuda
+"ayuda, el cobro de este mes esta mal porfa",reclamo_cobro
+no reconozco un crgo en mi boleta porfa,reclamo_cobro
+"disculpa, cual es mi saldo pendiente porfa",consulta_factura
+"viajo a peru la proxima semana, que debo hacer con mi chip urgente",roaming_viaje
+"ayuda, fecha de pag ode mi cuenta porfa",consulta_factura
+"buenas tardes, quiero rclamar por el monto de mi boleta lo antes posible",reclamo_cobro
+"ayuda, me llego una boleta mas cara que mi plan lo antes posible",reclamo_cobro
+"oye, necesito un plan de celular mejor por favor",cambio_plan
+consulta: quiero hablar con alguien de atencion gracias,hablar_agente
+"buenas, me voy a cambiar de compañia, quiero cancelar la linea urgente",baja_servicio
+"ayuda, quiero hacer lap ortabilidad de mi numero?",portabilidad
+"ayuda, mi router no enciende porfa",soporte_equipo
+"buenas, como porto mi numero por favor",portabilidad
+necesito cancelar mi contrato porfa,baja_servicio
+"ayuda ,gracias",saludo_ayuda
+"ayuda, el decodificador se queda pegado",soporte_equipo
+no quiero hablar con un robot porfa,hablar_agente
+como porto mi numero?,portabilidad
+"buenas tardes, mi equipo no enciende por favor",soporte_equipo
+"oye, como activo los datos en el extranjero porfa",roaming_viaje
+"hola necesito ayuda, quiero bajar m iplan de celular porfa",cambio_plan
+"oye, quiero reclamar un cobro indebido",reclamo_cobro
+"ayuda, no se como conectar el decodificador",soporte_equipo
+prefiero hablar con una persona por favor por favor,hablar_agente
+"hola necesito ayuda, cuanto debo este mes urgente",consulta_factura
+"hola necesito ayuda, internet intermitente desde ayer por favor",falla_internet
+"disculpa, no carga ninguna pagina gracias",falla_internet
+"disculpa, chao gracias",saludo_ayuda
+no quiero hablar con un robot lo antes posible,hablar_agente
+"hola, necesito hacer una portabilidad movil lo antes posible",portabilidad
+"disculpa, hola, quien eres urgente",saludo_ayuda
+"ayuda, me voy de viaje y necesito internet en el celular gracias",roaming_viaje
+"disculpa, quiero mas velocidad en mi plan lo antes posible",cambio_plan
+"buenas, hola porfa",saludo_ayuda
+"buenas tardes, quiero reclamar por el monto de mi cuenta por favor",reclamo_cobro
+"ayuda, quiero hablar con alguien de atencion urgente",hablar_agente
+"buenas, cual es el monto de mi cobro mensual urgente",consulta_factura
+"oye, me quiero cambiar a claro con mi mismo numero",portabilidad
+"ayuda, me comunican con un operaodr porfa",hablar_agente
+"buenas tardes, quiero dar de baja mi linea lo antes posible",baja_servicio
+"hola necesito ayuda, necesito que me atienda una persona porfa",hablar_agente
+cuanto demora la portabilidad,portabilidad
+"disculpa, buen dia por favor",saludo_ayuda
+"ayuda, me llego una estado de cuenta ma cara que mi plan",reclamo_cobro
+"disculpa, no reconozco un cargo en mi boleta porfa",reclamo_cobro
+quiero saber cuanto tengo que pagar,consulta_factura
+"ayuda, no encuentro mi cobro mensual por favor",consulta_factura
+consulta: como porto mi numero urgente,portabilidad
+"oye, quiero ver mi cuenta?",consulta_factura
+"hola necesito ayuda, exijo la devolucion de un cobro",reclamo_cobro
+"oye, cancelen mi servicio de internet por favor urgente",baja_servicio
+"buenas tardes, como restauro el equipo de fabrica",soporte_equipo
+"buenas, quiero reclamar por el monto de mi cuenta",reclamo_cobro
+"disculpa, quiero dar de baja mi contrato?",baja_servicio
+"ayuda, necesito mi boleta de este mes?",consulta_factura
+"hola necesio ayuda, como restauro el decodificador de fabrica por favor",soporte_equipo
+"bueas, necesito instalar el router nuevo",soporte_equipo
+"disculpa, derivame con un asesor",hablar_agente
+"hola necesito ayuda, quiero reclamar un cobro indebido urgente",reclamo_cobro
+"disculpa, cual es el monto de mi cobro mensual gracias",consulta_factura
+"ayuda, necesito que revisenun cargo extra en mi cuenta",reclamo_cobro
+"buenas tardes, cambiar mi plan actual por otro porfa",cambio_plan
+"disculpa, no encuentro mi cuenta urgente",consulta_factura
+consulta: planes de roaming para argentina?,roaming_viaje
+"ayuda, exijo la devolucion de un cobro?",reclamo_cobro
+"buenas, planes de roming para brasil lo antes posible",roaming_viaje
+"ayuda, quiero hacer la portabilidad de mi numero",portabilidad
+"buenas, me pueden ofrecer una mejor promocion de plan por favor",cambio_plan
+quiero traer mi numero a clar gracias,portabilidad
+"disculpa, cuanto cuesta usar datos en Mexico",roaming_viaje
+"hola, hola, tengo una consulta?",saludo_ayuda
+"disculpa, quiero hacer la portabilidad de mi numero gracias",portabilidad
+"ayuda, quiero saber cuanto tengo que pagar por favor",consulta_factura
+"hola, me cobraron un servicio que no contrate lo antes posible",reclamo_cobro
+consulta: como puedo revisar mi estado de cuenta en la app?,consulta_factura
+"oye, pasame con una persona real?",hablar_agente
+"disculpa, necesito un agente humano gracias",hablar_agente
+consulta: quiero reclamar un cobro indebido,reclamo_cobro
+"buenas, mi equipo no enciende",soporte_equipo
+"hoal necesito ayuda, que puedes hacer por mi lo antes posible",saludo_ayuda
+"buenas tardes, hola, tengo una consulta gracias",saludo_ayuda
+"disculpa, se cae el internet cada rato por favor",falla_internet
+"oye, la fibra esta caida por favor",falla_internet
+"buenas tardes, necesito un agente humano lo antes posible",hablar_agente
+quiero bajar mi plan de celular,cambio_plan
+"hola necsito ayuda, hola",saludo_ayuda
+"buenas tardes, quiero terminar mi servicio de internet con ustedes urgente",baja_servicio
+"buenas, requisitos para la portabilidad lo antes posible",portabilidad
+"ayuda, quiero activar roaming por favor",roaming_viaje
+sin conexion a internet desde esta manana urgente,falla_internet
+"hola necesito ayuda, se me trabo el decodificador",soporte_equipo
+"hola necesito ayuda, quero reclamar por el monto de mi cuenta porfa",reclamo_cobro
+"hola necesito ayuda, como reinicio el repetidor wifi porfa",soporte_equipo
+"buenas, como restauro el decodificador de fabrica",soporte_equipo
+"buenas, no encuentro mi cuenta?",consulta_factura
+"buenas, quiero ampliar los datos de mi plan urgente",cambio_plan
+quiero un plan con mas gigas porfa,cambio_plan
+"buenas, me llego una factura mas cara que mi plan",reclamo_cobro
+"buenas tardes, quiero un plan con mas gigas",cambio_plan
+consulta: quiero cambiar mi plan de internet,cambio_plan
+"buenas tardes, cuanto cuesta usar datos en Argentina porfa",roaming_viaje
+"hola necesito ayuda, tengo que dar de baja la linea de un familiar gracias",baja_servicio
+"hola, se me trabo el modem porfa",soporte_equipo
+"buenas, ya no quiero el servicio porfa",baja_servicio
+consulta: hay planes mas baratos gracias,cambio_plan
+"hola, el cobro de este mes esta mal por favor",reclamo_cobro
+"buenas tardes, internet intermitente desde esta manana por favor",falla_internet
+"hola, necesito mi cuenta de este mes lo antes posible",consulta_factura
+"disculpa, se me trabo el repetidor wifi lo antes posible",soporte_equipo
+consulta: quiero terminar mi contrato con ustedes lo antes posible,baja_servicio
+"hola necesito ayuda, quiero mas velocidad en mi plan gracias",cambio_plan
+"oye, quiero ampliar los datos de mi plan?",cambio_plan
+"disculpa, quiero ampliar los datos de mi plan gracias",cambio_plan
+consulta: se me trabo el router urgente,soporte_equipo
+"ayuda, me quieo cambiar a claro con mi mismo numero",portabilidad
+necesito hacer una portabilidad movil?,portabilidad
+"buenas, me cobraron de mas en mi estado de cuenta porfa",reclamo_cobro
+"disculpa, me cobraron de mas en mi cobro mensual",reclamo_cobro
+"buenas, necesito un plan de hogar mejor",cambio_plan
+"hola necesito ayuda, viajo a Argentina la proxima semana, que debo hacer con mi chip lo antes posible",roaming_viaje
+"ayuda, me voy a cambiar de compañia, quiero cancelr la linea porfa",baja_servicio
+"disculpa, no tengo internet porfa",falla_internet
+"disculpa, requisitos para la portabilidad",portabilidad
+"hola necesito ayuda, quiero reclamar por el monto de mi factura lo antes opsible",reclamo_cobro
+"buenas, me cobraron un servicio que no contrate",reclamo_cobro
+se corta la conexion hace una semana porfa,falla_internet
+"buenas, me quiero cambiar a claro con mi mismo numero",portabilidad
+"buenas, como doy de baja mi servicio de internet gracias",baja_servicio
+"disculpa, necesito un plan de fibra mejor",cambio_plan
+consulta: cuanto demora la portabilidad lo antes posible,portabilidad
+"oye, hola, quien eres",saludo_ayuda
+me quiero cambiar a claro con mi mismo numero gracias,portabilidad
+"ayuda, como configuro mi modem porfa",soporte_equipo
+"hola, quiero anular mi plan de celular lo antes posible",baja_servicio
+"ayuda, quiero bajar mi plan de fibra?",cambio_plan
+consulta: quiero un plan con mas gigas urgente,cambio_plan
+"hola necesito ayuda, cuando vence mi cobro mensual",consulta_factura
+"disculpa, no me funciona el wifi lo antes posible",falla_internet
+consulta: prefiero hablar con una persona por favor?,hablar_agente
+"oye, tienen paquetes para viajar a argentina porfa",roaming_viaje
+"ayuda, quiero hablar con alguien de atencion lo antes posible",hablar_agente
+"ayuda, hay un cobro duplicado en mi estado de cuenta por favor",reclamo_cobro
+me quiero cambiar a claro con mi mismo numero por favor,portabilidad
+"hola, tengo que dar de baja la linea de un familiar?",baja_servicio
+las luces del router estan en rojo gracias,soporte_equipo
+"disculpa, necesito cancelar mi contrato lo antes posible",baja_servicio
+"hola necesito ayuda, quiero portarme con mi linea actual lo antes posible",portabilidad
+como me cambio de compañia sin perder mi numero gracias,portabilidad
+consulta: se corta la conexion hace una seamna,falla_internet
+"buenas tardes, quiero desactivar mi servicoi de television",baja_servicio
+"oye, necesito instalar el router nuevo",soporte_equipo
+"buenas tardes, me voy de viaje y necesito internet en el celular urgente",roaming_viaje
+"ayuda, quiero usar mi celular en peru porfa",roaming_viaje
+"oye, fecha de pago de mi cuenta lo antes posible",consulta_factura
+"buenas tardes, me llego una factura mas cara que mi plan?",reclamo_cobro
+"hola necesito ayuda, que puedes hacer por mi",saludo_ayuda
+"hola, quiero terminar mi contrato con ustedes urgente",baja_servicio
+"buenas tardes, hay planes mas baratos porfa",cambio_plan
+"disculpa, viajo a Estados Unidos la proxima semana, que debo hacer con mi chip",roaming_viaje
+"hola necesito ayuda, quiero hablar con un ejecutivo por favor",hablar_agente
+"oye, quiero bajar mi plan movil urgente",cambio_plan
+"hola, tengo lentitud en la red porfa",falla_internet
+"oye, donde puedo descargar mi cobro mensual",consulta_factura
+consulta: quiero reclamar un cobroindebido,reclamo_cobro
+"buenas tardes, pasame con una persona real?",hablar_agente
+"ayuda, como doy de baja mi linea porfa",baja_servicio
+"ayuda, la fibra esta caida",falla_internet
+como uso mi plan en el extranjero,roaming_viaje
+"ayuda, quiero hablar ocn un ejecutivo urgente",hablar_agente
+"dsiculpa, quiero traer mi numero a claro por favor",portabilidad
+"ayuda, quiero cambiar mi plan de fibra",cambio_plan
+"buenas tardes, planes de roaming para estados unidos por favor",roaming_viaje
+consulta: quiero mas velcoidad en mi plan,cambio_plan
+quiero dar de baja mi plan l antes posible,baja_servicio
+"buenas tardes, quiero hacer la portabilidad de mi numero",portabilidad
+"buenas tardes, necesito un plan de fibra mejor porfa",cambio_plan
+"buenas tardes, me siguen cobrando algo que cancele por favor",reclamo_cobro
+"buenas, buenas tardes",saludo_ayuda
+"hola, buenas tardes",saludo_ayuda
+"hola, como restauro el router de fabrica gracias",soporte_equipo
+"buenas, como puedo revisar mi factura en la app urgente",consulta_factura
+consulta: necesito mi factura de este mes lo antes posible,consulta_factura
+me voy de viaje y necesito internet en el celular gracias,roaming_viaje
+"buenas tardes, que planes tienen disponibles urgente",cambio_plan
+"oye, sin conexion a internet desde esta manana por favor",falla_internet
+"buenas, necesito instalar el modem nuevo",soporte_equipo
+"disculpa, cual es mi saldo pendiente lo antes posible",consulta_factura
+"hola, gracias porfa",saludo_ayuda
+consulta: tengo que dar de baja la linea de un familiar lo antes posible,baja_servicio
+"buenas tardes, me siguen cobrando algo que cancele",reclamo_cobro
+"disculpa, internet intermitente desde esta manana urgente",falla_internet
+"buenas tardes, quiero mas velocidad en mi plan",cambio_plan
+"hola, como restauro el decodificador de fabrica",soporte_equipo
+"hola necesito ayuda, tienen paquetes para viajar a Mexico gracias",roaming_viaje
+"hola necesito ayuda, quiero reclamar un cobro indebido",reclamo_cobro
+"hola necesito ayuda, necesito cancelar mi contrato porfa",baja_servicio
+"buenas tardes, como porto mi numero porfa",portabilidad
+"oye, necesito un agente humano",hablar_agente
+tienen paquetes para viajar a espana,roaming_viaje
+"hola, voy a viajar a esaña, funciona mi linea",roaming_viaje
+"buenas tardes, como me cambio de compañia sin perder mi numero",portabilidad
+"hola, derivame con un asesor",hablar_agente
+consulta: pasame con una persona real porfa,hablar_agente
+"hola, hola, quien eres",saludo_ayuda
+"buenas tardes, me llego una boleta mas cara que mi plan urgente",reclamo_cobro
+"buenas tardes, quiero activar roaming por favor",roaming_viaje
+"buenas tardes, necesito un agente humano gracias",hablar_agente
+quiero hablar con alguien de atencion gracias,hablar_agente
+"buenas tardes, el repetidor wifi se queda pegado lo antes posible",soporte_equipo
+"buenas, sin conexion a internet hace dos dias?",falla_internet
+"buenas, el decodificador hace ruido y se calienta?",soporte_equipo
+"ayuda, como restauro el modem de fabrica por favor",soporte_equipo
+que planes tienen disponibles,cambio_plan
+"hola necesito ayuda, me comunican con un operador urgente",hablar_agente
+consulta: necesito instalar el repetidor wifi nuevo,soporte_equipo
+quiero mas velocidad en mi plan porfa,cambio_plan
+me itneresa subir de plan,cambio_plan
+"hola necesito ayuda, quiero activar roaming",roaming_viaje
+"oye, quiero terminar mi plan con ustedes gracias",baja_servicio
+"hola, buen dia gracias",saludo_ayuda
+"oye, no tengo internet",falla_internet
+"disculpa, muchas gracias, eso era todo lo antes posible",saludo_ayuda
+donde veo el detalle de mi factura,consulta_factura
+"buenas, buenas tardes gracias",saludo_ayuda
+"buenas tardes, me comunican con un operador gracias",hablar_agente
+consulta: necesito que me atienda una persona lo antes posible,hablar_agente
+"buenas, quiero terminar mi linea con ustedes",baja_servicio
+"ayuda, necesito cancelar mi contrato",baja_servicio
+gracias urgente,saludo_ayuda
+cuanto cuesta usar datos en Brasil,roaming_viaje
+"oye, como porto mi numero gracias",portabilidad
+"hola necesito ayuda, se me trabo el modem",soporte_equipo
+quiero reclamar por el monto de mi factura,reclamo_cobro
+consulta: como reinicio el modem gracias,soporte_equipo
+"oye, las luces del decodificador estan en rojo urgente",soporte_equipo
+"oye, cuando vence mi cuenta?",consulta_factura
+"oye, hola necesito ayuda lo antes posible",saludo_ayuda
+donde veo el detalle de mi estado de cuenta,consulta_factura
+hay planes mas baratos?,cambio_plan
+consulta: quiero traer mi numero a claro lo antes posible,portabilidad
+"oye, quiero portarme con mi linea actual",portabilidad
+"buenas, el modem se queda pegado urgente",soporte_equipo
+como restauro el modem de fabrica?,soporte_equipo
+consulta: tengo que dar de baja la linea de un familiar,baja_servicio
+"buenas, como puedo revisar mi cuenta en la app",consulta_factura
+"hola, quiero ampliar los datos de mi plan",cambio_plan
+cuanto cuesta usar datos en Peru lo antes posible,roaming_viaje
+"buenas tardes, ya no quiero el servicio pr favor",baja_servicio
+"ayuda, el router se queda pegado urgente",soporte_equipo
+"buenas, cual es mi saldo pendiente lo antes posible",consulta_factura
+"ayuda, las luces del repetidor wifi estan en rojo",soporte_equipo
+"disculpa, mi repetidor wifi no enciende?",soporte_equipo
+"oye, tienen paquetes para viajar a estados unidos",roaming_viaje
+"hola necesito ayuda, prefiero hablar con una persona por favor gracias",hablar_agente
+"disculpa, internet intermitente desde esta manana gracias",falla_internet
+"hola, no encuentro mi estado de cuenta",consulta_factura
+"hola necesito ayuda, quiero un plan con mas gigas",cambio_plan
+"ayuda, me cobraron un servicio que no contrate urgente",reclamo_cobro
+"hola, que planes tienen disponibles urgente",cambio_plan
+"hola necesito ayuda, chao?",saludo_ayuda
+"hola necesito ayuda, se me trabo el equipo?",soporte_equipo
+"buenas tardes, quiero ampliar los datos de mi plan lo antes posible",cambio_plan
+"buenas, como doy de baja mi servicio de television por favor",baja_servicio
+"oye, quiero ampliar los datos de mi plan lo antes posible",cambio_plan
+que planes tienen disponibles porfa,cambio_plan
+"ayuda, derivame con un asesor",hablar_agente
+cambiar mi plan actual por otro por favor,cambio_plan
+se corta la conexion desde esta manana,falla_internet
+"ayuda, quiero ver mi factura",consulta_factura
+"buenas tardes, exijo l adevolucion de un cobro",reclamo_cobro
+"hola, tengo lentitud en la red urgente",falla_internet
+"hola, me pueden ofrecer una mejor promocion de plan",cambio_plan
+consulta: como reinicio el equipo,soporte_equipo
+"hola necesito ayuda, pasame con una persona real porfa",hablar_agente
+cancelen mi linea por favor,baja_servicio
+"buenas tardes, buenas noches",saludo_ayuda
+"buenas, hola, tengo una consulta por favor",saludo_ayuda
+necesito que me atienda una persona,hablar_agente
+"discupa, buen dia por favor",saludo_ayuda
+"disculpa, no tengo internet gracias",falla_internet
+"buenas, como pago mi cuenta",consulta_factura
+no hay senal de internet en mi casa urgente,falla_internet
+"hola, me pueden ofrecer una mejor promocion de plan por favor",cambio_plan
+el equipo hace ruido y se calienta gracias,soporte_equipo
+"hola necesito ayuda, buen dia gracias",saludo_ayuda
+"oye, que puedes hacer por mi por favor",saludo_ayuda
+"buenas tardes, quiero cambiar la clave del wifi gracias",soporte_equipo
+consulta: las luces del decodificador estan en rojo por favor,soporte_equipo
+"oye, como configuro mi repetidor wifi",soporte_equipo
+quiero bajar mi plan movil,cambio_plan
+"buenas tardes, necesito cancelar mi contrato porfa",baja_servicio
+"buenas tardes, el cobro de este mes esta mal",reclamo_cobro
+"disculpa, necesito instalar el repetidor wifi nuevo gracias",soporte_equipo
+consulta: quiero desactivar mi contrato lo antes posible,baja_servicio
+"hola, me voy de viaje y necesito internet en el celular?",roaming_viaje
+consulta: cuand vence mi cuenta gracias,consulta_factura
+"buenas tardes, se corta la conexion desde ayer",falla_internet
+"buenas tardes, hola, tengo una consulta",saludo_ayuda
+"hola necesito ayuda, me cobraron un servicio que no contrate",reclamo_cobro
+"buenas tardes, me quiero cambiar a claro con mi mismo numero?",portabilidad
+"hola, como porto mi numero lo antes posible",portabilidad
+como us omi plan en el extranjero,roaming_viaje
+quiero mas velocidad en mi plan lo antes posible,cambio_plan
+"ayuda, me quiero cambiar a claro con mi mismo numero gracias",portabilidad
+"buenas ardes, la fibra esta caida lo antes posible",falla_internet
+"hola, voy a viajar a Peru, funciona mi linea lo antes posible",roaming_viaje
+"buenas, quiero portarme con mi linea actual lo antes posible",portabilidad
+quiero terminar mi servicio de television con ustedes?,baja_servicio
+"ayuda, planes de roaming para brasil por favor",roaming_viaje
+"buenas tardes, necesito hacer una portabilidad de hogar porfa",portabilidad
+"disculpa, quiero desactivar mi linea",baja_servicio
+"hola necesito ayuda, necesito un plan de celular mejor lo antes posible",cambio_plan
+tienen paquetes para viajar a España por favor,roaming_viaje
+"ayuda, voy a viajar a estados unidos, funciona mi linea",roaming_viaje
+consuta: buenas noches,saludo_ayuda
+"buenas tardes, pasame con una persona real",hablar_agente
+"disculpa, hola, quien eres?",saludo_ayuda
+cuanto demora la portabilidad?,portabilidad
+"disculpa, quiero portarme con mi linea actual lo antes posible",portabilidad
+me pueden ofrecer una mejor promocion de plan gracias,cambio_plan
+"buenas tardes, la velocidad es pesima hace dos dias porfa",falla_internet
+"ayuda, necesito mi factura de este mes?",consulta_factura
+exijo la devolucion de un cobro por favor,reclamo_cobro
+necesito instalar el router nuevo urgente,soporte_equipo
+"oye, cuanto cuesta usar datos en peru",roaming_viaje
+necesito mi factura de este mes por favor,consulta_factura
+"buenas tardes, quiero hablar con un ejecutivo?",hablar_agente
+consulta: quiero terminar mi servicio de television con ustedes?,baja_servicio
+"consulta: hola, quien eres urgente",saludo_ayuda
+"oye, no tengo internet lo antes posible",falla_internet
+"ayuda, me llego una cobro mensual mas cara que mi lan lo antes posible",reclamo_cobro
+"disculpa, exijo la devolucion de un cobro?",reclamo_cobro
+"hola, quiero habar con un ejecutivo por favor",hablar_agente
+"holan ecesito ayuda, tienen paquetes para viajar a Argentina",roaming_viaje
+"oye, necesito que me atienda una person urgente",hablar_agente
+"buenas tardes, buenas tardes porfa",saludo_ayuda
+"buenas, me comunican con un operador urgente",hablar_agente
+"buenas tardes, como restauro el decodificador de fabrica",soporte_equipo
+"hola necesito ayuda, me voy a cambiar de compañia, quiero cancelar la linea?",baja_servicio
+consulta: quiero activar roaming?,roaming_viaje
+"disculpa, en que me puedes ayudar",saludo_ayuda
+quiero reclamar un cobro indebido lo antes posible,reclamo_cobro
+"buenas, quiero cambiar mi plan de internet urgente",cambio_plan
+"buenas tardes, necesito mi boleta de este mes?",consulta_factura
+"disculpa, exijo la devolucion de un cobro",reclamo_cobro
+"buenas, necesito que revisen un cargo extra en mi cuenta",reclamo_cobro
+consulta: quiero cambiar mi plan movil lo antes posible,cambio_plan
+"ayuda, cuando vence mi cobro mensual porfa",consulta_factura
+"hola necesito ayuda, quiero portarme con mi linea actual",portabilidad
+consulta: quiero traer mi numero a claro por favor,portabilidad
+"hola, como uso mi plan en el extranjero",roaming_viaje
+derivame con un asesor?,hablar_agente
+"buenas, no carga ninguna pagina gracias",falla_internet
+"oye, me voy de viaje y necesito internet en el celular lo antes posible",roaming_viaje
+consulta: como restauro el modem de fabrica gracias,soporte_equipo
+quiero ver mi cobro mensual urgente,consulta_factura
+"disculpa, pasame con una persona real lo antes posible",hablar_agente
+"buenas tardes, en que me puedes ayudar?",saludo_ayuda
+"oye, me quiero cambiar a claro con mi mismo numero?",portabilidad
+"hola, me cobraron un servicio que no contrate urgente",reclamo_cobro
+"buenas, necesito que me atienda una persona uregnte",hablar_agente
+"buenas tardes, como configuro mi equipo",soporte_equipo
+"viajo a Argentina la proxima semana, que debo hacer con mi chip lo antes posible",roaming_viaje
+"ayuda, quiero hablar con un ejecutivo gracias",hablar_agente
+consulta: derivame con un asesor,hablar_agente
+quero hacer la portabilidad de mi numero porfa,portabilidad
+"buenas tards, no reconozco un cargo en mi factura",reclamo_cobro
+"buenas, planes de roaming para brasil lo antes posible",roaming_viaje
+buenas tardes urgente,saludo_ayuda
+"hola, buen dia lo antes posible",saludo_ayuda
+"oye, cual es el monto de mi factura gracias",consulta_factura
+"hoa, me voy a cambiar de compañia, quiero cancelar la linea lo antes posible",baja_servicio
+"ayuda, me voy de viaje y necesito internet en el celular?",roaming_viaje
+en que me puedes ayudar lo antes posible,saludo_ayuda
+no hay senal de internet en mi casa por favor,falla_internet
+exijo la devoluion de un cobro lo antes posible,reclamo_cobro
+"ayuda, no quiero hablar con un robot",hablar_agente
+"oye, necesito un plan de celular mejor?",cambio_plan
+"hola, requisitos para la portabilidad gracias",portabilidad
+consulta: no m funciona el wifi por favor,falla_internet
+"oye, me cobraron de mas en mi cobro mensual",reclamo_cobro
+"buenas, quiero anular mi plan de celular por favor",baja_servicio
+me quiero cambiar a claro con mi mismo numero?,portabilidad
+"oye, como pago mi cuenta",consulta_factura
+"ayuda, tengo que dar de baja la lnea de un familiar?",baja_servicio
+"buenas tardes, me pueden enviar la factura al correo?",consulta_factura
+"buenas, se corta la conexion hace dos dias",falla_internet
+"hola, hola, quien eres urgente",saludo_ayuda
+"oye, como porto mi numero",portabilidad
+"ayuda, mi cobr mensual viene con un valor que no corresponde",reclamo_cobro
+como restauro el decodificador de fabrica gracias,soporte_equipo
+quiero un plan con mas gigas por favor,cambio_plan
+"buenas tardes, no me fuciona el wifi",falla_internet
+quiero reclamar por el monto de mi cobro mensual gracias,reclamo_cobro
+"ayuda, necesito un agente humano urgente",hablar_agente
+"oye, cambiar mi plan actual por otro urgente",cambio_plan
+"disculpa, hay un cobro duplicado en mi boleta",reclamo_cobro
+"disculpa, se me trabo el repetidor wifi",soporte_equipo
+"buenas, no reconozco un cargo en mi cobro mensual porfa",reclamo_cobro
+cambiar mi plan actual por otro,cambio_plan
+"hola necesito ayuda, me voy de viaje y necesito internet en el celular",roaming_viaje
+"ayuda, buenas noches urgente",saludo_ayuda
+"buena stardes, cuanto debo este mes",consulta_factura
+"buenas, no tengo internet por favor",falla_internet
+"ayuda, necesito mi boleta de este mes por favor",consulta_factura
+quiero hablar con alguien de atencion?,hablar_agente
+"oye,quiero activar roaming",roaming_viaje
+"ayuda, viajo a argentina la proxima semana, que debo hacer con mi chip urgente",roaming_viaje
+consulta: cual es mi saldo pendiente gracias,consulta_factura
+"disculpa, mi estado de cuenta viene con un valor que no corresponde lo antes posible",reclamo_cobro
+consulta: me voy de viaje y necesito internet en el celular,roaming_viaje
+"buenas tardes, fecha de pago de mi cuenta urgente",consulta_factura
+derivame con un asesor porfa,hablar_agente
+"buenas, fecha de pago de mi cuenta porfa",consulta_factura
+"hola necesito ayuda, las luces del modem estan en rojo",soporte_equipo
+"oye, el decodificador se queda epgado porfa",soporte_equipo
+consulta: cuanto debo este mes porfa,consulta_factura
+"ayuda, mi internet esta muy lento",falla_internet
+"buenas tardes, quiero traer mi numero a claro porfa",portabilidad
+"ayuda, chao urgente",saludo_ayuda
+"disculpa, como me cambio de compania sin perder mi numero",portabilidad
+"hola, quiero desactivar mi contrato por favor",baja_servicio
+"buenas, buen dia urgente",saludo_ayuda
+"ayuda, no cargan inguna pagina urgente",falla_internet
+"hola necesito ayuda, me siguen cobrando algo que cancele?",reclamo_cobro
+"buenas, me cobraron de mas en mi boleta",reclamo_cobro
+"hola necesito ayuda, hola lo antes posible",saludo_ayuda
+se corta la conxion hace una semana gracias,falla_internet
+"oye, hola, quien eres?",saludo_ayuda
+"oye, mi internet esta muy lento lo antes posible",falla_internet
+"hola necesito ayuda, ayuda?",saludo_ayuda
+me comunican con un operador por favor,hablar_agente
+"hola, mi internet esta muy lento",falla_internet
+"hola, no quiero hablar con un robot gracias",hablar_agente
+consulta: cual es mi saldo pendiente lo antes posible,consulta_factura
+"buenas, pasame con una persona real gracias",hablar_agente
+"buenas tardes, quiero ampliar los dato sde mi plan urgente",cambio_plan
+"hola necesito ayuda, hola necesito ayuda urgente",saludo_ayuda
+consulta: como porto mi numero lo antes posible,portabilidad
+"oye, donde veo el detalle de mi cuenta por favor",consulta_factura
+"buenas, se me trabo el modem urgente",soporte_equipo
+"disculpa, no se como conectar el router?",soporte_equipo
+"hola, como restauro el decodificador de fabrica lo antes posible",soporte_equipo
+quiero portarme con mi linea actual?,portabilidad
+"buenas, como reinicio el repetidor wifi?",soporte_equipo
+donde puedo descargar mi boleta gracias,consulta_factura
+consulta: cuanto cuesta usar datos en Mexico,roaming_viaje
+"ayuda, hay planes mas baratos por favor",cambio_plan
+"buenas, no encuentro mi cobro mnsual?",consulta_factura
+quiero usar mi celular en Peru gracias,roaming_viaje
+cancelen mi contrato por favor,baja_servicio
+"hola necesito ayuda, ayuda gracias",saludo_ayuda
+"oye, como porto mi numero?",portabilidad
+"hola, quiero activa rroaming urgente",roaming_viaje
+"hola, hola necesito ayuda gracias",saludo_ayuda
+bueans tardes por favor,saludo_ayuda
+"hola, necesito cancelar mi contrato lo antes posible",baja_servicio
+consulta: necesito instalra el router nuevo,soporte_equipo
+"disculpa, comunicame con un supervisor?",hablar_agente
+"hola necesito ayuda, no carga ninguna pagina",falla_internet
+"hola, tienen paquetes para viajar a argentina urgente",roaming_viaje
+"buenas, no me funciona el wifi gracias",falla_internet
+"oye, se corta la conexion desde anoche",falla_internet
+consulta: me interesa subir de plan por favor,cambio_plan
+"disculpa, las luces del modem estan en rojo",soporte_equipo
+"ayuda, el repetidor wifi se queda pegado gracias",soporte_equipo
+"buenas, se corta la conexion desde anoche gracias",falla_internet
+"oye, la velocidad es pesima hace una semana",falla_internet
+"oye, quiero ampliar los datos de mi plan urgente",cambio_plan
+"hola necesito ayuda, me cobraron un servicio que no contrate?",reclamo_cobro
+"hola necesito ayuda, mi decodificador no enciende por favor",soporte_equipo
+"disculpa, ya no quiero el serviio",baja_servicio
+"ayuda, gracias porfa",saludo_ayuda
+"buenas, me voy a cambiar de compañia, quiero cancelar la linea",baja_servicio
+"buenas tardes,me pueden enviar la boleta al correo",consulta_factura
+me voy de viaje y necesito internet en el celular porfa,roaming_viaje
+"buenas, me siguen cobrando algo que cancele",reclamo_cobro
+como restauro el modem de fabrica por favor,soporte_equipo
+"hola, quero usar mi celular en peru",roaming_viaje
+"disculpa, tengo que dar de baja la linea de un familiar",baja_servicio
+consulta: quiero bajar mi plan de celular urgente,cambio_plan
+"buenas, buenas tardes lo antes posible",saludo_ayuda
+"hola necesito ayuda, me voy a cambiar de compañia, quiero cancelar la linea lo antes posible",baja_servicio
+"hola, quiero cambiarme de compania y mantener mi numero lo antes posible",portabilidad
+"hola necesito ayuda, quiero portarme ocn mi linea actual porfa",portabilidad
+"discupa, muchas gracias, eso era todo",saludo_ayuda
+"hola, quiero cambiar la clave del wifi urgente",soporte_equipo
+consulta: comunicame con un supervisor urgente,hablar_agente
+"oye, quiero hacer la portabilidad de mi numero?",portabilidad
+"hola, quiero cambiar mi plan de hogar",cambio_plan
+cuanto demora la portabilidad porfa,portabilidad
+"disculpa, cancelen mi servicio de television por favor por favor",baja_servicio
+"ayuda, no me funciona el wifi por fvaor",falla_internet
+"ayuda, sin conexion a internet desde ayer",falla_internet
+"auda, hola, quien eres por favor",saludo_ayuda
+"buenas, viajo a Brasil la proxima semana, que debo hacer con mi chip urgente",roaming_viaje
+"disculpa, no se como conectar el modem porfa",soporte_equipo
+planes de roaming para Mexico gracias,roaming_viaje
+"buenas tardes, ayuda gracias",saludo_ayuda
+"hola necesito ayuda, como configuro mi repetidor wifi porfa",soporte_equipo
+"oye, me voy de viaje y necesito internet en el celular por favor",roaming_viaje
+"disculpa, me siguen cobrando algo que cancele gracias",reclamo_cobro
+hay planes mas baratos,cambio_plan
+"hola, que planes tienen disponibles",cambio_plan
+"oye, me comunican con un operador",hablar_agente
+"buenas, quiero bajar mi plan de internet lo antes posible",cambio_plan
+consulta: cuando vence mi cobro mensual?,consulta_factura
+"buenas tardes, me cobraron un servicoi que no contrate?",reclamo_cobro
+consulta: hola,saludo_ayuda
+"disculpa, hola urgente",saludo_ayuda
+"buenas tardes, chao por favor",saludo_ayuda
+"buenas, el modem hace ruido y se calienta gracias",soporte_equipo
+"hola, hola, tengo una consulta por favor",saludo_ayuda
+"ayuda, quiero cambiarme de compañia y mantener mi numero",portabilidad
+consulta: quiero un plan con mas gigas gracias,cambio_plan
+"hola necesito ayuda, comunicame con un supervisor urgente",hablar_agente
+consulta: ya no quiero el servicio,baja_servicio
+"hola necesito ayuda, no carga ninguna pagina lo antes posible",falla_internet
+"buenas tardes, quiero hablar con alguien de atencion?",hablar_agente
+"hola, me cobraron un servicio que no contrate",reclamo_cobro
+"disculpa, la fibra esta caida gracias",falla_internet
+"disculpa, quiero hablar con un ejecutivo porfa",hablar_agente
+"buenas tardes, prefiero hablar con una persona por favor gracias",hablar_agente
+"disculpa, n oreconozco un cargo en mi estado de cuenta?",reclamo_cobro
+quiero dar de baja mi servicio de internet?,baja_servicio
+"buenas tardes, necesito un plan movil mejor?",cambio_plan
+"ayuda, sin conexio a internet desde anoche urgente",falla_internet
+"disculpa, la velocidad es pesima hace una semana gracias",falla_internet
+buen dia urgente,saludo_ayuda
+consulta: se cae el internet cada rato,falla_internet
+"oye, cual es mi saldo pendiente gracias",consulta_factura
+"buenas, mi cobro mensual viene con un valor que no corresponde?",reclamo_cobro
+consulta: quiero ampliar los datos de mi plan porfa,cambio_plan
+"ayud,a la fibra esta caida urgente",falla_internet
+quiero terminar mi servicio de television con ustedes urgente,baja_servicio
+"ayuda, en que me puedes ayudar?",saludo_ayuda
+quiero cambiarme de compañia y mantener mi numero lo antes posible,portabilidad
+"disculpa, hola, quien eres",saludo_ayuda
+consulta: quiero reclamar por el monto de mi cobro mensual gracias,reclamo_cobro
+"disculpa, quiero ver mi cuenta porfa",consulta_factura
+consulta: me comunican con un operador gracias,hablar_agente
+"disculpa, cuanto demora la portabilidad",portabilidad
+"hola necesito auda, mi internet esta muy lento gracias",falla_internet
+"buenas, no se como conectar el repetidor wifi por favor",soporte_equipo
+"buenas tardes, mi estado de cuenta viene con un valor que no corresponde",reclamo_cobro
+"hola, la velocidad es pesima desde esta manana",falla_internet
+"buenas, quiero activar roaming urgente",roaming_viaje
+"hola, el modem se queda pegado gracias",soporte_equipo
+"hola necesito ayuda, requisitos para la portabilidad lo antes posible",portabilidad
+"buenas tardes, quiero traer mi numero a claro lo antes posible",portabilidad
+"hola necesito ayuda, cuando vence mi boleta gracias",consulta_factura
+"buenas, exijo la devolucion de un cobro",reclamo_cobro
+"buenas tardes, sin conexion a internet hace una semana",falla_internet
+"buenas, el equipo se queda pegado por favor",soporte_equipo
+necesito hacer una portabilidad de internet por favor,portabilidad
+"ayuda, sin conexion a internet hace una semana?",falla_internet
+"hola necesito ayuda, me voy de viaje y necesito interne en el celular gracias",roaming_viaje
+"oye, en que me upedes ayudar",saludo_ayuda
+"buenas tardes, quiero anular mi plan de internet",baja_servicio
+"disculpa, quiero desactivar mi lineap or favor",baja_servicio
+"hola necesito ayuda, la fibra esta caida",falla_internet
+la fibra esta caida lo antes posible,falla_internet
+"buenas, no tengo internet urgente",falla_internet
+"buenas, hola necesio ayuda porfa",saludo_ayuda
+"hola necesito ayuda, internet intermitente hace dos dias gracias",falla_internet
+prefiero hablar con una persona por favor,hablar_agente
+planes de roaming para estados unidos,roaming_viaje
+"hola necesito ayuda, tengo que dar de baja la linea de un familiar",baja_servicio
+"ayuda, se me trabo el modem",soporte_equipo
+quiero reclamar un cobro indebido urgente,reclamo_cobro
+"buenas, cual es mi saldo pendiente",consulta_factura
+"hola, buenas noches porfa",saludo_ayuda
+"hola, cuanto demora la portabilidad",portabilidad
+quiero terminar mi pla ncon ustedes?,baja_servicio
+consulta: prefiero hablar con una persona por favor,hablar_agente
+"hola necesito ayuda, internet intermitente hace dos dias porfa",falla_internet
+"buenas, hay planes mas baratos gracias",cambio_plan
+"disculpa, quiero usar mi celular en Brasil?",roaming_viaje
+"buenas, tienen paquetes para viajar a españa lo antes posible",roaming_viaje
+"buenas tardes, cuando vence mi cobro mensual",consulta_factura
+"ayuda, no quiero hablar con un robot gracias",hablar_agente
+"buenas, ayuda lo antes posible",saludo_ayuda
+consulta: pasame con una persona real,hablar_agente
+consulta: me comunican con un operador,hablar_agente
+"buenas tardes, como porto mi numero",portabilidad
+consulta: hay un cobro duplicado en mi estado de cuenta,reclamo_cobro
+"buenas, me comunican con un operador gracias",hablar_agente
+"buenas tardes, me pueden enviar la estado de cuenta al correo urgente",consulta_factura
+"disculpa, fecha de pago de mi cuenta urgente",consulta_factura
+"hola, necesito mi factura de este mes?",consulta_factura
+"oye, me voy de viaje y necesito internet en el celular",roaming_viaje
+consulta: necesito un agente humano lo antes posible,hablar_agente
+"oye, quiero reclamar por el monto de mi cobro mensual urgente",reclamo_cobro
+consulta: quiero reclamar por el monto de mi factura urgente,reclamo_cobro
+"ayuda, me cobraron de mas en mi boleta por favor",reclamo_cobro
+"buenas tardes, mi boleta viene con un valor que no corresponde",reclamo_cobro
+"oye, no quiero hablar con un robot",hablar_agente
+"oye, no se como conectar el router",soporte_equipo
+"oye, quiero mas velocidad en mi plan",cambio_plan
+"oye, cambiar mi plan actual por otro porfa",cambio_plan
+"ayuda, hay un cobro duplicado en mi cobro mensual lo antes posible",reclamo_cobro
+quiero terminar mi servicio de television con ustedes,baja_servicio
+prefiero hablar con una persona por favor lo antes posible,hablar_agente
+"disculpa, quiero terminar mi linea con ustedes porfa",baja_servicio
+"oye, que planes tienen disponibles",cambio_plan
+hola donde puedo descargar mi cuenta,consulta_factura
+consulta: buenas noches porfa,saludo_ayuda
+"buenas, no tengo internet",falla_internet
+consulta: me pueden ofrecer una mejor promocion de plan,cambio_plan
+consulta: quiero cambiarme de compañia y mantener mi numero?,portabilidad
+"disculpa, como porto mi numero porfa",portabilidad
+"disculpa, mi internet esta muy lento urgente",falla_internet
+"buenas, buenas tardes porfa",saludo_ayuda
+"oye, quiero hablar con alguien de atencion lo antes posible",hablar_agente
+"disculpa, me pueden ofrecer una mejor promocion de plan",cambio_plan
+"disculpa, me quiero cambiar a claro con mi mismo numero lo antse posible",portabilidad
+"ayuda, necesito que me atienda una persona gracias",hablar_agente
+"buenas, hola necesito ayuda",saludo_ayuda
+consulta: en que me puedes ayudar gracias,saludo_ayuda
+consulta: no encuentro mi cobro mensual,consulta_factura
+"buenas, necesito un agente humano?",hablar_agente
+"ayuda, como porto mi numero porfa",portabilidad
+"buenas, pasame con una persona real",hablar_agente
+como reinicio el repetidor wifi,soporte_equipo
+"hola necesito ayuda, me cobraron un servico que no contrate",reclamo_cobro
+no hay senal de internet en mi casa lo antes posible,falla_internet
+"hola, como puedo revisar mi factura en la app",consulta_factura
+"hola, muchas gracias, eso era todo",saludo_ayuda
+"buenas, no hay senal de internet en mi casa porfa",falla_internet
+"disculpa, ayuda urgente",saludo_ayuda
+buenas noches lo antes posible,saludo_ayuda
+"hola necesito ayuda, quiero ortarme con mi linea actual urgente",portabilidad
+"hola necesito ayuda, cambiar mi plan actual por otro porfa",cambio_plan
+me quiero cambiar a claro con mi mismo numero lo antes posible,portabilidad
+"ayuda, la velocidad es pesima hace dos dias lo antes posible",falla_internet
+"hola, planes de roaming para estados unidos lo antes posible",roaming_viaje
+consulta: quiero cambiar mi plan de fibra,cambio_plan
+"hola necesito ayuda, quiero cambiar mi plan movil gracias",cambio_plan
+no carga ningna pagina,falla_internet
+las luces del modem estan en rojo urgente,soporte_equipo
+"buenas, quiero portarme con mi linea actual",portabilidad
+derivame con un asesor por favor,hablar_agente
+"hola, quiero dar de baja mi servicio de internet",baja_servicio
+consulta: exijo la devolucion de un cobro porfa,reclamo_cobro
+"oye, prefiero hablar con una persona por favor",hablar_agente
+"disculpa, gracias",saludo_ayuda
+"hola necesito ayuda, hola, quien eres",saludo_ayuda
+"ayuda, quiero hablar con un ejecutivo porf avor",hablar_agente
+la velocidad es pesima desde esta manana,falla_internet
+"ayuda, en que me puedes ayudar porfa",saludo_ayuda
+"buenas tardes, tengo que dar de baja la linea de un familiar lo antes posible",baja_servicio
+consulta: no carga ninguna pagina por favor,falla_internet
+tienen paquetes para viajar a peru por favor,roaming_viaje
+"hola, voy a viajar a peru, funciona mi linea por favor",roaming_viaje
+"hola necesito ayuda, no reconozco un cargo en mi boleta lo antes posible",reclamo_cobro
+me cobraron un servicio que no contrate por favor,reclamo_cobro
+"hola, necesito hacer una portabilidad de internet lo antes posible",portabilidad
+"buenas, quiero cambiarme de compañia y mantener mi numero lo antes posible",portabilidad
+quiero mas velocidad en mi plan por favor,cambio_plan
+quiero hablar con un ejecutivo por favor,hablar_agente
+"oye, internet intermitente desde ayer lo antes posible",falla_internet
+"hola, necesito instalar el repetidor wifi nuevo porfa",soporte_equipo
+"buenas, hola, quien eres gracias",saludo_ayuda
+"ayuda, como porto mi numero urgente",portabilidad
+"oye, como activo los datos en el extranjero urgente",roaming_viaje
+"muchas gracias, eso era todo lo antes posible",saludo_ayuda
+"buenas, cuanto cuesta usar datos en Espana",roaming_viaje
+"disculpa, planes de roaming para argentina urgente",roaming_viaje
+"buenas, el cobro de este mes esta mal",reclamo_cobro
+"ayuda, necesito instalar el router nuevo",soporte_equipo
+"hola, derivame con un asesor?",hablar_agente
+"disculpa, voy a viajar a Argentina, funciona mi linea porfa",roaming_viaje
+"hola, me comunican con n operador urgente",hablar_agente
+"buenas, ayuda",saludo_ayuda
+"oye, pasame cno una persona real lo antes posible",hablar_agente
+"buenas, necesito cancelar mi contrato",baja_servicio
+"voy a viajar a Peru, funciona mi linea",roaming_viaje
+consulta: el cobro de este mes esa mal,reclamo_cobro
+"ayuda, cancelen mi plan por favor lo antes posible",baja_servicio
+"buenas tardes, necesito cncelar mi contrato?",baja_servicio
+consulta: me interesa subirde plan porfa,cambio_plan
+"ayuda, quiero anular mi plan de celular",baja_servicio
+"ayuda, tengo lentitud en la red gracias",falla_internet
+la ifbra esta caida,falla_internet
+"buenas, me pueden ofrecer una mejor promocion de plan",cambio_plan
+"ayuda, quiero desactivar mi plan",baja_servicio
+"ayuda, como porto mi numero gracias",portabilidad
+"buenas, mi router no enciende porfa",soporte_equipo
+derivame con un asesor,hablar_agente
+"hola necesito ayuda, hay un cobro duplicado en mi boleta lo antes posible",reclamo_cobro
+"hola necesito ayuda, el router hace ruido y se calienta porfa",soporte_equipo
+"hola necesito ayuda, el modem hace ruido y se calienta porfa",soporte_equipo
+"disculpa, me cboraron de mas en mi cuenta por favor",reclamo_cobro
+"disculpa, que puedes hacer por mi por favor",saludo_ayuda
+"buenas, no me funciona el wifi por favor",falla_internet
+"disculpa, el equipo se queda pegado por favor",soporte_equipo
+"buenas, el router se queda pegado urgente",soporte_equipo
+consulta: se cae el internet cada rato por favor,falla_internet
+"oye, buen dia",saludo_ayuda
+"buenas, me voy a cambiar de compañia, quiero cncelar la linea gracias",baja_servicio
+"disculpa, sin conexion a internet hace una semana porfa",falla_internet
+"buenas tardes, la velocidad es pesima desde ayer?",falla_internet
+"buenas, no hay senal de internet en mi casa por favor",falla_internet
+como doy de baja mi contrato porfa,baja_servicio
+no tengo internet,falla_internet
+"hola, donde veo el detalle de mi estado de cuenta por favor",consulta_factura
+"buenas, quiero desactivar mi servicio de television",baja_servicio
+"hola necesito ayuda, quiero terminar mi servicio de television con ustedes por favor",baja_servicio
+"hola necesito ayuda, requisitos para la portabilidad porfa",portabilidad
+"ayuda, me quiero cambiar a claro con mi mismo numero",portabilidad
+"buenas tardes, se me trabo el decodificador",soporte_equipo
+consulta: quiero cambiarme de compañia y mantener mi numero porfa,portabilidad
+"hola necesito ayuda, quiero activar roaming?",roaming_viaje
+"oye, quiero saber cuanto tengo que pagar",consulta_factura
+"buenas, como configuro mi repetidor wifi",soporte_equipo
+"ayuda, quiero ampliar los datos de mi plan",cambio_plan
+"oye, hola lo antes posible",saludo_ayuda
+"hola necesito ayuda, quiero cambiarme de compañia y mantener mi numero por favor",portabilidad
+"hola, necesito un agente humano porfa",hablar_agente
+"hola, como doy de baja mi servicio de television",baja_servicio
+necesito cancelar mi contrato?,baja_servicio
+"hola necesito ayuda, me comunican con un operador?",hablar_agente
+"buenas, tengo que dar de baja la linea de un familiar?",baja_servicio
+necesito hacer una portabilidad de hogar,portabilidad
+como activo los datos en el extranjero?,roaming_viaje
+"disculpa, como doy de baja mi linea",baja_servicio
+"buenas, viajo a brasilla proxima semana, que debo hacer con mi chip gracias",roaming_viaje
+"hola necesito ayuda, muchas gracias, eso era todo",saludo_ayuda
+"oye, planes de roaming para españa",roaming_viaje
+el modem se queda pegado,soporte_equipo
+quiero cambiar mi plan de hogar?,cambio_plan
+consulta: necesito hacer una portabliidad de fibra?,portabilidad
+quiero cambiar mi plan de celular gracias,cambio_plan
+"hola necesito ayuda, no quiero hablar con un robot",hablar_agente
+"buenas, el modem hace ruido y se calienta por favor",soporte_equipo
+el decodificador hace ruid oy se calienta,soporte_equipo
+gracias?,saludo_ayuda
+"buenas, necesito hcer una portabilidad de celular por favor",portabilidad
+buen dia lo antes posible,saludo_ayuda
+"hola, ayuda porfa",saludo_ayuda
+"ayuda, quiero cambiar la clave del wifi lo antes posible",soporte_equipo
+consulta: quiero hablar con alguien de atencion?,hablar_agente
+consulta: necesito cancelar mi contrato,baja_servicio
+quiero bajar mi plan de hogar lo antes posible,cambio_plan
+"disculpa, se corta la conexion desde anoche urgente",falla_internet
+"ayuda, quiero ampliar los datos de mi plan urgente",cambio_plan
+"ayuda, sin conexion a internet desde anoche porfa",falla_internet
+"ayuda, no se como conectar el modem por favor",soporte_equipo
+"hola, que puedes hacer por mi lo antes posible",saludo_ayuda
+"buenas tardes, y ano quiero el servicio urgente",baja_servicio
+"hola necesito ayuda, quiero usar mi celular en estados unidos por favor",roaming_viaje
+"oye, mi cuenta viene con un valor que no corresponde",reclamo_cobro
+"hola, viajo a Mexico la proxima semana, que debo hacer con mi chip urgente",roaming_viaje
+"ayuda, quiero usar mi celular en Estados Unidos",roaming_viaje
+"buenas tardes, cual es mi saldo pendiente gracias",consulta_factura
+requisitos para la portbilidad,portabilidad
+me pueden enviar la cuenta al correo lo antes posible,consulta_factura
+"buenas, quiero mas velocidad en mi plan urgente",cambio_plan
+donde puedo descargar mi cuenta lo antes posible,consulta_factura
+"disculpa, me voy a cambiar de compania, quiero cancelar la linea urgente",baja_servicio
+quiero bajar mi plan de internet gracias,cambio_plan
+"buenas, necesito mi estado de cuenta de este mes",consulta_factura
+"viajo a brasil la proxima semana, que debo hacer con mi chip gracias",roaming_viaje
+quiero hacer la portabilidad de mi numero,portabilidad
+"hola necesito ayuda, se cae el internet cada rato",falla_internet
+"disculpa, quiero cambiarme de compañia y mantener mi numero gracias",portabilidad
+"buenas, tengo que dar de baja la linea de un familiar por favor",baja_servicio
+"ayuda, internet intermitente desde anoche?",falla_internet
+"ayuda, exijo la devolucion de un cobro por favor",reclamo_cobro
+"buenas, me voy a cambiard e compañia, quiero cancelar la linea urgente",baja_servicio
+"buenas, me voy de viaje y necesito internet en el celular porfa",roaming_viaje
+"disculpa, comunicame con un supervisor porfa",hablar_agente
+"hola necesito ayuda, quiero desactivar mi servicio de internet",baja_servicio
+consulta: buen dia,saludo_ayuda
+"disculpa, quiero hacer la portabilidad de mi numero",portabilidad
+"hola, quiero hablar con un ejecutivo lo antes posible",hablar_agente
+"buenas, quiero dar de baja mi plan",baja_servicio
+"buenas tardes, quiero bajar mi plan movil?",cambio_plan
+hola necesito ayuda,saludo_ayuda
+"buenas, tienen paquetes para viajar a Estados Unidos",roaming_viaje
+mi internet esta muy lento gracias,falla_internet
+"disculpa, pasame con una persona real urgente",hablar_agente
+"oye, quiero hablar con un ejecutivo?",hablar_agente
+"disculpa, quiero desactivar mi linea lo antes posible",baja_servicio
+quiero cambiar mi plan de internet urgente,cambio_plan
+"disculpa, hola, tengo una consulta?",saludo_ayuda
+consulta: las luces del equipo estan en rojo,soporte_equipo
+consulta: como activo los datos en el extranjero,roaming_viaje
+"hola, cancelen mi servicio de internet por favor gracias",baja_servicio
+no reconozco un cargo en mi cuenta gracias,reclamo_cobro
+consulta: como puedo revisar mi boleta en la app por favor,consulta_factura
+"hola necesito ayuda, quiero bajar mi plan de fibra",cambio_plan
+"hola, me voy de viaje y necesito internet en el celular",roaming_viaje
+consulta: el repetidor wifi hace ruido y se calienta urgente,soporte_equipo
+"buenas, prefiero hablar con una persona por favor",hablar_agente
+"oye, fecha de pago de mi cuenta",consulta_factura
+consulta: que planes tienen disponibles lo antes posible,cambio_plan
+cuanto cuesta usar datos en españa gracias,roaming_viaje
+"buenas tardes, que puedes hacer por mi porfa",saludo_ayuda
+"disculpa, que planes tienen disponibles",cambio_plan
+"oye, sin conexion a internet desde ayer por favor",falla_internet
+"disculpa, me comunican con un operador lo antes posible",hablar_agente
+tengo lentitud en la red gracias,falla_internet
+consulta: quiero cambiar la clave el wifi,soporte_equipo
+"ayuda, ya no quiero el servicio",baja_servicio
+"ayuda, comunicame con un supervisor?",hablar_agente
+"buenas tardes, gracias gracias",saludo_ayuda
+como activo los datos en el extranjero,roaming_viaje
+tngo que dar de baja la linea de un familiar porfa,baja_servicio
+"oye, no carga ninguna pagina",falla_internet
+"buenas tardes, me cobraron un servicio que no contrate?",reclamo_cobro
+"hola, necesito hacer una portabilidad movil por favor",portabilidad
+"hola, no encuentro mi factura urgente",consulta_factura
+"ayuda, requisitos para la portabilidad gracias",portabilidad
+"consulta: muchas gracias, eso era todo gracias",saludo_ayuda
+"hola, fecha de pago de mi cuenta",consulta_factura
+consulta: me voy de viaje y necesito internet en el celular?,roaming_viaje
+"buenas, necesito un agente humano",hablar_agente
+consulta: hay un cobro duplicado en mi cuenta por favor,reclamo_cobro
+"oye, buen dia urgente",saludo_ayuda
+"oye, prefiero hablar con una persona por favor lo antes posible",hablar_agente
+consulta: mi boleta viene con un valor que no corresponde,reclamo_cobro
+"buenas tardes, cancelen mi contrato por favor urgente",baja_servicio
+me siguen cobrando algo que cancele porfa,reclamo_cobro
+"hola necesito ayuda, quiero ver mi estado de cuenta urgente",consulta_factura
+quiero hablar con un ejecutivo lo antes posible,hablar_agente
+pasame con una persona real lo antes posible,hablar_agente
+"hola, me quiero cambiar a claro con mi mismo numero",portabilidad
+"buenas tardes, me voy a cambiar de compañia, quiero cancelar la linea gracias",baja_servicio
+"disculpa, quiero terminar mi linea con ustedes por favor",baja_servicio
+"buenas tardes, quiero cambiarme de compañia y mantener mi numero?",portabilidad
+las luces del decodificador estan en rojo,soporte_equipo
+"disculpa, necesito que revisen un cargo extra en mi cuenta gracias",reclamo_cobro
+"disculpa, mi estado de cuenta viene con un valor que no corresponde gracias",reclamo_cobro
+"buenas tardes, se corta la conexion desde esta manana porfa",falla_internet
+consulta: quiero mas velocidad en mi plan,cambio_plan
+quiero un plan con mas gigas?,cambio_plan
+"hola necesito ayuda, hola necesito ayuda porfa",saludo_ayuda
+"buenas tardes, quiero dar de baja mi servicio de internet",baja_servicio
+"oye, eijo la devolucion de un cobro porfa",reclamo_cobro
+"disculpa, la velocidad es pesima hace una semana",falla_internet
+"buenas, no quiero hablar con un robot",hablar_agente
+"buenas, quiero bajar mi plan de hogar porfa",cambio_plan
+pasame con una persona real,hablar_agente
+"oye, no carga ninguna pagina lo antes posible",falla_internet
+"oye, muchas gracias, eso era todo gracias",saludo_ayuda
+"disculpa, el decodificador se queda pegado por favor",soporte_equipo
+exijo la devolucion de un cobro,reclamo_cobro
+"disculpa, pasame con una persona real",hablar_agente
+"disculpa, ayuda gracias",saludo_ayuda
+"disculpa, quiero cambiar la clave del wifi gracias",soporte_equipo
+consulta: cuanto debo este mes,consulta_factura
+"hola necesito ayuda, quiero cambiarme de compañia y mantener mi numero lo antes posible",portabilidad
+"disulpa, quiero traer mi numero a claro porfa",portabilidad
+"hola necesito ayuda, la fibra esta caida porfa",falla_internet
+"hloa necesito ayuda, quiero anular mi plan de celular",baja_servicio
+"buenas tardes, cuanto demora la portabilidad",portabilidad
+"buenas, me cobraron de mas en mi cuenta gracias",reclamo_cobro
+"hola necesito ayuda, donde veo el detalle de mi estado de cuenta por favor",consulta_factura
+"hola, no quiero hablar con un robot urgente",hablar_agente
+"ayuda, quiero hacer la portabilidad de mi numero urgente",portabilidad
+como puedo revisar mi cobro mensual en la app porfa,consulta_factura
+se me trabo el modem urgente,soporte_equipo
+"buenas tardes, como puedo revisar mi boleta en al app",consulta_factura
+"oye, necesito un plan de internet mejor",cambio_plan
+como uso mi plan en el extranjero urgente,roaming_viaje
+"ayuda, como uso mi plan en el extranjero urgente",roaming_viaje
+"hola necesito ayuda, el cobro de este mes esta mal urgente",reclamo_cobro
+"ayuda,las luces del repetidor wifi estan en rojo",soporte_equipo
+"buenas, quiero reclamar por el monto de mi boleta porfa",reclamo_cobro
+"hola, la fibra esta caida",falla_internet
+"hola, no me funciona el wifi urgente",falla_internet
+"oye, me pueden enviar la estado de cuenta al correo",consulta_factura
+"disculpa, cuanto demora la portabilidad?",portabilidad
+"buenas tardes, hola necesito ayuda?",saludo_ayuda
+"buenas, que planes tienen disponibles",cambio_plan
+"buenas, quiero cambiarme de compania y mantener mi numero?",portabilidad
+"hola necesito ayuda, quiero reclamar por el monto de mi cuenta?",reclamo_cobro
+"disculpa, quiero terminar mi linea con ustedes?",baja_servicio
+"hola, prefiero hablar con una persona por favor",hablar_agente
+"buenas, cuando vence mi factura?",consulta_factura
+"buenas, quiero ampliar los datos de mi plan",cambio_plan
+"hola, ayuda lo antes posible",saludo_ayuda
+"buenas tardes, buenas noches urgente",saludo_ayuda
+el modem hace ruido y se calienta porfa,soporte_equipo
+como me cambio de compania sin perder mi numero porfa,portabilidad
+consulta: necesito cancelar mi contrato porfa,baja_servicio
+"hola necesito ayuda, cambiar mi plan actual por otro lo antes posible",cambio_plan
+mi internet esta muy lento,falla_internet
+"disculpa, en que me puedes ayudar lo antes posible",saludo_ayuda
+me siguen cobrando algo que cancele,reclamo_cobro
+como porto mi numero,portabilidad
+"ayuda, quiero saber cuanto tengo que pagar",consulta_factura
+"ayuda, me cobraron de mas en mi factura",reclamo_cobro
+"oye, quiero ver mi boleta urgente",consulta_factura
+"ayuda, quiero reclama un cobro indebido?",reclamo_cobro
+"ayuda, quiero reclamar un cobro indebido?",reclamo_cobro
+consulta: necesito un agente humano urgente,hablar_agente
+consulta: hola gracias,saludo_ayuda
+"oye, ayuda",saludo_ayuda
+"buenas, se cae el internet cada rato gracias",falla_internet
+"hola, ayuda?",saludo_ayuda
+cuanto demora la portabilidad por favor,portabilidad
+"ayuda, ue planes tienen disponibles",cambio_plan
+"buenas tardes, necesito un plan de fibra mejor",cambio_plan
+"hola, el repetidor wifi hace ruido y se calienta porfa",soporte_equipo
+"hola necesito ayuda, tengo que dar de baja la linea de un familiar lo antes posible",baja_servicio
+"hola, que puedes hacer por mi gracias",saludo_ayuda
+"disculpa, prefiero hablar con una persona por favor?",hablar_agente
+consulta: se cae el internet cada rato gracias,falla_internet
+"hola necesito ayuda, cuanto debo este mes?",consulta_factura
+"disculpa, fecha de pago de mi cuenta?",consulta_factura
+consulta: necesito mi boleta de este mes urgente,consulta_factura
+"hola, me pueden ofrecer una mejor promocion de plan lo antes posible",cambio_plan
+coo activo los datos en el extranjero,roaming_viaje
+"hola necesito ayuda, cuanto demora la portabilidad",portabilidad
+"hola, me pueden ofrecer una mejor promocion de plan porfa",cambio_plan
+"ayuda, internet intermitente desde ayer por favor",falla_internet
+"buenas, necesito mi cuenta de ete mes por favor",consulta_factura
+"buens tardes, que planes tienen disponibles",cambio_plan
+"hola, quiero un plan con mas gigas",cambio_plan
+el cobro de este mes esta mal?,reclamo_cobro
+"ayuda, cuanto demora la portabilidad gracias",portabilidad
+"oye, ya no quiero el servicio",baja_servicio
+mi decodificador no enciendegracias,soporte_equipo
+"consulta: voy a viajar a España, funciona mi linea",roaming_viaje
+chao,saludo_ayuda
+"hola, como porto mi numero urgente",portabilidad
+coo activo los datos en el extranjero porfa,roaming_viaje
+"buenas tardes, cuanto debo est mes porfa",consulta_factura
+"oye, me pueden ofrecer unamejor promocion de plan",cambio_plan
+"oye, quiero activar roaming lo antes posible",roaming_viaje
+comunicame con un supervisor urgente,hablar_agente
+el repetidor wifi hace ruido y se calienta,soporte_equipo
+quiero cambiarme de compania y mantener mi numero por favor,portabilidad
+quiero ampliar los datos de mi plan lo antes posible,cambio_plan
+"buenas tardes, como pago mi cuenta",consulta_factura
+"buenas tardes, quiero cambiarme de compania y mantener mi numero lo antes posible",portabilidad
+ya no quiero el servicio,baja_servicio
+"hola necesito ayuda, ayuda por favor",saludo_ayuda
+"hola, planes de raming para brasil?",roaming_viaje
+me llego una factura mas cara que mi plan,reclamo_cobro
+"ayuda, mi cuenta viene con un valor que no corresponde",reclamo_cobro
+hay un cobro duplicado en mi factura lo antes posible,reclamo_cobro
+"oye, me cobraron de mas en mi cuenta",reclamo_cobro
+"hola, exijo la devolucion de un cobro",reclamo_cobro
+buenas tardes?,saludo_ayuda
+"buenas tardes, ayuda",saludo_ayuda
+"disculpa, me voy de viaje y necesito internet en el celular porfa",roaming_viaje
+"buenas, comunicame con un supervisor",hablar_agente
+que planes tinen disponibles urgente,cambio_plan
+"buenas tardes, cuanto cuesta usar datos en estados unidos urgente",roaming_viaje
+"buenas tardes, no hay senal de internet en mi casa",falla_internet
+"hola, como porto mi numero?",portabilidad
+consulta: no quiero hablar con un robot,hablar_agente
+"hola, cuanto demora la portabilidad porfa",portabilidad
+"buenas tardes, quiero terminar mi plan con ustedes",baja_servicio

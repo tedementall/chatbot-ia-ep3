@@ -1,0 +1,262 @@
+{
+  "model": "TF-IDF + LogisticRegression",
+  "analyzer": "word",
+  "classes": [
+    "baja_servicio",
+    "cambio_plan",
+    "consulta_factura",
+    "falla_internet",
+    "hablar_agente",
+    "portabilidad",
+    "reclamo_cobro",
+    "roaming_viaje",
+    "saludo_ayuda",
+    "soporte_equipo"
+  ],
+  "n_samples": 2000,
+  "n_train": 1600,
+  "n_test": 400,
+  "best_params": {
+    "clf__C": 1,
+    "tfidf__min_df": 1,
+    "tfidf__ngram_range": [
+      1,
+      2
+    ]
+  },
+  "cv_f1_macro": 0.9994,
+  "test": {
+    "accuracy": 0.9975,
+    "precision_macro": 0.9976,
+    "recall_macro": 0.9975,
+    "f1_macro": 0.9975
+  },
+  "per_class": {
+    "baja_servicio": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 40
+    },
+    "cambio_plan": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 40
+    },
+    "consulta_factura": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 40
+    },
+    "falla_internet": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 40
+    },
+    "hablar_agente": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 40
+    },
+    "portabilidad": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 40
+    },
+    "reclamo_cobro": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 40
+    },
+    "roaming_viaje": {
+      "precision": 1.0,
+      "recall": 0.975,
+      "f1-score": 0.9873,
+      "support": 40
+    },
+    "saludo_ayuda": {
+      "precision": 0.9756,
+      "recall": 1.0,
+      "f1-score": 0.9877,
+      "support": 40
+    },
+    "soporte_equipo": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 40
+    }
+  },
+  "confusion_matrix": [
+    [
+      40,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      40,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      40,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      40,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      40,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      40,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      40,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      39,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      40,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      40
+    ]
+  ],
+  "coverage_curve": [
+    {
+      "threshold": 0.3,
+      "coverage": 0.9975,
+      "accuracy_on_covered": 1.0
+    },
+    {
+      "threshold": 0.4,
+      "coverage": 0.99,
+      "accuracy_on_covered": 1.0
+    },
+    {
+      "threshold": 0.5,
+      "coverage": 0.965,
+      "accuracy_on_covered": 1.0
+    },
+    {
+      "threshold": 0.55,
+      "coverage": 0.93,
+      "accuracy_on_covered": 1.0
+    },
+    {
+      "threshold": 0.6,
+      "coverage": 0.9,
+      "accuracy_on_covered": 1.0
+    },
+    {
+      "threshold": 0.7,
+      "coverage": 0.6825,
+      "accuracy_on_covered": 1.0
+    },
+    {
+      "threshold": 0.8,
+      "coverage": 0.2825,
+      "accuracy_on_covered": 1.0
+    },
+    {
+      "threshold": 0.9,
+      "coverage": 0.025,
+      "accuracy_on_covered": 1.0
+    }
+  ],
+  "escalation_threshold": 0.55,
+  "train_seconds": 2.74
+}
