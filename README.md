@@ -1,55 +1,345 @@
-# Chatbot IA para atención al cliente - EP3 (ITY1102)
 
-Sistema de IA empresarial (Caso 2): clasificador de intenciones en español servido como AIaaS en **AWS SageMaker**,
-detrás de una **API REST (FastAPI + Swagger)**, con **RabbitMQ**, **dashboard Streamlit**, seguridad (JWT, TLS, rate limiting),
-pruebas y carga con **Locust**.
+# Chatbot IA para atención al cliente — EP3 (ITY1102)
 
-> **Dataset sintético:** `ml/generate_dataset.py` genera 2.000 mensajes (10 intenciones). Sirve para demostrar el ciclo
-> completo; las métricas son optimistas. Reemplazar `data/intents.csv` (columnas `text,intent`) por datos reales y re-entrenar.
+Sistema de inteligencia artificial empresarial orientado a la clasificación automática de intenciones en mensajes de atención al cliente en español.
+
+El proyecto implementa una arquitectura AIaaS (Artificial Intelligence as a Service) mediante AWS SageMaker, integrando una API REST, procesamiento asíncrono de eventos, mecanismos de seguridad, monitorización y escalamiento automático.
+
+## Características
+
+- Clasificación automática de 10 intenciones.
+- Predicciones con nivel de confianza y explicación.
+- Derivación a atención humana según intención o confianza.
+- API REST con documentación Swagger.
+- Autenticación mediante JWT.
+- Comunicación HTTPS mediante Nginx.
+- Procesamiento asíncrono mediante RabbitMQ.
+- Dashboard de monitorización con Streamlit.
+- Escalamiento automático mediante AWS Application Auto Scaling.
+- Monitorización mediante Amazon CloudWatch.
+- Pruebas automatizadas y pruebas de carga.
+
+## Tecnologías utilizadas
+
+| Componente | Tecnología |
+|---|---|
+| Lenguaje | Python |
+| Machine Learning | Scikit-learn |
+| Modelo | TF-IDF + Regresión Logística |
+| API REST | FastAPI |
+| Documentación API | Swagger / OpenAPI |
+| Mensajería | RabbitMQ |
+| Base de datos | SQLite |
+| Dashboard | Streamlit |
+| Proxy inverso | Nginx |
+| Contenedores | Docker y Docker Compose |
+| Infraestructura | AWS EC2 |
+| Servicio de IA | AWS SageMaker |
+| Almacenamiento | Amazon S3 |
+| Monitorización | Amazon CloudWatch |
+| Escalamiento | AWS Application Auto Scaling |
+| Pruebas automatizadas | Pytest |
+| Pruebas de carga | Locust |
 
 ## Arquitectura
-`Cliente -> nginx(TLS) -> FastAPI -> SageMaker endpoint` y `FastAPI -> RabbitMQ (chatbot.events) -> Worker -> SQLite -> Dashboard`.
-Ver `docs/img/arquitectura.png` y `docs/img/secuencia.png`.
 
-## Inicio rápido (local)
+```mermaid
+flowchart LR
+    C[Cliente] -->|HTTPS| N[Nginx]
+    N --> A[FastAPI]
+    A -->|Inferencia| S[AWS SageMaker]
+    S --> A
+    A -->|Eventos| R[RabbitMQ]
+    R --> W[Worker]
+    W --> DB[(SQLite)]
+    DB --> D[Streamlit]
+    S -.-> CW[CloudWatch]
+    CW -.-> AS[Application Auto Scaling]
+    AS -.-> S
+```
+
+La infraestructura de aplicación se ejecuta en una instancia EC2 mediante Docker Compose. El modelo de inteligencia artificial se encuentra desplegado como un endpoint administrado de AWS SageMaker.
+
+La comunicación entre los componentes internos se realiza mediante la red privada de Docker.
+
+## Estructura del proyecto
+
+```text
+chatbot-ia-ep3/
+├── app/
+├── artifacts/
+├── dashboard/
+├── data/
+├── deploy/
+├── docs/
+├── loadtest/
+├── ml/
+├── tests/
+├── worker/
+├── .dockerignore
+├── .env.example
+├── .gitattributes
+├── .gitignore
+├── Dockerfile
+├── docker-compose.yml
+├── docker-compose.override.yml
+├── requirements.txt
+├── requirements-dev.txt
+└── README.md
+```
+
+## Modelo de inteligencia artificial
+
+El modelo utiliza TF-IDF para transformar los mensajes de texto en representaciones numéricas y regresión logística para clasificar las intenciones.
+
+El conjunto de datos contiene 2.000 mensajes sintéticos distribuidos de manera equilibrada entre 10 clases.
+
+### Resultados de evaluación
+
+| Métrica | Resultado |
+|---|---:|
+| Accuracy | 99,75 % |
+| Precision macro | 99,76 % |
+| Recall macro | 99,75 % |
+| F1-score macro | 99,75 % |
+| Muestras de prueba | 400 |
+
+Estas métricas corresponden al artefacto de evaluación del proyecto. El conjunto de datos es sintético, por lo que los resultados no garantizan el mismo rendimiento sobre conversaciones reales.
+
+## Infraestructura AWS
+
+| Recurso | Configuración |
+|---|---|
+| Región | us-east-1 |
+| EC2 | t3.medium |
+| Sistema operativo | Amazon Linux 2023 |
+| Almacenamiento EC2 | 20 GiB gp3 |
+| Endpoint SageMaker | chatbot-intent-endpoint |
+| Instancia de inferencia | ml.m5.large |
+| Variante | AllTraffic |
+| Capacidad mínima evaluada | 1 instancia |
+| Capacidad máxima evaluada | 3 instancias |
+| Objetivo de escalamiento | 100 invocaciones por instancia por minuto |
+| Scale-out cooldown | 60 segundos |
+| Scale-in cooldown | 300 segundos |
+
+## Instalación local
+
+Crear un entorno virtual:
+
+```bash
+python -m venv .venv
+```
+
+Activar en Windows:
+
+```powershell
+.\.venv\Scripts\Activate.ps1
+```
+
+Activar en Linux:
+
+```bash
+source .venv/bin/activate
+```
+
+Instalar dependencias:
+
 ```bash
 pip install -r requirements-dev.txt
+```
+
+Generar el conjunto de datos y entrenar el modelo local:
+
+```bash
 python ml/generate_dataset.py --out data/intents.csv --per-class 200 --seed 42
-python ml/train.py --data data/intents.csv --model-dir artifacts      # genera model.joblib + metrics.json
-python -m pytest tests -q                                             # 32 pruebas
-uvicorn app.main:app --port 8000                                      # Swagger: http://localhost:8000/docs
-streamlit run dashboard/app.py --server.port 8501
-```
-Probar con curl:
-```bash
-TOKEN=$(curl -s -X POST localhost:8000/auth/token -H 'Content-Type: application/json' \
-  -d '{"client_id":"whatsapp-connector","client_secret":"demo-secret"}' | python -c "import sys,json;print(json.load(sys.stdin)['access_token'])")
-curl -s -X POST localhost:8000/v1/intents/predict -H "Authorization: Bearer $TOKEN" -H 'Content-Type: application/json' \
-  -d '{"text":"me cobraron de mas en mi factura","session_id":"demo"}'
+python ml/train.py --data data/intents.csv --model-dir artifacts
 ```
 
-## Stack completo (Docker + RabbitMQ + TLS)
+## Configuración de variables de entorno
+
+Crear un archivo `.env` utilizando `.env.example` como referencia.
+
+Configurar las siguientes variables:
+
+| Variable | Descripción |
+|---|---|
+| PREDICTOR_BACKEND | Backend local o sagemaker |
+| SAGEMAKER_ENDPOINT | Nombre del endpoint |
+| AWS_REGION | Región de AWS |
+| JWT_SECRET | Clave privada para JWT |
+| JWT_TTL_SECONDS | Duración del token |
+| API_CLIENT_ID | Identificador del cliente |
+| API_CLIENT_SECRET | Secreto del cliente |
+| RATE_LIMIT | Límite de solicitudes |
+| ESCALATION_THRESHOLD | Umbral de confianza |
+| RABBITMQ_PASSWORD | Contraseña de RabbitMQ |
+
+Los secretos deben generarse de manera segura y no deben incluirse en el repositorio.
+
+## Despliegue con Docker
+
+Desde Linux o WSL, con Docker y Docker Compose instalados:
+
 ```bash
-cp .env.example .env && ./deploy/gen_selfsigned.sh && docker compose up -d --build
-# API https://localhost/docs | RabbitMQ UI http://localhost:15672 (guest/guest) | Dashboard http://localhost:8501
+cp .env.example .env
 ```
+
+Configurar los secretos y seleccionar el backend correspondiente antes de iniciar los servicios.
+
+```bash
+bash deploy/gen_selfsigned.sh
+docker compose up -d --build
+docker compose ps
+```
+
+Servicios disponibles:
+
+| Servicio | Dirección |
+|---|---|
+| Swagger | https://localhost/docs |
+| Health check | https://localhost/health |
+| Dashboard | http://localhost:8501 |
+
+FastAPI y RabbitMQ no publican sus puertos internos directamente.
+
 ## Despliegue en AWS
-Ver `docs/GUIA_DESPLIEGUE_AWS.md`. Guion de demo: `docs/GUION_DEMO.md`.
 
-## Endpoints
-| Método | Ruta | Auth | Descripción |
+El despliegue fue realizado utilizando AWS Academy Learner Lab.
+
+El script `deploy/ec2_user_data.sh` prepara la instancia EC2 mediante la instalación de Docker y Docker Compose.
+
+Para repositorios privados, el proyecto puede transferirse mediante SCP, evitando almacenar credenciales de GitHub en la instancia.
+
+Consultar la documentación de despliegue en:
+
+- [Guía de despliegue AWS](docs/GUIA_DESPLIEGUE_AWS.md)
+- [Guion de demostración](docs/GUION_DEMO.md)
+
+## Endpoints de la API
+
+| Método | Ruta | Autenticación | Descripción |
 |---|---|---|---|
-| GET | /health | no | Estado, backend, bus, modelo cargado |
-| POST | /auth/token | no | JWT (client credentials, 15 min) |
-| POST | /v1/intents/predict | Bearer | Intención, confianza, escalamiento, explicación |
-| POST | /v1/intents/batch | Bearer | Hasta 50 textos |
+| GET | /health | No | Estado del sistema |
+| POST | /auth/token | Credenciales | Generación de JWT |
+| POST | /v1/intents/predict | Bearer | Clasificación individual |
+| POST | /v1/intents/batch | Bearer | Clasificación de hasta 50 textos |
 | GET | /v1/model/metrics | Bearer | Métricas del modelo |
-| GET | /v1/stats | Bearer | Totales y latencia media |
+| GET | /v1/stats | Bearer | Estadísticas del sistema |
 
 ## Seguridad
-JWT HS256 con expiración, rate limiting (slowapi, `RATE_LIMIT`), TLS en nginx, contenedor sin root, secretos por entorno.
-Limitaciones: certificado autofirmado y secreto compartido en la demo; en producción usar ACM/Secrets Manager.
 
-## Declaración de uso de IA
-Este proyecto se desarrolló con apoyo de un asistente de IA generativa (Claude) para generar código base, documentación y
-datos sintéticos; el equipo revisó, ejecutó y validó los resultados.
+- Autenticación JWT mediante HS256.
+- Expiración de tokens de 900 segundos.
+- Cifrado HTTPS mediante Nginx.
+- Rate limiting de 120 solicitudes por minuto.
+- Credenciales administradas mediante variables de entorno.
+- Ejecución de la aplicación en contenedores sin privilegios root.
+- RabbitMQ sin exposición pública.
+- FastAPI accesible externamente mediante el proxy inverso.
+- Restricción de acceso mediante Security Groups.
+- Acceso a AWS mediante roles IAM.
+- Exclusión de secretos mediante .gitignore y .dockerignore.
+
+Durante las pruebas de carga se aumentó temporalmente el límite de solicitudes. Una vez finalizadas, se restauró la configuración original.
+
+## Pruebas automatizadas
+
+```bash
+python -m pytest tests -q
+```
+
+Resultados obtenidos:
+
+| Indicador | Resultado |
+|---|---:|
+| Pruebas aprobadas | 32 |
+| Pruebas fallidas | 0 |
+| Duración | 3,90 segundos |
+
+Se registró una advertencia de obsolescencia relacionada con Starlette y httpx, sin afectar el resultado de las pruebas.
+
+## Pruebas de rendimiento
+
+Las pruebas fueron ejecutadas mediante Locust contra la infraestructura desplegada en AWS, utilizando HTTPS y autenticación JWT.
+
+| Usuarios | Duración | Solicitudes | Errores | RPS | Latencia media | P95 |
+|---:|---:|---:|---:|---:|---:|---:|
+| 5 | 30 s | 131 | 0 | 4,41 | 150 ms | 200 ms |
+| 50 | 120 s | 5.213 | 0 | 43,54 | 142,86 ms | 160 ms |
+| 100 | 180 s | 14.732 | 0 | 81,97 | 196,33 ms | 370 ms |
+
+Resultados acumulados:
+
+- 20.076 solicitudes HTTP.
+- 18.066 solicitudes de predicción.
+- 0 fallos registrados por Locust.
+- Hasta 100 usuarios concurrentes.
+- Rendimiento promedio máximo de 81,97 solicitudes por segundo.
+
+La ausencia de errores HTTP no implica que todas las predicciones hayan sido verificadas semánticamente.
+
+## Escalamiento automático
+
+Durante la prueba de 100 usuarios concurrentes, AWS Application Auto Scaling detectó el aumento de demanda y solicitó incrementar la capacidad del endpoint.
+
+| Indicador | Resultado |
+|---|---|
+| Capacidad inicial | 1 instancia |
+| Capacidad alcanzada | 3 instancias |
+| Estado de la actividad | Successful |
+| Tiempo de aprovisionamiento | 3 minutos y 14 segundos |
+
+El escalamiento automático fue validado mediante AWS CLI y Amazon CloudWatch.
+
+El aprovisionamiento de las tres instancias finalizó después de la prueba de carga, por lo que no se atribuye el rendimiento medido a una infraestructura de tres instancias completamente operativa.
+
+Posteriormente, la capacidad fue reducida manualmente a una instancia para disminuir el consumo de créditos del laboratorio.
+
+## Monitorización con CloudWatch
+
+Las métricas fueron obtenidas directamente desde AWS:
+
+```bash
+python deploy/fetch_cloudwatch_metrics.py --hours 1
+```
+
+| Indicador | Resultado |
+|---|---:|
+| Máximo de invocaciones por minuto | 4.608 |
+| Latencia media del modelo por minuto | 4,105–5,704 ms |
+| Overhead medio por minuto | 3,132–43,562 ms |
+| Errores de invocación 4XX | 0 |
+| Errores de invocación 5XX | 0 |
+| Errores del modelo | 0 |
+
+Los errores corresponden a los períodos con datos disponibles.
+
+La latencia interna del modelo no equivale a la latencia total percibida por el cliente.
+
+## Limitaciones
+
+- El conjunto de datos utilizado es sintético.
+- El certificado HTTPS es autofirmado y está destinado a un entorno académico.
+- El dashboard utiliza HTTP con acceso restringido mediante Security Groups.
+- SQLite puede presentar limitaciones ante mayores niveles de concurrencia.
+- RabbitMQ, FastAPI y el dashboard se ejecutan en una única instancia EC2.
+- El worker no dispone de un healthcheck HTTP propio.
+- La infraestructura depende de los permisos y créditos de AWS Academy.
+- El script de inicialización actualizado requiere validación en una instancia nueva.
+
+## Mejoras futuras
+
+- Entrenamiento con conversaciones reales anonimizadas.
+- Implementación de certificados TLS de confianza.
+- Gestión de secretos mediante AWS Secrets Manager.
+- Migración de SQLite a una base de datos administrada.
+- Despliegue distribuido de los componentes de aplicación.
+- Monitorización avanzada y trazabilidad distribuida.
+- Automatización del despliegue mediante CI/CD.
+
+## Declaración de uso de inteligencia artificial
+
+El proyecto fue desarrollado con apoyo de herramientas de inteligencia artificial
+
+Los componentes fueron revisados, configurados, ejecutados y validados mediante pruebas locales y un despliegue real en AWS Academy.
