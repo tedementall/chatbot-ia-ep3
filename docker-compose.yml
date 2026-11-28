@@ -1,21 +1,22 @@
 services:
   rabbitmq:
     image: rabbitmq:3.13-management
-    ports: ["5672:5672", "15672:15672"]
+    environment:
+      RABBITMQ_DEFAULT_USER: chatbot
+      RABBITMQ_DEFAULT_PASS: ${RABBITMQ_PASSWORD}
     healthcheck: {test: ["CMD", "rabbitmq-diagnostics", "-q", "ping"], interval: 10s, timeout: 5s, retries: 10}
   api:
     build: .
     env_file: .env
-    environment: {EVENT_BUS: rabbitmq, RABBITMQ_URL: "amqp://guest:guest@rabbitmq:5672/%2F", DB_PATH: /srv/data/events.db}
+    environment: {EVENT_BUS: rabbitmq, RABBITMQ_URL: "amqp://chatbot:${RABBITMQ_PASSWORD}@rabbitmq:5672/%2F", DB_PATH: /srv/data/events.db}
     volumes: ["appdata:/srv/data"]
     depends_on: {rabbitmq: {condition: service_healthy}}
     expose: ["8000"]
-    ports: ["8000:8000"]
   worker:
     build: .
     command: python -m worker.consumer
     env_file: .env
-    environment: {RABBITMQ_URL: "amqp://guest:guest@rabbitmq:5672/%2F", DB_PATH: /srv/data/events.db}
+    environment: {RABBITMQ_URL: "amqp://chatbot:${RABBITMQ_PASSWORD}@rabbitmq:5672/%2F", DB_PATH: /srv/data/events.db}
     volumes: ["appdata:/srv/data"]
     depends_on: {rabbitmq: {condition: service_healthy}}
   dashboard:
