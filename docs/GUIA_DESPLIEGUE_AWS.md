@@ -1,64 +1,221 @@
-# Guía paso a paso: despliegue en AWS Academy (Learner Lab)
 
-Tiempo estimado: 60-90 min. **Importante:** el Learner Lab se apaga solo (sesión ~4 h) y los endpoints/EC2 siguen costando
-crédito. Al terminar, ejecuta el paso 9 (limpieza). Cada paso indica qué **captura de pantalla** guardar (📸) para el informe.
+# Guía de despliegue en AWS Academy
 
-## 0. Preparación
-1. Inicia el Learner Lab (Start Lab) y espera el círculo verde. Región: **us-east-1**.
-2. Click en *AWS Details* -> *AWS CLI: Show* y copia las credenciales a `~/.aws/credentials` (incluye `aws_session_token`).
-3. En tu PC: `pip install sagemaker boto3`. Verifica: `aws sts get-caller-identity`.
-4. Crea un bucket S3 (nombre único): `aws s3 mb s3://chatbot-ia-TUAPELLIDO-2026`.
+## 1. Preparación del entorno
 
-## 1. Entrenar y desplegar el modelo en SageMaker
+- Iniciar AWS Academy Learner Lab.
+- Seleccionar la región us-east-1.
+- Configurar las credenciales temporales de AWS CLI.
+- Verificar la identidad mediante AWS STS.
+- Crear un bucket S3 con un nombre único.
+
+```bash
+aws sts get-caller-identity
+aws s3 mb s3://chatbot-ia-TUAPELLIDO-2026 --region us-east-1
+```
+
+Instalar las dependencias del proyecto y utilizar SageMaker SDK 2.x.
+
+## 2. Entrenamiento y despliegue del modelo
+
 ```bash
 python ml/generate_dataset.py --out data/intents.csv
 python deploy/deploy_sagemaker.py --bucket chatbot-ia-TUAPELLIDO-2026 --instance ml.m5.large
 ```
-- Si el Lab bloquea training jobs o la instancia: usa `--skip-train` (empaqueta el modelo ya entrenado) o `--instance ml.t2.medium`.
-- Si falla la versión del framework: `python -c "import sagemaker;print(sagemaker.image_uris.retrieve('sklearn','us-east-1',version='1.2-1',instance_type='ml.m5.large'))"` y ajusta `FRAMEWORK`.
-- 📸 Consola SageMaker -> Endpoints (estado *InService*), y Training jobs si lo usaste.
 
-Prueba directa: `aws sagemaker-runtime invoke-endpoint --endpoint-name chatbot-intent-endpoint --content-type application/json --body '{"text":"no tengo internet"}' --cli-binary-format raw-in-base64-out out.json && cat out.json`
+Verificar que el entrenamiento finalice correctamente y que el endpoint chatbot-intent-endpoint alcance el estado InService.
 
-## 2. Auto scaling
+## 3. Configuración del escalamiento automático
+
 ```bash
 python deploy/configure_autoscaling.py --min 1 --max 3 --target 100
 ```
-Si el Lab no permite Application Auto Scaling, documenta el error con captura y explica la política igualmente (declarar como limitación).
-📸 Endpoint -> pestaña *Endpoint runtime settings* con la política.
 
-## 3. Lanzar EC2 para API + RabbitMQ + dashboard
-1. EC2 -> Launch instance: Amazon Linux 2023, **t3.small** (o t3.medium), par de claves, *IAM instance profile* = **LabInstanceProfile**.
-2. Security group: 22 (tu IP), 443, 8501 (tu IP), 8000 opcional. **No abras 5672/15672 al mundo.**
-3. En *Advanced -> User data* pega `deploy/ec2_user_data.sh` (cambia la URL de tu repo GitHub).
-4. Espera ~5 min. En la instancia: `cd app && nano .env` -> `PREDICTOR_BACKEND=sagemaker`, secretos nuevos; luego `docker compose up -d`.
-📸 Instancia *running*, security group.
+Configuración utilizada:
 
-## 4. Verificar
-- `https://IP-PUBLICA/docs` (acepta el certificado autofirmado) -> Swagger. 📸
-- `curl -k` con el flujo de token (ver README). 📸
-- `http://IP-PUBLICA:8501` dashboard con datos. 📸
-- RabbitMQ: `ssh` + `docker compose exec rabbitmq rabbitmqctl list_queues` (colas `analytics_q`, `escalation_q`). 📸
+- Capacidad mínima: 1 instancia.
+- Capacidad máxima: 3 instancias.
+- Objetivo: 100 invocaciones por instancia por minuto.
+- Scale-out cooldown: 60 segundos.
+- Scale-in cooldown: 300 segundos.
 
-## 5. Prueba de carga contra AWS
-Desde tu PC (o una segunda EC2): `locust -f loadtest/locustfile.py --host https://IP --headless -u 50 -r 10 -t 120s --csv results/aws`
-y `python loadtest/analyze_locust.py results/aws`. Para certificado autofirmado exporta `REQUESTS_CA_BUNDLE=deploy/certs/server.crt` o prueba por el puerto 8000.
-Para ver el **auto scaling**, sube a 200 usuarios varios minutos y observa *DesiredInstanceCount*. 📸 resultados Locust.
+## 4. Creación de la instancia EC2
 
-## 6. CloudWatch
-`python deploy/fetch_cloudwatch_metrics.py --hours 1` y capturas de CloudWatch -> Metrics -> AWS/SageMaker (Invocations, ModelLatency).
-Crea una alarma sobre `ModelLatency` o `Invocation5XXErrors`. 📸
+Configuración utilizada:
 
-## 7. Costos
-Calcula con el AWS Pricing Calculator: ml.m5.large (aprox. USD 0,115/h según tarifa pública derivada; verifica), EC2 t3.small, S3. Anota horas de uso reales
-(Billing/Learner Lab *AWS Details* muestra el crédito gastado). 📸
+- Amazon Linux 2023 x86_64.
+- Tipo de instancia: t3.medium.
+- Almacenamiento: 20 GiB gp3.
+- IAM Instance Profile: LabInstanceProfile.
+- IMDSv2 obligatorio.
+- Metadata response hop limit: 2.
 
-## 8. Completar el informe
-Reemplaza los recuadros amarillos **[COMPLETAR AWS]** del informe con tus capturas y mediciones reales (latencias AWS, instancias alcanzadas, costo).
+Configurar el Security Group:
 
-## 9. Limpieza (obligatorio)
-```bash
-aws sagemaker delete-endpoint --endpoint-name chatbot-intent-endpoint
-aws sagemaker delete-endpoint-config --endpoint-config-name chatbot-intent-endpoint
-# EC2: Terminate instance. S3: vaciar y borrar bucket.
+| Puerto | Servicio | Origen |
+|---|---|---|
+| 22 | SSH | IP autorizada |
+| 443 | HTTPS | IP autorizada |
+| 8501 | Streamlit | IP autorizada |
+
+No publicar los puertos 8000, 5672 ni 15672.
+
+Utilizar deploy/ec2_user_data.sh como User Data para preparar Docker y Docker Compose.
+
+Si la inicialización automática falla, ejecutar la preparación manualmente con privilegios administrativos.
+
+## 5. Transferencia del proyecto
+
+Debido a que el repositorio es privado, se utiliza SCP para transferir los archivos sin almacenar credenciales de GitHub en EC2.
+
+Desde PowerShell:
+
+```powershell
+git archive --format=tar.gz -o chatbot-deploy.tar.gz HEAD
+scp -i "$HOME\Downloads\chatbot-key.pem" chatbot-deploy.tar.gz ec2-user@IP_PUBLICA:/home/ec2-user/
 ```
+
+Desde EC2:
+
+```bash
+mkdir -p ~/chatbot-ia-ep3
+tar -xzf ~/chatbot-deploy.tar.gz -C ~/chatbot-ia-ep3
+cd ~/chatbot-ia-ep3
+cp .env.example .env
+sed -i 's/\r$//' .env
+chmod 600 .env
+```
+
+Configurar PREDICTOR_BACKEND=sagemaker y generar secretos seguros mediante openssl rand -hex 32.
+
+Configurar JWT_SECRET, API_CLIENT_SECRET y RABBITMQ_PASSWORD antes de iniciar los servicios.
+
+No utilizar las contraseñas de ejemplo.
+
+## 6. Despliegue de los contenedores
+
+```bash
+bash deploy/gen_selfsigned.sh
+docker compose up -d --build
+docker compose ps
+```
+
+Esperar a que la API termine de inicializarse.
+
+```bash
+curl -k https://localhost/health
+```
+
+Respuesta esperada:
+
+```json
+{
+  "status": "ok",
+  "backend": "sagemaker",
+  "event_bus": "rabbitmq",
+  "model_loaded": true
+}
+```
+
+Servicios disponibles:
+
+- Swagger: https://IP_PUBLICA/docs
+- Dashboard: http://IP_PUBLICA:8501
+- Health check: https://IP_PUBLICA/health
+
+El certificado autofirmado es exclusivo del entorno académico.
+
+Verificar RabbitMQ:
+
+```bash
+docker compose exec rabbitmq rabbitmqctl list_queues name messages consumers
+```
+
+## 7. Pruebas de carga
+
+Configurar API_CLIENT_ID y API_CLIENT_SECRET mediante variables de entorno.
+
+Para el certificado autofirmado del laboratorio, configurar temporalmente LOCUST_VERIFY_TLS=false.
+
+Aumentar temporalmente RATE_LIMIT a 30000/minute en EC2 y recrear la API antes de las pruebas.
+
+```bash
+docker compose up -d --no-build --force-recreate api
+docker compose restart nginx
+```
+
+Esperar a que el health check responda correctamente.
+
+Ejecutar desde el equipo local:
+
+```bash
+locust -f loadtest/locustfile.py --host https://IP_PUBLICA --headless -u 5 -r 1 -t 30s --csv results/aws_smoke --html results/aws_smoke.html
+
+locust -f loadtest/locustfile.py --host https://IP_PUBLICA --headless -u 50 -r 10 -t 120s --csv results/aws_moderate --html results/aws_moderate.html
+
+locust -f loadtest/locustfile.py --host https://IP_PUBLICA --headless -u 100 -r 10 -t 180s --csv results/aws_high --html results/aws_high.html
+```
+
+Crear previamente el directorio results.
+
+Restaurar RATE_LIMIT a 120/minute después de las pruebas y recrear la API.
+
+## 8. Monitorización
+
+```bash
+python deploy/fetch_cloudwatch_metrics.py --hours 1
+```
+
+Consultar las métricas:
+
+- Invocations.
+- InvocationsPerInstance.
+- ModelLatency.
+- OverheadLatency.
+- Invocation4XXErrors.
+- Invocation5XXErrors.
+- InvocationModelErrors.
+- CPUUtilization.
+- MemoryUtilization.
+
+Verificar las actividades de escalamiento:
+
+```bash
+aws application-autoscaling describe-scaling-activities --service-namespace sagemaker --resource-id endpoint/chatbot-intent-endpoint/variant/AllTraffic --region us-east-1
+```
+
+Durante la evaluación se alcanzaron tres instancias mediante escalamiento automático.
+
+El aprovisionamiento finalizó después de la prueba de carga.
+
+## 9. Control de costos
+
+Consultar periódicamente los créditos disponibles en AWS Academy.
+
+Una vez finalizadas las pruebas, se puede limitar temporalmente la capacidad a una instancia:
+
+```bash
+aws application-autoscaling register-scalable-target --service-namespace sagemaker --resource-id endpoint/chatbot-intent-endpoint/variant/AllTraffic --scalable-dimension sagemaker:variant:DesiredInstanceCount --min-capacity 1 --max-capacity 1 --region us-east-1
+```
+
+Esta reducción es manual y no constituye una validación de scale-in automático.
+
+Para restaurar la capacidad de escalamiento:
+
+```bash
+python deploy/configure_autoscaling.py --min 1 --max 3 --target 100
+```
+
+## 10. Limpieza de recursos
+
+Una vez finalizada la evaluación y respaldadas las evidencias:
+
+- Eliminar las políticas de escalamiento y desregistrar el objetivo escalable.
+- Eliminar el endpoint de SageMaker.
+- Eliminar la configuración del endpoint y el modelo asociado.
+- Terminar la instancia EC2.
+- Eliminar los volúmenes que no sean necesarios.
+- Vaciar y eliminar el bucket S3 si ya no se requiere.
+- Revisar los recursos restantes y finalizar el laboratorio.
+
+No eliminar recursos necesarios para una demostración pendiente sin preparar previamente un plan de recuperación.

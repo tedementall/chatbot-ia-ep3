@@ -1,0 +1,20 @@
+flowchart TB
+  cliente(["<b>Cliente final</b><br/>Persona, usa WhatsApp"])
+  agente(["<b>Agente de soporte</b><br/>Persona, atiende escalamientos"])
+  ops(["<b>Equipo de operaciones</b><br/>Persona, monitorea el servicio"])
+  sistema["<b>Chatbot IA de atención</b><br/>Sistema de software<br/>Clasifica intenciones, explica y escala"]
+  wa["<b>WhatsApp Business API</b><br/>Sistema externo<br/>(integración propuesta)"]
+  siebel["<b>CRM Siebel</b><br/>Sistema externo<br/>(integración propuesta)"]
+  aws["<b>AWS</b><br/>SageMaker, CloudWatch, S3"]
+  cliente -->|Mensajes| wa
+  wa -->|HTTPS + JWT| sistema
+  sistema -->|Escalamientos| siebel
+  agente -->|Gestiona casos| siebel
+  ops -->|Dashboard| sistema
+  sistema -->|Inferencia y métricas| aws
+  classDef p fill:#08427b,color:#fff,stroke:#052e56
+  classDef s fill:#1168bd,color:#fff,stroke:#0b4884
+  classDef e fill:#8a8a8a,color:#fff,stroke:#555
+  class cliente,agente,ops p
+  class sistema s
+  class wa,siebel,aws e

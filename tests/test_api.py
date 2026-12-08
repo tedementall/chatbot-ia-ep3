@@ -82,7 +82,8 @@ def test_metricas_modelo_endpoint(client, auth):
 def test_rate_limiting_429(monkeypatch):
     monkeypatch.setenv("RATE_LIMIT", "3/minute")
     import importlib
-    import app.main as main
+
+    from app import main
     importlib.reload(main)
     with TestClient(main.app) as c:
         codes = [c.post("/auth/token", json={"client_id": "x", "client_secret": "y"}).status_code for _ in range(5)]

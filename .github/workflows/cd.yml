@@ -1,0 +1,82 @@
+
+name: CD
+
+on:
+  workflow_run:
+    workflows: [CI]
+    types: [completed]
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: production-deploy
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    if: ${{ github.event.workflow_run.conclusion == 'success' }}
+    runs-on: ubuntu-latest
+    environment: production
+
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.workflow_run.head_sha }}
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Empaquetar codigo validado
+        run: |
+          git archive --format=tar.gz \
+            --output="$RUNNER_TEMP/deploy.tar.gz" HEAD
+
+      - name: Configurar acceso SSH
+        env:
+          SSH_KEY: ${{ secrets.EC2_SSH_KEY }}
+          SSH_KNOWN_HOSTS: ${{ secrets.EC2_KNOWN_HOSTS }}
+        run: |
+          mkdir -p ~/.ssh
+          chmod 700 ~/.ssh
+          printf '%s\n' "$SSH_KEY" > ~/.ssh/ec2.pem
+          printf '%s\n' "$SSH_KNOWN_HOSTS" > ~/.ssh/known_hosts
+          chmod 600 ~/.ssh/ec2.pem
+          chmod 600 ~/.ssh/known_hosts
+
+      - name: Desplegar en EC2
+        env:
+          HOST: ${{ secrets.EC2_HOST }}
+        run: |
+          scp -i ~/.ssh/ec2.pem \
+            "$RUNNER_TEMP/deploy.tar.gz" \
+            "ec2-user@$HOST:/home/ec2-user/deploy.tar.gz"
+
+          ssh -i ~/.ssh/ec2.pem "ec2-user@$HOST" \
+            'cd ~/chatbot-ia-ep3 &&
+            tar xzf ~/deploy.tar.gz &&
+            docker compose config --quiet &&
+            docker compose up -d --build'
+
+      - name: Instalar dependencias de smoke test
+        run: pip install requests
+
+      - name: Verificar despliegue
+        env:
+          API_URL: ${{ secrets.API_URL }}
+          API_CLIENT_ID: ${{ secrets.API_CLIENT_ID }}
+          API_CLIENT_SECRET: ${{ secrets.API_CLIENT_SECRET }}
+        run: |
+          for i in {1..12}; do
+            if python deploy/smoke_test.py --url "$API_URL" --insecure; then
+              exit 0
+            fi
+            sleep 10
+          done
+          exit 1
+
+      - name: Limpiar credenciales temporales
+        if: always()
+        run: rm -f ~/.ssh/ec2.pem

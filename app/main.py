@@ -12,7 +12,7 @@ from slowapi.util import get_remote_address
 from . import events
 from .config import get_settings
 from .predictor import MODEL_VERSION, build_predictor
-from .schemas import (BatchRequest, HealthResponse, PredictRequest, PredictResponse, TokenRequest, TokenResponse)
+from .schemas import BatchRequest, HealthResponse, PredictRequest, PredictResponse, TokenRequest, TokenResponse
 from .security import issue_token, require_auth
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(name)s %(message)s")

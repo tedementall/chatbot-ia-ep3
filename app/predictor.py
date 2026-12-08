@@ -4,7 +4,7 @@ import os
 import sys
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "ml"))
-from intent_model import load_metrics, load_model, predict  # noqa: E402
+from intent_model import load_metrics, load_model, predict
 
 from .config import get_settings
 
