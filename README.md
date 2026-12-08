@@ -1,9 +1,12 @@
-
-# Chatbot IA para atención al cliente — EP3 (ITY1102)
+# Chatbot IA para atención al cliente — EFT (ITY1102)
 
 Sistema de inteligencia artificial empresarial orientado a la clasificación automática de intenciones en mensajes de atención al cliente en español.
 
 El proyecto implementa una arquitectura AIaaS (Artificial Intelligence as a Service) mediante AWS SageMaker, integrando una API REST, procesamiento asíncrono de eventos, mecanismos de seguridad, monitorización y escalamiento automático.
+
+**Integrantes:** Andru Alarcón, Victor Ramos y Antonio Ponce.
+
+**Estado:** despliegue verificado el 08/12/2026. El laboratorio se detuvo tras las pruebas; no se garantiza una URL pública activa.
 
 ## Características
 
@@ -18,6 +21,8 @@ El proyecto implementa una arquitectura AIaaS (Artificial Intelligence as a Serv
 - Escalamiento automático mediante AWS Application Auto Scaling.
 - Monitorización mediante Amazon CloudWatch.
 - Pruebas automatizadas y pruebas de carga.
+- CI/CD con GitHub Actions, runner autohospedado y smoke tests.
+- Alarmas CloudWatch y suscripción SNS confirmada.
 
 ## Tecnologías utilizadas
 
@@ -58,7 +63,7 @@ flowchart LR
     AS -.-> S
 ```
 
-La infraestructura de aplicación se ejecuta en una instancia EC2 mediante Docker Compose. El modelo de inteligencia artificial se encuentra desplegado como un endpoint administrado de AWS SageMaker.
+La infraestructura de aplicación se ejecuta en una instancia EC2 mediante Docker Compose. Durante las pruebas, el modelo de inteligencia artificial se desplegó como un endpoint administrado de AWS SageMaker.
 
 La comunicación entre los componentes internos se realiza mediante la red privada de Docker.
 
@@ -66,6 +71,7 @@ La comunicación entre los componentes internos se realiza mediante la red priva
 
 ```text
 chatbot-ia-ep3/
+├── .github/workflows/
 ├── app/
 ├── artifacts/
 ├── dashboard/
@@ -215,6 +221,23 @@ Consultar la documentación de despliegue en:
 
 - [Guía de despliegue AWS](docs/GUIA_DESPLIEGUE_AWS.md)
 
+### Acceso remoto al dashboard
+
+```bash
+ssh -i RUTA_LLAVE.pem -L 8501:127.0.0.1:8501 -N ec2-user@IP_EC2
+```
+
+Abrir `http://localhost:8501` mientras el túnel esté activo. No publicar el puerto 8501 ni las credenciales.
+
+### CI/CD implementado
+
+- `ci.yml`: lint, pytest, análisis de seguridad y construcción de imagen.
+- `cd.yml`: se ejecuta tras CI exitoso por push a `main` del mismo repositorio, en el entorno `production`, mediante runner autohospedado en EC2.
+- Valida `.env`, certificados y Docker Compose, reconstruye servicios y ejecuta `deploy/smoke_test.py` con reintentos.
+- Verificación del 08/12/2026: CI 2 min 22 s, CD 1 min 37 s, cuatro comprobaciones de humo aprobadas (salud, 401 sin token, emisión de token y predicción).
+- El modelo SageMaker se despliega por separado mediante scripts de `deploy/`. No hay rollback automático. El runner comparte EC2 y tiene acceso a Docker.
+- Con el laboratorio detenido, el CD puede quedar esperando al runner. No se requiere reactivar AWS para editar documentación.
+
 ## Endpoints de la API
 
 | Método | Ruta | Autenticación | Descripción |
@@ -252,11 +275,11 @@ Resultados obtenidos:
 
 | Indicador | Resultado |
 |---|---:|
-| Pruebas aprobadas | 32 |
+| Pruebas aprobadas | 39 |
 | Pruebas fallidas | 0 |
-| Duración | 3,90 segundos |
+| Duración local registrada | 1,5 segundos |
 
-Se registró una advertencia de obsolescencia relacionada con Starlette y httpx, sin afectar el resultado de las pruebas.
+Incluye pruebas unitarias, de integración, seguridad, resiliencia y siete pruebas funcionales. El CI también ejecuta ruff, bandit y pip-audit.
 
 ## Pruebas de rendimiento
 
@@ -316,11 +339,26 @@ Los errores corresponden a los períodos con datos disponibles.
 
 La latencia interna del modelo no equivale a la latencia total percibida por el cliente.
 
+### Alarmas y verificación final (08/12/2026)
+
+| Alarma | Condición | Estado observado |
+|---|---|---|
+| chatbot-5xx | 5 errores 5XX o más en 1 minuto | OK |
+| chatbot-latencia-p95 | p95 de ModelLatency ≥ 800 ms durante 3 periodos de 60 s | OK |
+
+Suscripción SNS por correo confirmada; no se probó el envío ante una alarma real. Se registró un datapoint p95 de 5.183 microsegundos (5,183 ms) para `AllTraffic`. No equivale al p95 HTTP de 370 ms medido con 100 usuarios.
+
+El dashboard registró 16.478 predicciones y 1.294 escalamientos. La diferencia respecto de las 18.066 predicciones de Locust no fue investigada; no se usa el dashboard como conteo oficial de carga.
+
+El escalado 1–3 se verificó el 28/11; no se comprobó nuevamente la política tras recrear el endpoint el 08/12. Costo base estimado: US$119,18/mes, no consumo real del laboratorio.
+
 ## Limitaciones
 
 - El conjunto de datos utilizado es sintético.
+- WhatsApp y Siebel son integraciones propuestas, no conectadas a sistemas reales.
+- No se midió el impacto empresarial en producción.
 - El certificado HTTPS es autofirmado y está destinado a un entorno académico.
-- El dashboard utiliza HTTP con acceso restringido mediante Security Groups.
+- El dashboard utiliza HTTP ligado a 127.0.0.1:8501; el acceso remoto requiere un túnel SSH.
 - SQLite puede presentar limitaciones ante mayores niveles de concurrencia.
 - RabbitMQ, FastAPI y el dashboard se ejecutan en una única instancia EC2.
 - El worker no dispone de un healthcheck HTTP propio.
@@ -335,7 +373,16 @@ La latencia interna del modelo no equivale a la latencia total percibida por el 
 - Migración de SQLite a una base de datos administrada.
 - Despliegue distribuido de los componentes de aplicación.
 - Monitorización avanzada y trazabilidad distribuida.
-- Automatización del despliegue mediante CI/CD.
+- Rollback automático, aprobación manual y aislamiento del runner de CD.
+
+## Documentación EFT
+
+- [Arquitectura arc42](docs/arc42/ARC42.md)
+- [Diagramas C4](docs/c4/)
+- [Guía AWS](docs/GUIA_DESPLIEGUE_AWS.md)
+- Informe técnico y presentación: entregables académicos con evidencias de las pruebas.
+
+No se recibió retroalimentación formal de la EP3; las mejoras se basaron en la autoevaluación del equipo y la pauta EFT.
 
 ## Declaración de uso de inteligencia artificial
 
