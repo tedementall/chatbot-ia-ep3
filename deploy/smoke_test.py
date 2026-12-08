@@ -10,8 +10,8 @@ ap.add_argument("--url", required=True)
 ap.add_argument("--insecure", action="store_true", help="acepta certificado autofirmado (demo)")
 a = ap.parse_args()
 base, verify = a.url.rstrip("/"), not a.insecure
-cid = os.environ.get("API_CLIENT_ID", "whatsapp-connector")
-sec = os.environ.get("API_CLIENT_SECRET", "demo-secret")
+cid = os.environ["API_CLIENT_ID"]
+sec = os.environ["API_CLIENT_SECRET"]
 
 
 def check(name, ok):
