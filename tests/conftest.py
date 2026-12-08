@@ -10,8 +10,8 @@ os.environ["EVENT_BUS"] = "memory"
 os.environ["PREDICTOR_BACKEND"] = "local"
 os.environ["RATE_LIMIT"] = "100000/minute"
 
-import pytest  # noqa: E402
-from fastapi.testclient import TestClient  # noqa: E402
+import pytest
+from fastapi.testclient import TestClient
 
 
 @pytest.fixture(scope="session")

@@ -8,7 +8,7 @@ import os
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from intent_model import load_metrics, load_model, predict  # noqa: E402
+from intent_model import load_metrics, load_model, predict
 
 MAX_BATCH = 50
 

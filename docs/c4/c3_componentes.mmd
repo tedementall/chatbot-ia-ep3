@@ -1,0 +1,25 @@
+flowchart TB
+  req(["Solicitud HTTPS"])
+  subgraph API["Contenedor: API REST (FastAPI)"]
+    rl["<b>Rate limiter</b><br/>slowapi 120/min → 429"]
+    sec["<b>Seguridad</b><br/>security.py<br/>emite y valida JWT"]
+    sch["<b>Esquemas</b><br/>schemas.py (Pydantic)<br/>valida entrada"]
+    rt["<b>Controladores</b><br/>main.py<br/>/health /auth /v1/..."]
+    pr["<b>Predictor</b><br/>predictor.py<br/>Local o SageMaker"]
+    ev["<b>Publicador de eventos</b><br/>events.py<br/>RabbitMQ o memoria"]
+    cfg["<b>Configuración</b><br/>config.py (variables de entorno)"]
+  end
+  sm["SageMaker Endpoint"]
+  mq[("RabbitMQ")]
+  req --> rl --> rt
+  rt --> sec
+  rt --> sch
+  rt --> pr --> sm
+  rt --> ev --> mq
+  cfg -.-> pr
+  cfg -.-> sec
+  cfg -.-> ev
+  classDef c fill:#4a90d9,color:#fff,stroke:#2a6099
+  classDef e fill:#8a8a8a,color:#fff,stroke:#555
+  class rl,sec,sch,rt,pr,ev,cfg c
+  class sm,mq e

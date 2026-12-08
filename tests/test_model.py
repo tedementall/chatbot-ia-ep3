@@ -1,10 +1,8 @@
 """Pruebas unitarias del modelo y del dataset."""
-import csv
 import json
 import os
 
 import pytest
-
 from conftest import ROOT
 from generate_dataset import generate, strip_accents
 from intent_model import explain, load_model, predict

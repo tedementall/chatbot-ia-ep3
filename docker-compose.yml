@@ -1,34 +1,72 @@
+
 services:
   rabbitmq:
+    restart: unless-stopped
     image: rabbitmq:3.13-management
     environment:
       RABBITMQ_DEFAULT_USER: chatbot
-      RABBITMQ_DEFAULT_PASS: ${RABBITMQ_PASSWORD}
-    healthcheck: {test: ["CMD", "rabbitmq-diagnostics", "-q", "ping"], interval: 10s, timeout: 5s, retries: 10}
+      RABBITMQ_DEFAULT_PASS: ${RABBITMQ_PASSWORD:?Configurar RABBITMQ_PASSWORD}
+    volumes:
+      - rabbitdata:/var/lib/rabbitmq
+    healthcheck:
+      test: ["CMD", "rabbitmq-diagnostics", "-q", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+
   api:
+    restart: unless-stopped
     build: .
     env_file: .env
-    environment: {EVENT_BUS: rabbitmq, RABBITMQ_URL: "amqp://chatbot:${RABBITMQ_PASSWORD}@rabbitmq:5672/%2F", DB_PATH: /srv/data/events.db}
-    volumes: ["appdata:/srv/data"]
-    depends_on: {rabbitmq: {condition: service_healthy}}
-    expose: ["8000"]
+    environment:
+      EVENT_BUS: rabbitmq
+      RABBITMQ_URL: "amqp://chatbot:${RABBITMQ_PASSWORD}@rabbitmq:5672/%2F"
+      DB_PATH: /srv/data/events.db
+    volumes:
+      - appdata:/srv/data
+    depends_on:
+      rabbitmq:
+        condition: service_healthy
+    expose:
+      - "8000"
+
   worker:
+    restart: unless-stopped
     build: .
     command: python -m worker.consumer
     env_file: .env
-    environment: {RABBITMQ_URL: "amqp://chatbot:${RABBITMQ_PASSWORD}@rabbitmq:5672/%2F", DB_PATH: /srv/data/events.db}
-    volumes: ["appdata:/srv/data"]
-    depends_on: {rabbitmq: {condition: service_healthy}}
+    environment:
+      RABBITMQ_URL: "amqp://chatbot:${RABBITMQ_PASSWORD}@rabbitmq:5672/%2F"
+      DB_PATH: /srv/data/events.db
+    volumes:
+      - appdata:/srv/data
+    depends_on:
+      rabbitmq:
+        condition: service_healthy
+
   dashboard:
+    restart: unless-stopped
     build: .
     command: streamlit run dashboard/app.py --server.port 8501 --server.address 0.0.0.0
-    environment: {DB_PATH: /srv/data/events.db, MODEL_DIR: /srv/artifacts}
-    volumes: ["appdata:/srv/data"]
-    ports: ["8501:8501"]
+    environment:
+      DB_PATH: /srv/data/events.db
+      MODEL_DIR: /srv/artifacts
+    volumes:
+      - appdata:/srv/data
+    ports:
+      - "127.0.0.1:8501:8501"
+
   nginx:
+    restart: unless-stopped
     image: nginx:1.27-alpine
-    volumes: ["./deploy/nginx.conf:/etc/nginx/conf.d/default.conf:ro", "./deploy/certs:/etc/nginx/certs:ro"]
-    ports: ["443:443"]
-    depends_on: [api]
+    volumes:
+      - ./deploy/nginx.conf:/etc/nginx/conf.d/default.conf:ro
+      - ./deploy/certs:/etc/nginx/certs:ro
+    ports:
+      - "443:443"
+    depends_on:
+      - api
+
 volumes:
   appdata:
+  rabbitdata:

@@ -1,0 +1,30 @@
+flowchart TB
+  wa(["WhatsApp / Cliente web<br/>HTTPS + JWT"])
+  ops(["Operaciones<br/>navegador"])
+  subgraph EC2["EC2 t3.medium · Docker Compose"]
+    nginx["<b>nginx</b><br/>Proxy inverso, TLS"]
+    api["<b>API REST</b><br/>FastAPI/uvicorn<br/>JWT, rate limit, OpenAPI"]
+    mq[("<b>RabbitMQ</b><br/>exchange chatbot.events<br/>analytics_q, escalation_q")]
+    worker["<b>Worker</b><br/>Python, consume colas"]
+    db[("<b>SQLite WAL</b><br/>eventos y predicciones")]
+    dash["<b>Dashboard</b><br/>Streamlit"]
+  end
+  sm["<b>SageMaker Endpoint</b><br/>ml.m5.large, 1–3 instancias<br/>TF-IDF + Regresión logística"]
+  s3[("<b>S3</b><br/>datos y model.tar.gz")]
+  cw["<b>CloudWatch</b><br/>métricas y alarmas"]
+  siebel["CRM Siebel<br/>(propuesto)"]
+  wa -->|HTTPS 443| nginx --> api
+  api -->|InvokeEndpoint, IAM| sm
+  api -->|publica eventos AMQP| mq
+  mq --> worker --> db
+  dash -->|lee| db
+  ops -->|HTTP 8501| dash
+  sm -.->|artefacto| s3
+  sm -->|métricas| cw
+  mq -.->|escalation_q| siebel
+  classDef c fill:#1168bd,color:#fff,stroke:#0b4884
+  classDef d fill:#2d6a4f,color:#fff,stroke:#1b4332
+  classDef e fill:#8a8a8a,color:#fff,stroke:#555
+  class nginx,api,worker,dash c
+  class mq,db,s3 d
+  class sm,cw,siebel e

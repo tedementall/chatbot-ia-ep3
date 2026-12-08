@@ -18,13 +18,12 @@ import numpy as np
 import pandas as pd
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.linear_model import LogisticRegression
-from sklearn.metrics import (accuracy_score, classification_report, confusion_matrix,
-                             precision_recall_fscore_support)
+from sklearn.metrics import accuracy_score, classification_report, confusion_matrix, precision_recall_fscore_support
 from sklearn.model_selection import GridSearchCV, StratifiedKFold, train_test_split
 from sklearn.pipeline import Pipeline
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from intent_model import DEFAULT_THRESHOLD, METRICS_FILE, MODEL_FILE  # noqa: E402
+from intent_model import DEFAULT_THRESHOLD, METRICS_FILE, MODEL_FILE
 
 
 def parse_args():
@@ -96,9 +95,9 @@ def main():
         "model": "TF-IDF + LogisticRegression",
         "analyzer": args.analyzer,
         "classes": classes,
-        "n_samples": int(len(df)),
-        "n_train": int(len(x_train)),
-        "n_test": int(len(x_test)),
+        "n_samples": len(df),
+        "n_train": len(x_train),
+        "n_test": len(x_test),
         "best_params": {k: (list(v) if isinstance(v, tuple) else v) for k, v in search.best_params_.items()},
         "cv_f1_macro": round(float(search.best_score_), 4),
         "test": {

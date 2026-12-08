@@ -1,0 +1,40 @@
+classDiagram
+  class Predictor {
+    <<contrato implícito>>
+    +name: str
+    +loaded: bool
+    +predict(texts) list
+  }
+  class LocalPredictor {
+    +pipeline
+    +metrics
+    +threshold: float
+    +predict(texts)
+  }
+  class SageMakerPredictor {
+    +client: sagemaker-runtime
+    +endpoint: str
+    +predict(texts)
+  }
+  class EventBus {
+    <<contrato implícito>>
+    +name: str
+    +publish(routing_key, event)
+  }
+  class MemoryBus
+  class RabbitBus {
+    +exchange: chatbot.events
+    +publish(routing_key, event)
+  }
+  class Settings {
+    +predictor_backend
+    +event_bus
+    +rate_limit
+    +escalation_threshold
+  }
+  Predictor <|.. LocalPredictor
+  Predictor <|.. SageMakerPredictor
+  EventBus <|.. MemoryBus
+  EventBus <|.. RabbitBus
+  Settings ..> Predictor : selecciona (build_predictor)
+  Settings ..> EventBus : selecciona (build_bus)

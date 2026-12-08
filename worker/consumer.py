@@ -5,7 +5,6 @@ En produccion, escalation_q se conectaria al CRM Siebel (creacion de caso / hand
 """
 import json
 import logging
-import os
 import time
 
 import pika

@@ -2,9 +2,8 @@
 import json
 import os
 
-import pytest
-
 import inference
+import pytest
 from conftest import ROOT
 
 

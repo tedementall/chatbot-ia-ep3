@@ -1,0 +1,55 @@
+
+name: CI
+
+on:
+  push:
+    branches: [main, eft]
+  pull_request:
+    branches: [main, eft]
+
+permissions:
+  contents: read
+
+jobs:
+  build-test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: Instalar dependencias
+        run: pip install -r requirements-dev.txt ruff bandit pip-audit
+
+      - name: Lint
+        run: ruff check app ml worker tests deploy
+
+      - name: Pruebas unitarias, integracion y funcionales
+        run: pytest -q --junitxml=reports/junit.xml
+
+      - name: Escaneo de seguridad del codigo
+        run: bandit -q -r app ml worker -ll
+
+      - name: Auditoria de dependencias
+        run: pip-audit -r requirements.txt
+
+      - name: Guardar resultados
+        uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: reports
+          path: reports/
+
+  docker-build:
+    needs: build-test
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Construir imagen Docker
+        run: docker build -t chatbot-ia:${{ github.sha }} .

@@ -214,7 +214,6 @@ Para repositorios privados, el proyecto puede transferirse mediante SCP, evitand
 Consultar la documentación de despliegue en:
 
 - [Guía de despliegue AWS](docs/GUIA_DESPLIEGUE_AWS.md)
-- [Guion de demostración](docs/GUION_DEMO.md)
 
 ## Endpoints de la API
 
