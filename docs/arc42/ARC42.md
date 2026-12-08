@@ -9,10 +9,11 @@ Los diagramas C4 están en `docs/c4/` (fuente Mermaid `.mmd` y render `.png`). L
 | Objetivo de calidad | Meta | Evidencia |
 |---|---|---|
 | Latencia | p95 < 500 ms extremo a extremo | p95 agregado 370 ms a 100 usuarios (Locust, AWS) |
-| Disponibilidad | Servicio continuo en horario comercial | Health check, política `restart: unless-stopped`, alarmas (script provisto, no ejecutado) |
+| Disponibilidad | Servicio continuo en horario comercial | Health check, política `restart: unless-stopped`, alarmas propias en CloudWatch |
 | Escalabilidad | Absorber picos sin rediseño | Auto Scaling SageMaker 1–3 instancias |
 | Seguridad | Acceso autenticado y cifrado en tránsito | JWT, TLS, rate limiting, IAM |
 | Mantenibilidad | Cambiar modelo sin tocar la API | Backend intercambiable por variable de entorno |
+| Entrega | Despliegue repetible y verificado | CI (4 ejecuciones verdes) y CD con smoke test (1 ejecución verde) |
 
 **Stakeholders.** Clientes finales (resultado correcto y rápido); agentes de soporte (reciben escalamientos con contexto); equipo de operaciones (monitoreo); negocio (costo y satisfacción); docente evaluador; equipo de desarrollo.
 
@@ -23,6 +24,7 @@ Los diagramas C4 están en `docs/c4/` (fuente Mermaid `.mmd` y render `.png`). L
 - Integraciones con WhatsApp y Siebel solo propuestas (sin credenciales reales).
 - Certificado TLS autofirmado en la demostración.
 - Equipo de cuatro estudiantes, dos semanas para el encargo.
+- La IP pública de la EC2 cambia al detenerla; el CD se ejecuta con un runner dentro del servidor para no depender de llaves SSH externas.
 
 ## 3. Contexto y alcance
 Ver `docs/c4/c1_contexto.png`.
@@ -42,7 +44,7 @@ Flujo general de datos: mensaje → API → modelo → respuesta síncrona; en p
 3. **Event-driven con Pub/Sub** (RabbitMQ topic) para desacoplar analítica y escalamiento de la respuesta al cliente.
 4. **Contenedores** (Docker Compose en EC2) para empaquetar API, worker, dashboard y broker.
 5. **Seguridad por capas**: TLS, JWT, rate limiting, validación, mínimo privilegio.
-6. **Calidad automatizada**: pytest, lint, escaneo, CI/CD y prueba de humo.
+6. **Calidad automatizada**: pytest, ruff, bandit, pip-audit, CI/CD y prueba de humo.
 
 ## 5. Vista de bloques de construcción
 - Nivel 1 (contexto): `c1_contexto.png`.
@@ -69,6 +71,7 @@ Flujo general de datos: mensaje → API → modelo → respuesta síncrona; en p
 
 ## 7. Vista de despliegue
 - Región us-east-1. EC2 t3.medium (2 vCPU, 4 GiB), Amazon Linux 2023, EBS gp3 20 GB, Docker Compose con cinco contenedores (nginx, api, rabbitmq, worker, dashboard).
+- **CI/CD:** GitHub Actions. CI (`ci.yml`) en push/PR a `main` y `eft`: ruff, pytest, bandit, pip-audit, docker build. CD (`cd.yml`) en un runner autoalojado (servicio systemd en la EC2) solo tras CI exitoso por push a `main` del mismo repositorio; entorno `production` limitado a `main`; ejecuta `docker compose up -d --build` y `deploy/smoke_test.py` con reintentos.
 - SageMaker endpoint `chatbot-intent-endpoint`, ml.m5.large, variante AllTraffic, 1–3 instancias.
 - S3 para datos y artefactos; CloudWatch para métricas/alarmas.
 - Seguridad de red: solo 443 (API) y 8501 (dashboard) expuestos; el endpoint de SageMaker no es público.
@@ -78,8 +81,8 @@ Flujo general de datos: mensaje → API → modelo → respuesta síncrona; en p
 **Costo (AWS Pricing Calculator, 24×30):** SageMaker 82,81 + EC2/EBS 31,97 + S3 0,03 + CloudWatch 0,72 + IPv4 3,65 = **US$119,18/mes** (US$1.430,16/año). No es el consumo real del Learner Lab.
 
 ## 8. Conceptos transversales
-- **Seguridad:** JWT HS256 de 15 min (client credentials), TLS en nginx, rate limiting 120/min por IP, validación de entrada, contenedor sin root, secretos por entorno, IAM sobre SageMaker. Mejora: Secrets Manager, ACM+ALB, WAF.
-- **Observabilidad:** `/health`, logs de aplicación, dashboard Streamlit, CloudWatch (invocaciones, ModelLatency, 4XX/5XX), alarmas (script `deploy/create_alarms.py` provisto; **no ejecutado** en el Learner Lab).
+- **Seguridad:** JWT HS256 de 15 min (client credentials), TLS en nginx, rate limiting 120/min por IP, validación de entrada, contenedor sin root, secretos por entorno (generados aleatorios en el servidor, `.env` fuera del repositorio), RabbitMQ con clave, sin credenciales por defecto en el smoke test, IAM sobre SageMaker. Mejora: Secrets Manager, ACM+ALB, WAF.
+- **Observabilidad:** `/health`, logs de aplicación, dashboard Streamlit, CloudWatch (invocaciones, ModelLatency, 4XX/5XX), alarmas propias `chatbot-5xx` (Invocation5XXErrors ≥ 5 en 1 min) y `chatbot-latencia-p95` (ModelLatency p95 ≥ 800 ms, 3 periodos), creadas con `deploy/create_alarms.py` y en estado OK; tema SNS creado (no se probó la entrega del correo).
 - **Resiliencia:** colas durables con ack manual, degradación si falla RabbitMQ, 502 controlado, Auto Scaling.
 - **Interpretabilidad:** top-3 intenciones y términos con mayor contribución (TF-IDF × coeficiente).
 - **Gobernanza del modelo:** versión `intent-tfidf-lr-v1` incluida en cada respuesta; umbral de escalamiento 0,55 recalibrable.
@@ -94,7 +97,7 @@ Flujo general de datos: mensaje → API → modelo → respuesta síncrona; en p
 | 5 | Docker Compose en EC2 | EKS/ECS | Cinco contenedores y un nodo: Kubernetes agrega complejidad sin beneficio en este volumen |
 | 6 | SQLite WAL | RDS/DynamoDB | Suficiente para demo; migrar en producción |
 | 7 | JWT client credentials | API Key, Cognito | Coherente con conector WhatsApp (EP2); Cognito en producción |
-| 8 | GitHub Actions | Jenkins, CodePipeline | Integrado al repositorio, gratuito, sin infraestructura |
+| 8 | GitHub Actions con runner autoalojado en EC2 | Jenkins, CodePipeline, SSH desde runners de GitHub | Integrado al repositorio; sin llaves SSH en GitHub ni puerto 22 abierto a internet; riesgo: el runner comparte servidor con la app |
 
 ## 10. Requisitos de calidad (escenarios)
 | Atributo | Escenario | Medida / resultado |
@@ -116,6 +119,7 @@ Flujo general de datos: mensaje → API → modelo → respuesta síncrona; en p
 | Secreto compartido / TLS autofirmado | Media | Medio | Secrets Manager, ACM, WAF, rotación |
 | Latencia de cola (p99 940 ms) | Media | Medio | Más workers, caché, batching, ALB |
 | Integraciones externas no probadas | Alta | Medio | Adaptadores con contrato de eventos; pruebas con sandbox del proveedor |
+| Runner de CD en el mismo servidor que la app | Baja | Alto | Solo push a main del mismo repositorio; a futuro revisor obligatorio, runner efímero o CodeDeploy |
 | Límites del Learner Lab (sesión 4 h, crédito) | Alta | Medio | Scripts de recreación (`deploy/`), guía de despliegue |
 
 ## 12. Glosario
